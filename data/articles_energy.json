@@ -1,8 +1,32 @@
 {
-  "updated_at_utc": "2026-12-04T16:43:27Z",
+  "updated_at_utc": "2026-12-04T23:40:55Z",
   "topic": "energy",
-  "count": 10,
+  "count": 9,
   "articles": [
+    {
+      "id": "1d3f1ef3685b63e44cb27cae08c1057dda9fa0c6",
+      "fingerprint": "f96bbe1fbed8208e1994fb39fb346b1f942d1702",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28386239",
+      "published_utc": "2026-12-04T19:34:17Z",
+      "title_en": "МИД РФ решительно осудил торгово-экономическое давление США на Кубу",
+      "lead_en": "Глава латиноамериканского департамента российского ведомства Александр Щетинин выразил солидарность с народом Кубы на фоне ужесточения финансовой и энергетической блокады",
+      "title_raw": "МИД РФ решительно осудил торгово-экономическое давление США на Кубу",
+      "lead_raw": "Глава латиноамериканского департамента российского ведомства Александр Щетинин выразил солидарность с народом Кубы на фоне ужесточения финансовой и энергетической блокады",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 1,
+        "economy": 2,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "energy",
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
     {
       "id": "b6a6f3c24cbaa3f43823119bdf81888f31fab0c7",
       "fingerprint": "4b46ed793e16924e69ca3ba39da235b96f2ad84d",
@@ -168,50 +192,6 @@
       "lead_en": "Ukrainian drones attacked Nizhnekamsk early on December 3, causing “damage in the industrial zone,” Mayor Radmir Belyaev said.",
       "title_raw": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
       "lead_raw": "Ukrainian drones attacked Nizhnekamsk early on December 3, causing “damage in the industrial zone,” Mayor Radmir Belyaev said.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "e2df10babb090ea626cf910877e215dc81d54e0b",
-      "fingerprint": "7d9b366dceb2177640454e93df17e9b238dec8a4",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports",
-      "published_utc": "2026-12-02T17:42:17Z",
-      "title_en": "Russia’s gasoline output fell by a quarter in November as Ukrainian drone attacks bring back fuel shortages, Reuters reports",
-      "lead_en": "Russia’s average daily gasoline output fell 24% in November compared with October as Ukraine stepped up drone attacks on oil refineries, Reuters reported, citing industry sources.",
-      "title_raw": "Russia’s gasoline output fell by a quarter in November as Ukrainian drone attacks bring back fuel shortages, Reuters reports",
-      "lead_raw": "Russia’s average daily gasoline output fell 24% in November compared with October as Ukraine stepped up drone attacks on oil refineries, Reuters reported, citing industry sources.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 3,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "0af6799cbf5d37e564ab064a2824e9bc3a9ad19f",
-      "fingerprint": "70a71e5d45924c6f35cb47f947394b58f6a5ce74",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/02/russia-pounds-ukraine-with-waves-of-drones-kills-at-least-17-a812433",
-      "published_utc": "2026-12-02T16:47:26Z",
-      "title_en": "Russia Pounds Ukraine With Waves of Drones, Kills at Least 17",
-      "lead_en": "The attacks also plunged parts of Ukraine into darkness, with eight regions losing power overnight, the energy ministry said.",
-      "title_raw": "Russia Pounds Ukraine With Waves of Drones, Kills at Least 17",
-      "lead_raw": "The attacks also plunged parts of Ukraine into darkness, with eight regions losing power overnight, the energy ministry said.",
       "topic_scores": {
         "diplomacy": 0,
         "military": 0,
