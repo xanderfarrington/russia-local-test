@@ -1,8 +1,991 @@
 {
-  "updated_at_utc": "2026-12-05T06:50:39Z",
+  "updated_at_utc": "2026-12-05T16:11:27Z",
   "keep_hours": 48,
-  "count": 316,
+  "count": 293,
   "articles": [
+    {
+      "id": "40295c71f8609f5b7c0f7c10f498af4f8e5f78f3",
+      "fingerprint": "4fa2f9faa151933f637fb7405e06534f03831b2e",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230153",
+      "published_utc": "2026-12-05T16:03:40Z",
+      "title_en": "Russian economy shows resilience despite Western — Foreign Ministry",
+      "lead_en": "The Russian economy continues to demonstrate resilience, adapting to changing external conditions, the Russian Foreign Ministry saidministry stressed",
+      "title_raw": "Russian economy shows resilience despite Western — Foreign Ministry",
+      "lead_raw": "The Russian economy continues to demonstrate resilience, adapting to changing external conditions, the Russian Foreign Ministry saidministry stressed",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "a7041ff32f2c73ef9cb78dc3da635756ba7aed62",
+      "fingerprint": "ece1a63bfbe391d42dc1bae9c1737792cb02f043",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230149",
+      "published_utc": "2026-12-05T15:57:25Z",
+      "title_en": "Russia will create new logistics centers — Putin",
+      "lead_en": "\"This involves, in particular, developing the Trans-Arctic Transport Corridor and its key section, the Northern Sea Route,\" the president said",
+      "title_raw": "Russia will create new logistics centers — Putin",
+      "lead_raw": "\"This involves, in particular, developing the Trans-Arctic Transport Corridor and its key section, the Northern Sea Route,\" the president said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "b6a314cd0f66b74611ef344a599514abfd30be51",
+      "fingerprint": "f73ea7b6a5caa878ef9a2b5553128e0f1521cab3",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230147",
+      "published_utc": "2026-12-05T15:55:23Z",
+      "title_en": "Russia strengthens leading Arctic power status — Putin",
+      "lead_en": "Russia is a state that possesses a unique nuclear-powered icebreaker fleet, which is of fundamental importance, he said",
+      "title_raw": "Russia strengthens leading Arctic power status — Putin",
+      "lead_raw": "Russia is a state that possesses a unique nuclear-powered icebreaker fleet, which is of fundamental importance, he said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "d23b6b92ab88173a156cc72dd996eb59e09804eb",
+      "fingerprint": "2ff539dd64042debc39220e388d12bc3c2334559",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/armiya-i-opk/28387881",
+      "published_utc": "2026-12-05T15:49:45Z",
+      "title_en": "Путин: ЛНР находится под полным контролем России",
+      "lead_en": "С таким заявлением выступил президент РФ на встрече с участниками Конгресса молодых ученых и победителями всероссийского конкурса \"Профессионалы\"",
+      "title_raw": "Путин: ЛНР находится под полным контролем России",
+      "lead_raw": "С таким заявлением выступил президент РФ на встрече с участниками Конгресса молодых ученых и победителями всероссийского конкурса \"Профессионалы\"",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "f37642873e54bb0b84d1b20b25ad0f8263155203",
+      "fingerprint": "c502b3c4a475c8a1641b136a5daeede16404307a",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230145",
+      "published_utc": "2026-12-05T15:48:32Z",
+      "title_en": "Shipbuilding competences are Russia’s indisputable advantage — Putin",
+      "lead_en": "The legendary nuclear-powered icebreaker Lenin, the world's first surface vessel with a nuclear power plant, was commissioned before, the head of state stressed",
+      "title_raw": "Shipbuilding competences are Russia’s indisputable advantage — Putin",
+      "lead_raw": "The legendary nuclear-powered icebreaker Lenin, the world's first surface vessel with a nuclear power plant, was commissioned before, the head of state stressed",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "537b55504c7a528004308735c19017c37c25791b",
+      "fingerprint": "23dff1d4d5da67f0a62b2b64bce4a4d078fcbb7e",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/armiya-i-opk/28387877",
+      "published_utc": "2026-12-05T15:48:01Z",
+      "title_en": "Путин заявил об активной работе ВС РФ по всем инновационным направлениям",
+      "lead_en": "В частности, внедряется искусственный интеллект, отметил президент России",
+      "title_raw": "Путин заявил об активной работе ВС РФ по всем инновационным направлениям",
+      "lead_raw": "В частности, внедряется искусственный интеллект, отметил президент России",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "865cf4e9d2a035957e5ddaf3cb93019a299d80a8",
+      "fingerprint": "2cad84afdea381876edc49ec005ea470fee00681",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230143",
+      "published_utc": "2026-12-05T15:46:53Z",
+      "title_en": "Russia is developing Arctic region now — Putin",
+      "lead_en": "Earlier, the head of state gave the command to launch the icebreaker Leningrad",
+      "title_raw": "Russia is developing Arctic region now — Putin",
+      "lead_raw": "Earlier, the head of state gave the command to launch the icebreaker Leningrad",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "753a7ad00c8022ed128085698db05e1c0b6f710f",
+      "fingerprint": "7a1d17120ea743aea7a30820705548580e5bfde7",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230137",
+      "published_utc": "2026-12-05T15:42:00Z",
+      "title_en": "Vnukovo Airport suspends aircraft arrivals, departures",
+      "lead_en": "Restrictions are required to ensure flight safety, the Russian air regulator said",
+      "title_raw": "Vnukovo Airport suspends aircraft arrivals, departures",
+      "lead_raw": "Restrictions are required to ensure flight safety, the Russian air regulator said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "5906222768823cfb9d7429336839aa75487fdc5e",
+      "fingerprint": "4d5b31c1f8f5cf1d530f046f2aadec371f666fd5",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28387861",
+      "published_utc": "2026-12-05T15:38:33Z",
+      "title_en": "Победителями и призерами финала чемпионата \"Профессионалы\" стали 209 человек",
+      "lead_en": "Финал чемпионата прошел в Санкт-Петербурге и объединил более 20 тыс. участников и гостей из 89 регионов России и 40 стран мира, а также порядка 300 индустриальных партнеров",
+      "title_raw": "Победителями и призерами финала чемпионата \"Профессионалы\" стали 209 человек",
+      "lead_raw": "Финал чемпионата прошел в Санкт-Петербурге и объединил более 20 тыс. участников и гостей из 89 регионов России и 40 стран мира, а также порядка 300 индустриальных партнеров",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "a3d726e3a48978a24450fdaa2ff4804820012a3c",
+      "fingerprint": "65c3a386d2913ec1c658ce312276491d99f7bb21",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28387869",
+      "published_utc": "2026-12-05T15:34:16Z",
+      "title_en": "Круговой извинился перед болельщиками ЦСКА за поражение от \"Родины\"",
+      "lead_en": "ЦСКА впервые пропустил семь мячей в матче чемпионата России по футболу",
+      "title_raw": "Круговой извинился перед болельщиками ЦСКА за поражение от \"Родины\"",
+      "lead_raw": "ЦСКА впервые пропустил семь мячей в матче чемпионата России по футболу",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "fcff350a4d8fa14f0e15a0a9ac7f6b72715ced40",
+      "fingerprint": "85011b8674d283b5d1725b6011acb712c03521e8",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28387829",
+      "published_utc": "2026-12-05T15:12:13Z",
+      "title_en": "Медведев прокомментировал слова Британии о нежелании войны с РФ",
+      "lead_en": "Зампред Совбеза России отметил, что заявления министра обороны Уэза Стритинга и главы внешней разведки MI6 Блейз Метревели, по сути, подтвердили подлинность разговора премьера Великобритании Энди Бернэма и президента Франции Эмманюэля Макрона",
+      "title_raw": "Медведев прокомментировал слова Британии о нежелании войны с РФ",
+      "lead_raw": "Зампред Совбеза России отметил, что заявления министра обороны Уэза Стритинга и главы внешней разведки MI6 Блейз Метревели, по сути, подтвердили подлинность разговора премьера Великобритании Энди Бернэма и президента Франции Эмманюэля Макрона",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "9ee897fe509296c91952997af6e1a2c0202e8fb1",
+      "fingerprint": "4665f5266dbbc8c2c831c8975015204fb4285a9a",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28387823",
+      "published_utc": "2026-12-05T15:11:24Z",
+      "title_en": "X5 и MyGenetics изучат влияние генетических рекомендаций на продуктовую корзину россиян",
+      "lead_en": "Первым этапом проекта стало пилотное исследование среди сотрудников торговой сети \"Перекресток\"",
+      "title_raw": "X5 и MyGenetics изучат влияние генетических рекомендаций на продуктовую корзину россиян",
+      "lead_raw": "Первым этапом проекта стало пилотное исследование среди сотрудников торговой сети \"Перекресток\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "bccd8c88120f2d934ebda1e22f90ecf9e6bb5d0d",
+      "fingerprint": "55d0b705bde240836f9ce2b3f025c4bf67b02b2a",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230131",
+      "published_utc": "2026-12-05T15:04:48Z",
+      "title_en": "IN BRIEF: Russian foreign minister outlines Moscow’s stance on Ukraine, nuclear security",
+      "lead_en": "Russia is not seeking to restore \"an empire\" or achieve global domination, Sergey Lavrov said",
+      "title_raw": "IN BRIEF: Russian foreign minister outlines Moscow’s stance on Ukraine, nuclear security",
+      "lead_raw": "Russia is not seeking to restore \"an empire\" or achieve global domination, Sergey Lavrov said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "04db65d72e470451aa12f777522168f9cf64b391",
+      "fingerprint": "afef2dc9788f8fdcdf881e25b9550953137141e3",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28387793",
+      "published_utc": "2026-12-05T14:52:32Z",
+      "title_en": "Пушилин исполнит желания трех детей",
+      "lead_en": "Прием заявок на участие во всероссийской акции \"Елка желаний\" стартовал 15 ноября",
+      "title_raw": "Пушилин исполнит желания трех детей",
+      "lead_raw": "Прием заявок на участие во всероссийской акции \"Елка желаний\" стартовал 15 ноября",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "0cfdba053a45931faa9541069171a55e3d64481b",
+      "fingerprint": "0a313bd962dce9cd75186fdb825a2f6fa3acfda2",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230111",
+      "published_utc": "2026-12-05T14:52:07Z",
+      "title_en": "Putin takes part in Leningrad icebreaker launch ceremony",
+      "lead_en": "Russia is confidently maintaining and strengthening its status as a leading Arctic power, Russian President said",
+      "title_raw": "Putin takes part in Leningrad icebreaker launch ceremony",
+      "lead_raw": "Russia is confidently maintaining and strengthening its status as a leading Arctic power, Russian President said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "423fdf1924b1f54f2a9d83a20839910317f51c70",
+      "fingerprint": "8dd3d306c6786e45c116b12ab23201a7b6dee732",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28387789",
+      "published_utc": "2026-12-05T14:48:57Z",
+      "title_en": "Альба отметил, что счастлив разгромной победе над ЦСКА со счетом 7:3",
+      "lead_en": "Армейцы впервые в истории пропустили семь голов в матче чемпионата России",
+      "title_raw": "Альба отметил, что счастлив разгромной победе над ЦСКА со счетом 7:3",
+      "lead_raw": "Армейцы впервые в истории пропустили семь голов в матче чемпионата России",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "ec318514712f803e5a415bc00241998bf238fa45",
+      "fingerprint": "6126abe979d6650d71ece662f9d20d012f168fe6",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28387775",
+      "published_utc": "2026-12-05T14:42:46Z",
+      "title_en": "Путин: пока все страны говорят об освоении Арктики, Россия это делает",
+      "lead_en": "Президент заявил, что без атомного флота освоение Арктики сегодня невозможно",
+      "title_raw": "Путин: пока все страны говорят об освоении Арктики, Россия это делает",
+      "lead_raw": "Президент заявил, что без атомного флота освоение Арктики сегодня невозможно",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "3b86a7316e1fb534d13faefa58259868b9d11791",
+      "fingerprint": "f536ef8b7b763f16db3e438227dbb879f41c7077",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/armiya-i-opk/28387741",
+      "published_utc": "2026-12-05T14:30:29Z",
+      "title_en": "ВС РФ поразили судно, доставлявшее военные грузы на Украину",
+      "lead_en": "Российские силы ударили по сухогрузу в Черном море, уточнили в Минобороны",
+      "title_raw": "ВС РФ поразили судно, доставлявшее военные грузы на Украину",
+      "lead_raw": "Российские силы ударили по сухогрузу в Черном море, уточнили в Минобороны",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "4a3187b748768598b2e275b61e59a6dfe217c231",
+      "fingerprint": "8332627748211f9e7d8e1b8a2d6b4153d8c66e16",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28387731",
+      "published_utc": "2026-12-05T14:28:31Z",
+      "title_en": "Россия и Катар выступили против боевых действий в зоне Персидского залива",
+      "lead_en": "В ходе общения министра иностранных дел РФ Сергея Лаврова с катарской стороной были \"предметно рассмотрены актуальные вопросы дальнейшего укрепления многоплановых российско-катарских отношений в русле достигнутых договоренностей\", отметили в МИД",
+      "title_raw": "Россия и Катар выступили против боевых действий в зоне Персидского залива",
+      "lead_raw": "В ходе общения министра иностранных дел РФ Сергея Лаврова с катарской стороной были \"предметно рассмотрены актуальные вопросы дальнейшего укрепления многоплановых российско-катарских отношений в русле достигнутых договоренностей\", отметили в МИД",
+      "topic_scores": {
+        "diplomacy": 2,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "79dc9ee49b8863018419222b442580ea5ecc3990",
+      "fingerprint": "1a34dbc47b6e3ce746541c20715bbee5ea744b49",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28387713",
+      "published_utc": "2026-12-05T14:27:00Z",
+      "title_en": "Гущина рассказала о подготовке к чемпионату России после перехода к Рукавицыну",
+      "lead_en": "Ранее фигуристка работала под руководством Александрины Дегтяревой",
+      "title_raw": "Гущина рассказала о подготовке к чемпионату России после перехода к Рукавицыну",
+      "lead_raw": "Ранее фигуристка работала под руководством Александрины Дегтяревой",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "1f9e1596d9beb37c186c9382e8a6e0ec13ce26c3",
+      "fingerprint": "301fe8b0f1035f71519b272ff0e46f790d44f0cc",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/kultura/28386991",
+      "published_utc": "2026-12-05T14:16:35Z",
+      "title_en": "ШОС и русскоговорящие страны увеличили число заявок на кинофестивале Хайнаня",
+      "lead_en": "В 2026 году Хайнаньский международный кинофестиваль пройдет в Санье 6-12 декабря",
+      "title_raw": "ШОС и русскоговорящие страны увеличили число заявок на кинофестивале Хайнаня",
+      "lead_raw": "В 2026 году Хайнаньский международный кинофестиваль пройдет в Санье 6-12 декабря",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "b99ea3498b39273e8c59f94d78cd3db89c4b0691",
+      "fingerprint": "4b5b715dbdf95892fad82238056f165fff98670f",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28387701",
+      "published_utc": "2026-12-05T14:14:37Z",
+      "title_en": "Ветераны Великой Отечественной войны в Армении получили поздравления от Путина",
+      "lead_en": "Послания от президента России передали по случаю 85-й годовщины со дня начала контрнаступления советских войск против немецко-фашистских войск в битве под Москвой",
+      "title_raw": "Ветераны Великой Отечественной войны в Армении получили поздравления от Путина",
+      "lead_raw": "Послания от президента России передали по случаю 85-й годовщины со дня начала контрнаступления советских войск против немецко-фашистских войск в битве под Москвой",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "cf8b1f8f346ec7d6e9e18ac15fdff09817b93497",
+      "fingerprint": "05aff783d022ca4dbfe0a36e3a7f03d41a815d0d",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28387707",
+      "published_utc": "2026-12-05T14:13:55Z",
+      "title_en": "\"Родина\" со счетом 7:3 разгромила ЦСКА в матче РПЛ",
+      "lead_en": "ЦСКА впервые пропустил семь мячей в матче чемпионата России",
+      "title_raw": "\"Родина\" со счетом 7:3 разгромила ЦСКА в матче РПЛ",
+      "lead_raw": "ЦСКА впервые пропустил семь мячей в матче чемпионата России",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "91b1b638b279ff72137f0ca74960b0c3769a604a",
+      "fingerprint": "7c09a321987cf5df863ef5185d41ae80ed126351",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28387699",
+      "published_utc": "2026-12-05T14:12:14Z",
+      "title_en": "Путин назвал неоспоримым преимуществом России компетенции в судостроении",
+      "lead_en": "Они дают возможность реализовывать масштабные проекты развития в Арктике, отметил президент РФ",
+      "title_raw": "Путин назвал неоспоримым преимуществом России компетенции в судостроении",
+      "lead_raw": "Они дают возможность реализовывать масштабные проекты развития в Арктике, отметил президент РФ",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "e9f417cbd102547fa5aabade910200b01ff17833",
+      "fingerprint": "9eabdd1a9600e7d7e2c31ddcf4dd1b92602cc29e",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28387695",
+      "published_utc": "2026-12-05T14:11:44Z",
+      "title_en": "Путин: Россия будет создавать новые центры логистики и обновлять города на СМП",
+      "lead_en": "Президент сообщил, что решением всех этих задач будут системно заниматься в предстоящие годы",
+      "title_raw": "Путин: Россия будет создавать новые центры логистики и обновлять города на СМП",
+      "lead_raw": "Президент сообщил, что решением всех этих задач будут системно заниматься в предстоящие годы",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "fe04c043e99153946cad3bdc84c8fceab1876172",
+      "fingerprint": "a3de73899faf91dcd6a3fa9088d24f320d0e8568",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28387693",
+      "published_utc": "2026-12-05T14:11:35Z",
+      "title_en": "Путин: Россия укрепляет статус ведущей арктической державы",
+      "lead_en": "Президент назвал РФ государством, обладающим уникальным атомным ледокольным флотом",
+      "title_raw": "Путин: Россия укрепляет статус ведущей арктической державы",
+      "lead_raw": "Президент назвал РФ государством, обладающим уникальным атомным ледокольным флотом",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "2c348761417e2d05938c05a4cbfa3b9e23e4fee7",
+      "fingerprint": "46ce5b0c4fc30d35eb49a31d0ffdb1de399062eb",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28387679",
+      "published_utc": "2026-12-05T14:08:38Z",
+      "title_en": "Оверчук рассказал о востребованности добровольческих программ РФ за рубежом",
+      "lead_en": "Россия обладает широким спектром возможностей для реализации идей в области международного гуманитарного сотрудничества, отметил вице-премьер РФ",
+      "title_raw": "Оверчук рассказал о востребованности добровольческих программ РФ за рубежом",
+      "lead_raw": "Россия обладает широким спектром возможностей для реализации идей в области международного гуманитарного сотрудничества, отметил вице-премьер РФ",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "e1836e269c28c4fd11b00bd7e825e100d5f90d42",
+      "fingerprint": "71193f2842b0cc76f56405b60b0785e912670c26",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28387685",
+      "published_utc": "2026-12-05T14:06:49Z",
+      "title_en": "ЦСКА впервые пропустил 7 голов в чемпионате России по футболу",
+      "lead_en": "Это произошло в игре со столичной \"Родиной\"",
+      "title_raw": "ЦСКА впервые пропустил 7 голов в чемпионате России по футболу",
+      "lead_raw": "Это произошло в игре со столичной \"Родиной\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "72ba3f213e78fc605ddd8df8e4228042b0da79d7",
+      "fingerprint": "f1974271661c8b28257afc1d0939cc5fc170cca6",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28387677",
+      "published_utc": "2026-12-05T14:05:46Z",
+      "title_en": "Кириенко исполнит желания трех детей",
+      "lead_en": "Первый заместитель руководителя администрации президента РФ поучаствовал во всероссийской новогодней акции \"Елка желаний\"",
+      "title_raw": "Кириенко исполнит желания трех детей",
+      "lead_raw": "Первый заместитель руководителя администрации президента РФ поучаствовал во всероссийской новогодней акции \"Елка желаний\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "3f505ea4d19bb217cf471828157a075da9a6e9a6",
+      "fingerprint": "86629e83c094f14f91e1d44a597911fdce51ca93",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28387675",
+      "published_utc": "2026-12-05T14:05:19Z",
+      "title_en": "Китайский сухопутный порт Шицзячжуан и РЖД запустили новый маршрут",
+      "lead_en": "Первый китайско-российский экспресс отправил в РФ одежду и бытовую технику, сообщило Центральное телевидение Китая",
+      "title_raw": "Китайский сухопутный порт Шицзячжуан и РЖД запустили новый маршрут",
+      "lead_raw": "Первый китайско-российский экспресс отправил в РФ одежду и бытовую технику, сообщило Центральное телевидение Китая",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "54d43f5ce7d3a00d223d4064656a8e8998684ecc",
+      "fingerprint": "0cc8780b650eaee8dcb2d1833d55e6f2657bb2bf",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28387651",
+      "published_utc": "2026-12-05T13:58:28Z",
+      "title_en": "Лихачев не исключил партнерства с США в сфере развития ледоколов",
+      "lead_en": "Если российские ледоколы проекта 22220 \"вызывают зависть\", то \"Лидер\" \"для мирового судостроения - это вообще фантастика\", отметил гендиректор Росатома",
+      "title_raw": "Лихачев не исключил партнерства с США в сфере развития ледоколов",
+      "lead_raw": "Если российские ледоколы проекта 22220 \"вызывают зависть\", то \"Лидер\" \"для мирового судостроения - это вообще фантастика\", отметил гендиректор Росатома",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "19a376f07b29524a72b641613f5f266df11cc283",
+      "fingerprint": "6abf60f153228d1af1c84ba4573d236aa5014830",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28387467",
+      "published_utc": "2026-12-05T13:50:44Z",
+      "title_en": "Путин дал старт спуску на воду ледокола \"Ленинград\". Видеотрансляция",
+      "lead_en": "Россия уверенно удерживает и укрепляет статус ведущей арктической державы, отметил президент",
+      "title_raw": "Путин дал старт спуску на воду ледокола \"Ленинград\". Видеотрансляция",
+      "lead_raw": "Россия уверенно удерживает и укрепляет статус ведущей арктической державы, отметил президент",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "8a368ff720cfa618a9d9eff5b0f79c54981cf450",
+      "fingerprint": "e6c80d33ebd17c7c80c7fe6487ae1715ddee08b1",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230103",
+      "published_utc": "2026-12-05T13:20:40Z",
+      "title_en": "Putin working in St. Petersburg today — Kremlin",
+      "lead_en": "Russian President would meet with young scientists at the Congress of Young Scientists and attend the launch of the nuclear-powered icebreaker Leningrad, which will join Russia’s nuclear-powered icebreaker fleet",
+      "title_raw": "Putin working in St. Petersburg today — Kremlin",
+      "lead_raw": "Russian President would meet with young scientists at the Congress of Young Scientists and attend the launch of the nuclear-powered icebreaker Leningrad, which will join Russia’s nuclear-powered icebreaker fleet",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "4ee9a3525c6ddf8ccc3bf6058a3faa61db89d410",
+      "fingerprint": "ebc078871f661539a397467ee0a30e27c3e90de2",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230101",
+      "published_utc": "2026-12-05T13:17:43Z",
+      "title_en": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
+      "lead_en": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly and openly, without any precond",
+      "title_raw": "Russia views US actions realistically, prioritizes people in Ukraine settlement — Lavrov",
+      "lead_raw": "Russian Foreign Minister said the trilateral meeting between Russian President Vladimir Putin, Trump and Chinese President Xi Jinping at the APEC summit in Shenzhen aimed to restore trust, with the three leaders presenting their positions \"honestly and openly, without any precond",
+      "topic_scores": {
+        "diplomacy": 2,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "5849c35bf0b84b19ca359846e522f66101a667d8",
+      "fingerprint": "683b737eb173493c3941428453435e4e450c3cad",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230099",
+      "published_utc": "2026-12-05T12:45:35Z",
+      "title_en": "Lavrov says Russia never to allow Ukraine to join NATO",
+      "lead_en": "Russian Foreign Minister also said that Russia highly values the position of US President Donald Trump’s administration, which takes into account the root causes of the conflict around Ukraine",
+      "title_raw": "Lavrov says Russia never to allow Ukraine to join NATO",
+      "lead_raw": "Russian Foreign Minister also said that Russia highly values the position of US President Donald Trump’s administration, which takes into account the root causes of the conflict around Ukraine",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "eeba1ec0875f28bd571f656e1153b608e5935faa",
+      "fingerprint": "88ad67669560dd8a36b7f1d1877dce4646cbfc9e",
+      "source": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
+      "published_utc": "2026-12-05T12:37:51Z",
+      "title_en": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+      "lead_en": "Officials said Russia fired 25 cruise missiles, 123 long-range drones and an unspecified number of ballistic missiles.",
+      "title_raw": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+      "lead_raw": "Officials said Russia fired 25 cruise missiles, 123 long-range drones and an unspecified number of ballistic missiles.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 2
+      },
+      "topics": [
+        "military",
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "e85fdb575b6c94d5b94b2382f7d99a27fb0b6ee6",
+      "fingerprint": "ee6e529502c932d459a7bb902a80e217df90c5c9",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230097",
+      "published_utc": "2026-12-05T12:26:12Z",
+      "title_en": "Talks with Europeans may be pointless given their stance, Kremlin spokesman says",
+      "lead_en": "Russia now has a deeper understanding of the stance of some European leaders, based on the leaked phone conversation between Burnham and Macron, said Dmitry Peskov",
+      "title_raw": "Talks with Europeans may be pointless given their stance, Kremlin spokesman says",
+      "lead_raw": "Russia now has a deeper understanding of the stance of some European leaders, based on the leaked phone conversation between Burnham and Macron, said Dmitry Peskov",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "c042e76e939705e3060c73945ea4689f6eea2021",
+      "fingerprint": "175bd145a1dbdcafa7209843908c4e87c865bade",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/defense/2230095",
+      "published_utc": "2026-12-05T12:09:18Z",
+      "title_en": "Ukraine loses around 1,115 troops, 324 drones in past day — Russian Defense Ministry",
+      "lead_en": "That's more than 150 troops in Battlegroup North’s area of responsibility, up to 220 in West’s, more than 180 in South’s, up to 335 in Center’s, up to 195 in East’s and up to 35 in Dnepr’s area",
+      "title_raw": "Ukraine loses around 1,115 troops, 324 drones in past day — Russian Defense Ministry",
+      "lead_raw": "That's more than 150 troops in Battlegroup North’s area of responsibility, up to 220 in West’s, more than 180 in South’s, up to 335 in Center’s, up to 195 in East’s and up to 35 in Dnepr’s area",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "615e2d2fdbc84b96588b9c19463efc816d4d5e80",
+      "fingerprint": "16945270bbb663136bf56fc9604c66920aebf542",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/defense/2230093",
+      "published_utc": "2026-12-05T12:06:45Z",
+      "title_en": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
+      "lead_en": "Also temporary deployment sites of Ukrainian armed formations and foreign mercenaries were struck",
+      "title_raw": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
+      "lead_raw": "Also temporary deployment sites of Ukrainian armed formations and foreign mercenaries were struck",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "ccd7adfbffb9f9f2a6573a5dc9ac39961a40ff8f",
+      "fingerprint": "c77bf53559cbb53959e9af5f318f5f30485d97d3",
+      "source": "RT",
+      "url": "https://rt-english.com/news/649715-us-space-weapons-zakharova",
+      "published_utc": "2026-12-05T11:00:23Z",
+      "title_en": "Moscow sounds alarm over US space weapons tests",
+      "lead_en": "The US space weapons tests are pushing the world closer to a “point of no return,” the Russian Foreign Ministry spokeswoman has warned Read Full Article at RT.com",
+      "title_raw": "Moscow sounds alarm over US space weapons tests",
+      "lead_raw": "The US space weapons tests are pushing the world closer to a “point of no return,” the Russian Foreign Ministry spokeswoman has warned Read Full Article at RT.com",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "c37c7593a5d6d0e8096b43c6782d54d9b529f5f3",
+      "fingerprint": "3523da99a10a0a4fb97294eddfb5855075b67044",
+      "source": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/05/russian-born-financier-fide-president-faces-fraud-charges-in-u-s-a812458",
+      "published_utc": "2026-12-05T10:56:50Z",
+      "title_en": "Russian-Born Financier, FIDE President Faces Fraud Charges in U.S.",
+      "lead_en": "Turlov’s company, Freedom Holding, is accused of owing customers around $4 billion in securities.",
+      "title_raw": "Russian-Born Financier, FIDE President Faces Fraud Charges in U.S.",
+      "lead_raw": "Turlov’s company, Freedom Holding, is accused of owing customers around $4 billion in securities.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "bde85dbceef9df2af436b5579cdeaf9bb53997eb",
+      "fingerprint": "9884e39efd64501a01708ab2720e6d53d4696959",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/world/2230083",
+      "published_utc": "2026-12-05T10:55:07Z",
+      "title_en": "NATO reconnaissance aircraft spotted near Kaliningrad Region for second time this month",
+      "lead_en": "This is the second appearance of the Bombardier ARTEMIS II near the Russian region since the beginning of December, a source in air traffic control services told",
+      "title_raw": "NATO reconnaissance aircraft spotted near Kaliningrad Region for second time this month",
+      "lead_raw": "This is the second appearance of the Bombardier ARTEMIS II near the Russian region since the beginning of December, a source in air traffic control services told",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "0521da4ba28f36a7db743a4dbdb74a891863d0db",
+      "fingerprint": "920a407d8842f3247e8e43a187100e884e507bbb",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/world/2230079",
+      "published_utc": "2026-12-05T09:46:19Z",
+      "title_en": "US envoy to NATO says alliance has no plans to attack Kaliningrad",
+      "lead_en": "We have no interest in doing anything offensive or threatening to Russia, Matthew Whitaker said",
+      "title_raw": "US envoy to NATO says alliance has no plans to attack Kaliningrad",
+      "lead_raw": "We have no interest in doing anything offensive or threatening to Russia, Matthew Whitaker said",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "91fe9100ae70bef2691e2ce10dd9bc096a90fbe0",
+      "fingerprint": "05fbfac9fa00fb35e66a8bc1040c49a968c149f0",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230075",
+      "published_utc": "2026-12-05T09:39:17Z",
+      "title_en": "Russian Foreign Minister Sergey Lavrov arrives at venue of Doha Forum",
+      "lead_en": "According to the forum’s program, Lavrov is scheduled to speak at a question-and-answer session today",
+      "title_raw": "Russian Foreign Minister Sergey Lavrov arrives at venue of Doha Forum",
+      "lead_raw": "According to the forum’s program, Lavrov is scheduled to speak at a question-and-answer session today",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "d1c9ec15a501e261f82f18a7f41cd3ab81cf03c8",
+      "fingerprint": "53b66bfb196b6513f9d24b844d2c0b28a89927d9",
+      "source": "RT",
+      "url": "https://rt-english.com/news/649710-poland-moves-ban-russian-athletes",
+      "published_utc": "2026-12-05T08:06:56Z",
+      "title_en": "EU nation considers total ban on Russian athletes",
+      "lead_en": "Poland’s sports ministry has urged organizers to ban Russian athletes from all competitions, including those competing under neutral status Read Full Article at RT.com",
+      "title_raw": "EU nation considers total ban on Russian athletes",
+      "lead_raw": "Poland’s sports ministry has urged organizers to ban Russian athletes from all competitions, including those competing under neutral status Read Full Article at RT.com",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "7354435c6cdad7501222127ecc0209313f4a8f11",
+      "fingerprint": "1fc6aa8b5784752fd10b0d8b29a2a48ab35f6003",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/defense/2230063",
+      "published_utc": "2026-12-05T07:41:46Z",
+      "title_en": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel — top brass",
+      "lead_en": "The strikes hit three power substations: a 110 kV facility in Manchenki, Kharkov Region, and 330 kV substations in Novovolynsk, Volyn Region, and Konotop, Sumy Region",
+      "title_raw": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel — top brass",
+      "lead_raw": "The strikes hit three power substations: a 110 kV facility in Manchenki, Kharkov Region, and 330 kV substations in Novovolynsk, Volyn Region, and Konotop, Sumy Region",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "d8ca9856e258abe862249084ae4b1a7d5e0dc827",
+      "fingerprint": "299219d2019bea9d5f94add13771b7dd23432a5e",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2230059",
+      "published_utc": "2026-12-05T07:20:01Z",
+      "title_en": "Putin assured Europe 10 times in 18 months that Russia has no plans to attack it",
+      "lead_en": "Russian President has repeatedly dismissed claims of Russian plans to attack NATO or European countries as \"nonsense,\" \"a complete provocation\" and \"an incredible lie.\"",
+      "title_raw": "Putin assured Europe 10 times in 18 months that Russia has no plans to attack it",
+      "lead_raw": "Russian President has repeatedly dismissed claims of Russian plans to attack NATO or European countries as \"nonsense,\" \"a complete provocation\" and \"an incredible lie.\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
     {
       "id": "ad7d26e145a4102765c610b4d90cb7be35885088",
       "fingerprint": "f027f8d9a5b4753962124d4dacc2e1f1ac5be9d8",
@@ -5153,1467 +6136,6 @@
         "diplomacy"
       ],
       "primary_topic": "diplomacy"
-    },
-    {
-      "id": "e76f34f903c7ec5ca430df3c54dc21e6f42882b7",
-      "fingerprint": "dee55b1175e85f91c9eb72ad4b7665f27e34dc9e",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229205",
-      "published_utc": "2026-12-03T16:00:29Z",
-      "title_en": "Ambassador calls accusations of Russia's strikes on diplomatic missions in Kiev unfounded",
-      "lead_en": "\"Russia has never carried out and does not carry out strikes against civilian facilities in Ukraine,\" Sergey Nechayev said",
-      "title_raw": "Ambassador calls accusations of Russia's strikes on diplomatic missions in Kiev unfounded",
-      "lead_raw": "\"Russia has never carried out and does not carry out strikes against civilian facilities in Ukraine,\" Sergey Nechayev said",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "16ccbb8948ca72b336ebc57b6bc7368642d901ed",
-      "fingerprint": "cbe932e7828ff40b2a54ffe9d9ccb1e3c27d71bf",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/second-crimean-tatar-political-prisoner-dies-in-russian-custody-in-a-week-a812446",
-      "published_utc": "2026-12-03T15:51:07Z",
-      "title_en": "Second Crimean Tatar Political Prisoner Dies in Russian Custody in a Week",
-      "lead_en": "Lenur Khalilov, 58, died at a prison hospital in the northern Russian city of Arkhangelsk one week before a scheduled appeal hearing for medical release.",
-      "title_raw": "Second Crimean Tatar Political Prisoner Dies in Russian Custody in a Week",
-      "lead_raw": "Lenur Khalilov, 58, died at a prison hospital in the northern Russian city of Arkhangelsk one week before a scheduled appeal hearing for medical release.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "b4463bc54caa151f6a2f3adfacf77912551d9a93",
-      "fingerprint": "e1fae00ffb090cb7d93eb5440934ed3ed4374c43",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229201",
-      "published_utc": "2026-12-03T15:48:11Z",
-      "title_en": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
-      "lead_en": "Russia must be prepared for the harshest and most decisive countermeasures in the event of any hypothetical attempt to blockade Kaliningrad or Crimea",
-      "title_raw": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
-      "lead_raw": "Russia must be prepared for the harshest and most decisive countermeasures in the event of any hypothetical attempt to blockade Kaliningrad or Crimea",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "b16d14aee8b781c80fed0e4f793f9fbb47c8e409",
-      "fingerprint": "fa495dd71cbcab0cd598c3d3a8be85f0d940c5b0",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229197",
-      "published_utc": "2026-12-03T15:31:31Z",
-      "title_en": "UN Security Council should assess Macron-Burnham talk — Russian lawmaker",
-      "lead_en": "According to Andrey Klimov, London and Paris are once again seeking to build a \"military fist\" at Germany's expense to use against Russia",
-      "title_raw": "UN Security Council should assess Macron-Burnham talk — Russian lawmaker",
-      "lead_raw": "According to Andrey Klimov, London and Paris are once again seeking to build a \"military fist\" at Germany's expense to use against Russia",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "e79f81f517062565e4d716a1a3442807a975c786",
-      "fingerprint": "ddeb9a05831d4d94d69f4cbb6201d9e6699bdb65",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/defense/2229191",
-      "published_utc": "2026-12-03T15:28:37Z",
-      "title_en": "Russian forces hit substations in Kiev, Kiev Region powering Ukrainian defense plants",
-      "lead_en": "Russian forces also struck a data processing center in the Kiev Region used by the Ukrainian army",
-      "title_raw": "Russian forces hit substations in Kiev, Kiev Region powering Ukrainian defense plants",
-      "lead_raw": "Russian forces also struck a data processing center in the Kiev Region used by the Ukrainian army",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "2c298c34c286a74edbf58b605c54927fb798f67e",
-      "fingerprint": "6a15ebdc167f52a64988dcd027b03218b6c666d0",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/eu-ministers-agree-to-further-tighten-visa-restrictions-for-russians-a812445",
-      "published_utc": "2026-12-03T15:20:52Z",
-      "title_en": "EU Ministers Agree to Further Tighten Visa Restrictions for Russians",
-      "lead_en": "Among the measures are plans to reduce visas for non-essential travel, such as tourism, to a minimum, officials said.",
-      "title_raw": "EU Ministers Agree to Further Tighten Visa Restrictions for Russians",
-      "lead_raw": "Among the measures are plans to reduce visas for non-essential travel, such as tourism, to a minimum, officials said.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "ff90fd8d53f78311b9cb99bbd5c8c8489f62bc2e",
-      "fingerprint": "0085e623abab95e9c7629b528e1a1eae298f1be3",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229183",
-      "published_utc": "2026-12-03T15:19:28Z",
-      "title_en": "Macron-Burnham transcript, Poland’s military plans top agenda of Kremlin briefing",
-      "lead_en": "Russia still faces the threat of drone attacks, Dmitry Peskov said",
-      "title_raw": "Macron-Burnham transcript, Poland’s military plans top agenda of Kremlin briefing",
-      "lead_raw": "Russia still faces the threat of drone attacks, Dmitry Peskov said",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "d6d3a68c1b32962035fda080738bf24064d41202",
-      "fingerprint": "cad1318c5368d9e5362f45115da5de5a11020f7d",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229187",
-      "published_utc": "2026-12-03T15:19:17Z",
-      "title_en": "Crimea, Kaliningrad will always remain part of Russia — Kaliningrad's lawmaker",
-      "lead_en": "Yevgeny Mishin pointed to Western aggression toward Russia and the Kaliningrad Region",
-      "title_raw": "Crimea, Kaliningrad will always remain part of Russia — Kaliningrad's lawmaker",
-      "lead_raw": "Yevgeny Mishin pointed to Western aggression toward Russia and the Kaliningrad Region",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "52aea5922d491ccf99d5c6925fd9224be289b0cb",
-      "fingerprint": "422d5b1ed7931e29ef3d78fa08b5e95cc8438cde",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/potanin-v-potanina-londongrad-s-most-expensive-divorce-a812444",
-      "published_utc": "2026-12-03T15:11:53Z",
-      "title_en": "Potanin v. Potanina: Londongrad’s Most Expensive Divorce",
-      "lead_en": "More than a decade after divorcing metals billionaire Vladimir Potanin in Russia, Natalia Potanina is seeking $2.9 billion from him in a city long favored by Russia’s wealthy elite.",
-      "title_raw": "Potanin v. Potanina: Londongrad’s Most Expensive Divorce",
-      "lead_raw": "More than a decade after divorcing metals billionaire Vladimir Potanin in Russia, Natalia Potanina is seeking $2.9 billion from him in a city long favored by Russia’s wealthy elite.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "68d8cf55e4d780a0659e5a4cffa6d49da0e3950f",
-      "fingerprint": "246cb78595773722d2875660fffaa12d641fa48b",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/potanina-v-potanin-londongrad-s-most-expensive-divorce-a812444",
-      "published_utc": "2026-12-03T15:11:53Z",
-      "title_en": "Potanina v. Potanin: Londongrad’s Most Expensive Divorce",
-      "lead_en": "More than a decade after divorcing metals billionaire Vladimir Potanin in Russia, Natalia Potanina is seeking $2.9 billion from him in a city long favored by Russia’s wealthy elite.",
-      "title_raw": "Potanina v. Potanin: Londongrad’s Most Expensive Divorce",
-      "lead_raw": "More than a decade after divorcing metals billionaire Vladimir Potanin in Russia, Natalia Potanina is seeking $2.9 billion from him in a city long favored by Russia’s wealthy elite.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "c257ecb593f974085d2427a7865e5fc3a46430f4",
-      "fingerprint": "f3e36e18996aafa1a963da405892021afbba3da2",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229181",
-      "published_utc": "2026-12-03T15:10:48Z",
-      "title_en": "Russian Foreign Ministry summons French, British ambassadors",
-      "lead_en": "The reason was the content of the conversation between President Emmanuel Macron and British Prime Minister Andy Burnham",
-      "title_raw": "Russian Foreign Ministry summons French, British ambassadors",
-      "lead_raw": "The reason was the content of the conversation between President Emmanuel Macron and British Prime Minister Andy Burnham",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "e14f58a762b19c394030fa10516692979e00d365",
-      "fingerprint": "a7490731acdb55f8c4d0ca14ecf01a191075e1ee",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229171",
-      "published_utc": "2026-12-03T15:04:44Z",
-      "title_en": "Crimea, Kaliningrad blockade would 'directly trigger' Russia’s nuclear doctrine — senator",
-      "lead_en": "This would constitute an encroachment on Russia's territorial integrity, Konstantin Kosachev said",
-      "title_raw": "Crimea, Kaliningrad blockade would 'directly trigger' Russia’s nuclear doctrine — senator",
-      "lead_raw": "This would constitute an encroachment on Russia's territorial integrity, Konstantin Kosachev said",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "b71296800d3f9256b3ee1f5611c6b8fccead8a81",
-      "fingerprint": "4e0cd01f40ba5e050546b8294957cad0c9255514",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/society/2229167",
-      "published_utc": "2026-12-03T15:03:01Z",
-      "title_en": "Putin’s Direct Line receives more than 1 million submissions",
-      "lead_en": "Russians began submitting questions for the \"Year-End Recap with Vladimir Putin\" program on November 27",
-      "title_raw": "Putin’s Direct Line receives more than 1 million submissions",
-      "lead_raw": "Russians began submitting questions for the \"Year-End Recap with Vladimir Putin\" program on November 27",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "67ecaf1e3ce517ffb79e6af9ebe840a46a8ed4e4",
-      "fingerprint": "655fd3a5d81734eea627ec08d625e78c02a83f61",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229165",
-      "published_utc": "2026-12-03T15:00:52Z",
-      "title_en": "Hungary looks for alternatives to Russian gas — minister",
-      "lead_en": "Istvan Kapitany said that Hungary is connected by gas pipelines to all of its neighbors except Slovenia, which creates opportunities to expand the number of fuel sources and transport routes",
-      "title_raw": "Hungary looks for alternatives to Russian gas — minister",
-      "lead_raw": "Istvan Kapitany said that Hungary is connected by gas pipelines to all of its neighbors except Slovenia, which creates opportunities to expand the number of fuel sources and transport routes",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 3,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "8727a0af49481e64d8645806d643b6529a6d6f0e",
-      "fingerprint": "75cada8db73cd735e6b0c161364986851c990481",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/sports/2229143",
-      "published_utc": "2026-12-03T14:40:43Z",
-      "title_en": "Russia's Egor Kornev wins second gold at World Short Course Swimming Championships",
-      "lead_en": "Egor Kornev clocked a time of 44.66 seconds, setting a championship record",
-      "title_raw": "Russia's Egor Kornev wins second gold at World Short Course Swimming Championships",
-      "lead_raw": "Egor Kornev clocked a time of 44.66 seconds, setting a championship record",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "54a07329e458c69cbe719b2000cbdc6ef9349a29",
-      "fingerprint": "8a55e0824486d9c38649ce5dc50382072ebb4ddd",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229129",
-      "published_utc": "2026-12-03T14:33:08Z",
-      "title_en": "Senior diplomat accuses West, Europe of demonizing Russia, prolonging Ukraine conflict",
-      "lead_en": "The EU is rapidly turning into a military bloc relying on the Cold War playbook, Alexander Grushko said",
-      "title_raw": "Senior diplomat accuses West, Europe of demonizing Russia, prolonging Ukraine conflict",
-      "lead_raw": "The EU is rapidly turning into a military bloc relying on the Cold War playbook, Alexander Grushko said",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "95f80fb1150eeca98c33ec315566532b447be9d6",
-      "fingerprint": "2ba77b29ebc04bedd93394f2ae3d9ef8f1ff6b23",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229127",
-      "published_utc": "2026-12-03T14:28:25Z",
-      "title_en": "Expert estimates Russian market’s cybersecurity against AI-driven threats at up to 50%",
-      "lead_en": "It is necessary to develop new encryption methods that are resistant to AI-driven hacking, Denis Kuskov, CEO of the Telecom Daily information and analytical agency, said",
-      "title_raw": "Expert estimates Russian market’s cybersecurity against AI-driven threats at up to 50%",
-      "lead_raw": "It is necessary to develop new encryption methods that are resistant to AI-driven hacking, Denis Kuskov, CEO of the Telecom Daily information and analytical agency, said",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "9058842da6452d54c37e011875a5c56dfacc734c",
-      "fingerprint": "b411aaff869e4c8a439ee9c90559568787587d98",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229119",
-      "published_utc": "2026-12-03T14:24:14Z",
-      "title_en": "Europe not ready for Moscow's response in Kaliningrad-seizure scenario — Russian officer",
-      "lead_en": "Russia will respond severely, Sergey Lipovoy said",
-      "title_raw": "Europe not ready for Moscow's response in Kaliningrad-seizure scenario — Russian officer",
-      "lead_raw": "Russia will respond severely, Sergey Lipovoy said",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "2eb6badec01655cd8d5fc94c104d2440983f1632",
-      "fingerprint": "e2c24e3e551a557321536b0894f088f23e799e35",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/world/2229117",
-      "published_utc": "2026-12-03T14:22:41Z",
-      "title_en": "Zelensky’s adviser says Western missiles not surefire against Russian drones",
-      "lead_en": "According to Sergey Beskrestnov, Russian drones \"fly at an altitude of five to eight kilometers across the entire country\"",
-      "title_raw": "Zelensky’s adviser says Western missiles not surefire against Russian drones",
-      "lead_raw": "According to Sergey Beskrestnov, Russian drones \"fly at an altitude of five to eight kilometers across the entire country\"",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 1
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "34dd014698bbf569caf89d8fbbe4b8fa28ffbb8d",
-      "fingerprint": "7f5aec458d75fa8830dbfdb006b2a96668b6b0d5",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229115",
-      "published_utc": "2026-12-03T14:20:37Z",
-      "title_en": "Moscow reminds Warsaw of USSR's sacrifices for future of Poland, whole Europe",
-      "lead_en": "Radoslaw Sikorsky addressed Alexander Grushko with a personal question about what the Russian diplomat would tell his grandchildren about the Ukrainian conflict",
-      "title_raw": "Moscow reminds Warsaw of USSR's sacrifices for future of Poland, whole Europe",
-      "lead_raw": "Radoslaw Sikorsky addressed Alexander Grushko with a personal question about what the Russian diplomat would tell his grandchildren about the Ukrainian conflict",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "9fe84c57b5ef707c02013fe349a1d11cf78f0d98",
-      "fingerprint": "6d998c9218c71a697d5344bc7dd5400e96249a26",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229105",
-      "published_utc": "2026-12-03T14:05:05Z",
-      "title_en": "KazTransOil boosts oil transshipment into CPC system by 20% to 4.267 mln tons in 11M 2026",
-      "lead_en": "The company carried out the transit of Russian oil to Kyrgyzstan for the first time, transporting 60,000 tons along this route over the first 11 months",
-      "title_raw": "KazTransOil boosts oil transshipment into CPC system by 20% to 4.267 mln tons in 11M 2026",
-      "lead_raw": "The company carried out the transit of Russian oil to Kyrgyzstan for the first time, transporting 60,000 tons along this route over the first 11 months",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "f9f4f8ba270e1e319e075a658761824c4480aff7",
-      "fingerprint": "aa348b9dacd6b88324bcfc3e8dbfe9c7f7bcac64",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229107",
-      "published_utc": "2026-12-03T14:04:44Z",
-      "title_en": "Bank of Russia purchases yuan worth $182 mln with settlements on December 2",
-      "lead_en": "The regulator also purchased yuan on the domestic market with settlements on December 1 in the amount of 15.1 bln rubles",
-      "title_raw": "Bank of Russia purchases yuan worth $182 mln with settlements on December 2",
-      "lead_raw": "The regulator also purchased yuan on the domestic market with settlements on December 1 in the amount of 15.1 bln rubles",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "local_events": 0
-      },
-      "topics": [
-        "economy"
-      ],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "c242dbc8fd45136754822898c345a317adff43fe",
-      "fingerprint": "7a21d5ebb40d232fa104f9d6715d94477e52ad9a",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442",
-      "published_utc": "2026-12-03T13:45:22Z",
-      "title_en": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
-      "lead_en": "German Defense Minister Boris Pistorius said the incident was part of hybrid warfare that Western governments accuse Russia of waging against them.",
-      "title_raw": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
-      "lead_raw": "German Defense Minister Boris Pistorius said the incident was part of hybrid warfare that Western governments accuse Russia of waging against them.",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "b31687e1dd49c4187e67fbfc42c66258d71a85ca",
-      "fingerprint": "04f598b737ebef5c3ec2611b7f5f03c0dd32aefa",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/world/2229079",
-      "published_utc": "2026-12-03T13:38:16Z",
-      "title_en": "Syria refused to recognize debts to Russia, Iran",
-      "lead_en": "According to World Bank data, Syria's debt to Russia amounted to around $1.2 bln at the end of 2024",
-      "title_raw": "Syria refused to recognize debts to Russia, Iran",
-      "lead_raw": "According to World Bank data, Syria's debt to Russia amounted to around $1.2 bln at the end of 2024",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "babe417137a10b3102bb8a5dbea0b8e6c2b8b641",
-      "fingerprint": "dc810294fde7edda59fadf7c3eec0c421071e97a",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229043",
-      "published_utc": "2026-12-03T13:18:57Z",
-      "title_en": "Europe must work with Russia on continental security framework — envoy",
-      "lead_en": "Russian Ambassador to Germany Sergey Nechayev expressed hope that level-headed politicians would take a pragmatic approach to this issue",
-      "title_raw": "Europe must work with Russia on continental security framework — envoy",
-      "lead_raw": "Russian Ambassador to Germany Sergey Nechayev expressed hope that level-headed politicians would take a pragmatic approach to this issue",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "military"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "76423635f554afee6192a3b5b3763fec471d5d26",
-      "fingerprint": "8e7a77751da6ea1e62c422ef4930b7a545154433",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229039",
-      "published_utc": "2026-12-03T13:14:41Z",
-      "title_en": "Russia’s international reserves down by $21.3 bln in one week to $678 bln — Central Bank",
-      "lead_en": "As of November 20, Russia's international reserves equaled $699.4 bln",
-      "title_raw": "Russia’s international reserves down by $21.3 bln in one week to $678 bln — Central Bank",
-      "lead_raw": "As of November 20, Russia's international reserves equaled $699.4 bln",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "eab9ad905cd5fe6694a8fe69bb91addad5e8c9a4",
-      "fingerprint": "3df5f288d3a7fd78c736f131862ea5a91d177cb7",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229031",
-      "published_utc": "2026-12-03T13:09:23Z",
-      "title_en": "Thailand ready to become Russian agricultural products reexport hub",
-      "lead_en": "According to head of the Agroexport federal center Ilya Ilyushin, it can help process, reexport or export ready-made products to countries of the region",
-      "title_raw": "Thailand ready to become Russian agricultural products reexport hub",
-      "lead_raw": "According to head of the Agroexport federal center Ilya Ilyushin, it can help process, reexport or export ready-made products to countries of the region",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "c34ad46d352324468fe07da50f0c4a410c5d35b4",
-      "fingerprint": "6dfa6ca93d89467d017d6c91a089b378571cef64",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2229029",
-      "published_utc": "2026-12-03T13:04:24Z",
-      "title_en": "Lithuania taking aggressive posture by deploying its troops near Russian border — deputy",
-      "lead_en": "\"There are no threats or statements – neither political nor military – from the Russian Federation or the Kaliningrad Region,\" Yevgeny Mishin said",
-      "title_raw": "Lithuania taking aggressive posture by deploying its troops near Russian border — deputy",
-      "lead_raw": "\"There are no threats or statements – neither political nor military – from the Russian Federation or the Kaliningrad Region,\" Yevgeny Mishin said",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "767a4c49e8c231fc6e271773a9fd4368527eb3b9",
-      "fingerprint": "bc4783dda68332f2b33516708caa5d5f9d523e98",
-      "source": "RT",
-      "url": "https://rt-english.com/news/649649-macron-burnham-nuclear-peskov",
-      "published_utc": "2026-12-03T10:45:46Z",
-      "title_en": "Macron-Burnham call reveals Europe’s preparations for nuclear war with Russia – Kremlin",
-      "lead_en": "The transcript of a call between the French and British leaders reveals preparations for nuclear war with Russia, the Kremlin has said Read Full Article at RT.com",
-      "title_raw": "Macron-Burnham call reveals Europe’s preparations for nuclear war with Russia – Kremlin",
-      "lead_raw": "The transcript of a call between the French and British leaders reveals preparations for nuclear war with Russia, the Kremlin has said Read Full Article at RT.com",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "137598445ebaa58fc5257c61be6e8b10ac64a22e",
-      "fingerprint": "4de7112891b159536df1140ef52eb8a7e86ac365",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/russia-launches-new-satellites-for-starlink-rival-after-u-k-sanctions-a812439",
-      "published_utc": "2026-12-03T09:57:10Z",
-      "title_en": "Russia Launches New Satellites for Starlink Rival After U.K. Sanctions",
-      "lead_en": "The launch comes a day after the British government sanctioned Bureau 1440 and four other companies involved in the development of Rassvet.",
-      "title_raw": "Russia Launches New Satellites for Starlink Rival After U.K. Sanctions",
-      "lead_raw": "The launch comes a day after the British government sanctioned Bureau 1440 and four other companies involved in the development of Rassvet.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "a1406958eb355aef843ef5a78ed558675a2d0db7",
-      "fingerprint": "c47ed445b11e653eccbfb6d7bf0cbf3bd4a74710",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/armiya-i-opk/28380319",
-      "published_utc": "2026-12-03T09:55:43Z",
-      "title_en": "Командир Рэм рассказал об изменении логистики ВСУ в Славянско-Краматорской агломерации",
-      "lead_en": "При этом российские подразделения принимают успешные меры по нарушению логистики противника на данном участке фронта, отметил командир взвода ударных беспилотников полка беспилотных систем \"Буревестник\" Добровольческого корпуса Южной группировки войск",
-      "title_raw": "Командир Рэм рассказал об изменении логистики ВСУ в Славянско-Краматорской агломерации",
-      "lead_raw": "При этом российские подразделения принимают успешные меры по нарушению логистики противника на данном участке фронта, отметил командир взвода ударных беспилотников полка беспилотных систем \"Буревестник\" Добровольческого корпуса Южной группировки войск",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "a063e7d4888f0e40ea9342716aba89c61f26ec88",
-      "fingerprint": "5d0523cf290060ba65c13a3790ef2fa5d9df5dad",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/ekonomika/28380321",
-      "published_utc": "2026-12-03T09:53:19Z",
-      "title_en": "Посол РФ заявил о росте числа взаимных турпоездок между Россией и КНР примерно на 40%",
-      "lead_en": "Игорь Моргулов сообщил об этом на церемонии запуска тематического поезда Москвы в Пекинском метрополитене",
-      "title_raw": "Посол РФ заявил о росте числа взаимных турпоездок между Россией и КНР примерно на 40%",
-      "lead_raw": "Игорь Моргулов сообщил об этом на церемонии запуска тематического поезда Москвы в Пекинском метрополитене",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "846740e7fba1a45d3a3bc1356ded90364613c146",
-      "fingerprint": "13009668f3cd237fe2564b78f81fd102b991ca48",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/sport/28380435",
-      "published_utc": "2026-12-03T09:52:58Z",
-      "title_en": "ФХР объявила расширенный состав женской сборной России на Универсиаду",
-      "lead_en": "В список вошли 32 хоккеистки",
-      "title_raw": "ФХР объявила расширенный состав женской сборной России на Универсиаду",
-      "lead_raw": "В список вошли 32 хоккеистки",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "28d2f3ffdb52f0112ccea5c3ef4050d2b27e737c",
-      "fingerprint": "f65a544b49549a89ec1d4481cb6411c0eca10d8f",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/obschestvo/28380425",
-      "published_utc": "2026-12-03T09:50:32Z",
-      "title_en": "Попова: первые случаи заболевания новым вариантом коронавируса выявили в России",
-      "lead_en": "",
-      "title_raw": "Попова: первые случаи заболевания новым вариантом коронавируса выявили в России",
-      "lead_raw": "",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "756b8b13ebc89f4f2bc07395b1b2b022d29efcd5",
-      "fingerprint": "b69d18f7cc8975b56d02836282d4c35372e3d2f3",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/u-s-detains-channel-one-correspondent-in-washington-russian-embassy-a812438",
-      "published_utc": "2026-12-03T09:47:36Z",
-      "title_en": "U.S. Detains Channel One Correspondent in Washington – Russian Embassy",
-      "lead_en": "Neither DHS nor the State Department has commented publicly on the detention.",
-      "title_raw": "U.S. Detains Channel One Correspondent in Washington – Russian Embassy",
-      "lead_raw": "Neither DHS nor the State Department has commented publicly on the detention.",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "8eb19f5bdb124df7bf2d92a373aa7deb5af1b1e3",
-      "fingerprint": "601c6ab7738906031cde6dab8d8437a4a4de36f4",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/russian-state-tv-journalist-detained-in-united-states-embassy-says-a812438",
-      "published_utc": "2026-12-03T09:47:36Z",
-      "title_en": "Russian State TV Journalist Detained in United States, Embassy Says",
-      "lead_en": "U.S. law enforcement officials have not yet commented on the reported detention of Channel One correspondent Mikhail Akinchenko.",
-      "title_raw": "Russian State TV Journalist Detained in United States, Embassy Says",
-      "lead_raw": "U.S. law enforcement officials have not yet commented on the reported detention of Channel One correspondent Mikhail Akinchenko.",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "f1d73d7fbab5c8dca4c41f6ca1c109f15dc2a8f0",
-      "fingerprint": "395ef43e04648a842ed51d9213a8d9a84bd1a9e4",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/u-s-arrests-russian-state-tv-reporter-accusing-him-of-sanctions-violations-a812438",
-      "published_utc": "2026-12-03T09:47:36Z",
-      "title_en": "U.S. Arrests Russian State TV Reporter, Accusing Him of Sanctions Violations",
-      "lead_en": "U.S. law enforcement officials have not yet commented on the reported detention of Channel One correspondent Mikhail Akinchenko.",
-      "title_raw": "U.S. Arrests Russian State TV Reporter, Accusing Him of Sanctions Violations",
-      "lead_raw": "U.S. law enforcement officials have not yet commented on the reported detention of Channel One correspondent Mikhail Akinchenko.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "7678bbbcfe1b9112e43afe6a1d17bb5e8db7eb93",
-      "fingerprint": "2eb459af1d80702d80434d754ae9b9c73ba44979",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28380375",
-      "published_utc": "2026-12-03T09:47:34Z",
-      "title_en": "Российские пограничники и выбор между ЕС и ЕАЭС. Заявления Пашиняна",
-      "lead_en": "Армянская сторона предложила, чтобы российская компания занялась строительством станции метро \"Ачапняк\" в Ереване, сообщил армянский премьер",
-      "title_raw": "Российские пограничники и выбор между ЕС и ЕАЭС. Заявления Пашиняна",
-      "lead_raw": "Армянская сторона предложила, чтобы российская компания занялась строительством станции метро \"Ачапняк\" в Ереване, сообщил армянский премьер",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "f2e3e4f93d899e660c135f7ca5ff72b4eeb48b17",
-      "fingerprint": "bb5cd26a3cfa2a6a772630854a89d747e861302a",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/nauka/28380233",
-      "published_utc": "2026-12-03T09:45:13Z",
-      "title_en": "Чернышенко: число станций на СКИФе в перспективе должно увеличиться до 30",
-      "lead_en": "Пока идет поэтапный ввод ускорительного комплекса, сообщил вице-премьер России",
-      "title_raw": "Чернышенко: число станций на СКИФе в перспективе должно увеличиться до 30",
-      "lead_raw": "Пока идет поэтапный ввод ускорительного комплекса, сообщил вице-премьер России",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "7caf8f1a2069383f6166f0a319e59e66084fb9ac",
-      "fingerprint": "3ef43a5740342206c6282c1203a760aed96fd10d",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/obschestvo/28380369",
-      "published_utc": "2026-12-03T09:41:19Z",
-      "title_en": "Попова назвала свиной грипп преобладающим в России",
-      "lead_en": "Он составляет 96% от всех заболеваний гриппом, объяснила глава Роспотребнадзора",
-      "title_raw": "Попова назвала свиной грипп преобладающим в России",
-      "lead_raw": "Он составляет 96% от всех заболеваний гриппом, объяснила глава Роспотребнадзора",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "0ff1d621293d99f741b6d610e98f67993f824a3c",
-      "fingerprint": "c70c4b0c307d8d4015fbbed30a7f86ba0a4826f2",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28380287",
-      "published_utc": "2026-12-03T09:27:19Z",
-      "title_en": "СПЧ направляет в ООН обращение из-за задержания российского журналиста в США",
-      "lead_en": "Задержание корреспондента Первого канала Михаила Акинченко в Соединенных Штатах нарушает несколько международных актов, заявил глава Совета при президенте РФ по развитию гражданского общества и правам человека Валерий Фадеев",
-      "title_raw": "СПЧ направляет в ООН обращение из-за задержания российского журналиста в США",
-      "lead_raw": "Задержание корреспондента Первого канала Михаила Акинченко в Соединенных Штатах нарушает несколько международных актов, заявил глава Совета при президенте РФ по развитию гражданского общества и правам человека Валерий Фадеев",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "3f198c6b5f1266c4324a38817e3f020cf219be4f",
-      "fingerprint": "320e50b690252bc707a6d7dda2be6acc79a22ca8",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28380223",
-      "published_utc": "2026-12-03T09:25:53Z",
-      "title_en": "В Лугано начался Совет министров иностранных дел ОБСЕ",
-      "lead_en": "Российскую делегацию возглавляет замглавы МИД РФ Александр Грушко",
-      "title_raw": "В Лугано начался Совет министров иностранных дел ОБСЕ",
-      "lead_raw": "Российскую делегацию возглавляет замглавы МИД РФ Александр Грушко",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "687686edfbe7e081a154742e703bf3eade7b4eda",
-      "fingerprint": "1e6e0e8b63f14c92e4a88eecffaa43112b025612",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/obschestvo/28380227",
-      "published_utc": "2026-12-03T09:25:43Z",
-      "title_en": "В метро Пекина запустили посвященный Москве тематический поезд",
-      "lead_en": "Оформление познакомит пассажиров с культурным наследием, достопримечательностями и туристическими возможностями столицы России",
-      "title_raw": "В метро Пекина запустили посвященный Москве тематический поезд",
-      "lead_raw": "Оформление познакомит пассажиров с культурным наследием, достопримечательностями и туристическими возможностями столицы России",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "75d505acd1a034a0b3aba277b25720fc0804d966",
-      "fingerprint": "b65bd6f039fb7620fff02ee49fc5ba76aaa085e1",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28380091",
-      "published_utc": "2026-12-03T09:24:59Z",
-      "title_en": "На встрече глав МВД ЕС не примут решений по ограничению выдачи виз россиянам",
-      "lead_en": "Как заявил замглавы МВД Польши Мачей Дущик, выработка единой позиции по этому вопросу \"займет какое-то время\"",
-      "title_raw": "На встрече глав МВД ЕС не примут решений по ограничению выдачи виз россиянам",
-      "lead_raw": "Как заявил замглавы МВД Польши Мачей Дущик, выработка единой позиции по этому вопросу \"займет какое-то время\"",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "51d40ae41fd3d9134cda44844689132871f32b4c",
-      "fingerprint": "acbe20e6867133df41adbe2b663aa205bab06782",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/info/28380221",
-      "published_utc": "2026-12-03T09:23:30Z",
-      "title_en": "От Литвы до США. Случаи задержания российских журналистов на Западе",
-      "lead_en": "В Вашингтоне 2 декабря 2026 года представителями Министерства внутренней безопасности США был задержан корреспондент Первого канала Михаил Акинченко",
-      "title_raw": "От Литвы до США. Случаи задержания российских журналистов на Западе",
-      "lead_raw": "В Вашингтоне 2 декабря 2026 года представителями Министерства внутренней безопасности США был задержан корреспондент Первого канала Михаил Акинченко",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "ca3d5cbe78a6d37b3e349c33137d4351cc4c3c78",
-      "fingerprint": "8955a931ef765137d3f82176e3ee3038311be866",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/obschestvo/28380087",
-      "published_utc": "2026-12-03T09:21:08Z",
-      "title_en": "Попова отметила высокую эффективность диагностических тестов РФ в Уганде",
-      "lead_en": "Глава Роспотребнадзора сообщила, что российские специалисты взаимодействуют с угандийскими коллегами по вопросам локализации эпидемиологической ситуации",
-      "title_raw": "Попова отметила высокую эффективность диагностических тестов РФ в Уганде",
-      "lead_raw": "Глава Роспотребнадзора сообщила, что российские специалисты взаимодействуют с угандийскими коллегами по вопросам локализации эпидемиологической ситуации",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "63e06ee923893a19d83d4fc3024bdea692662cab",
-      "fingerprint": "271c112625dfbcee6dff0a264cc636ece2bed747",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/sport/28380255",
-      "published_utc": "2026-12-03T09:19:40Z",
-      "title_en": "Тарпищев считает, что Кубок Дэвиса потерял интригу после изменения формата",
-      "lead_en": "Президент Федерации тенниса России отметил, что теперь мало что зависит от капитанов и тренеров сборных",
-      "title_raw": "Тарпищев считает, что Кубок Дэвиса потерял интригу после изменения формата",
-      "lead_raw": "Президент Федерации тенниса России отметил, что теперь мало что зависит от капитанов и тренеров сборных",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "2bf4a9630d60e5ac507fe1d3b5d0e5aa6271b469",
-      "fingerprint": "38eae47142106bd4fa2180c3248fd39d1998774d",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2228745",
-      "published_utc": "2026-12-03T09:19:27Z",
-      "title_en": "Lithuania not preparing for war with Russia by redeploying troops to border — lawmaker",
-      "lead_en": "Andrey Kozlov emphasized that all necessary measures are being taken in the Kaliningrad Region to ensure its security",
-      "title_raw": "Lithuania not preparing for war with Russia by redeploying troops to border — lawmaker",
-      "lead_raw": "Andrey Kozlov emphasized that all necessary measures are being taken in the Kaliningrad Region to ensure its security",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "533fc0d211f26877ec4836114cd5635582485789",
-      "fingerprint": "661e529abde5cbbd303143432cdbd9b2c2142e65",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/sport/28380253",
-      "published_utc": "2026-12-03T09:18:47Z",
-      "title_en": "Тарпищев: Самаранч считал пару Сафина и Турсунова лучшей из тех, что видел",
-      "lead_en": "В четверг исполняется 20 лет со дня победы сборной России над командой Аргентины в финале Кубка Дэвиса",
-      "title_raw": "Тарпищев: Самаранч считал пару Сафина и Турсунова лучшей из тех, что видел",
-      "lead_raw": "В четверг исполняется 20 лет со дня победы сборной России над командой Аргентины в финале Кубка Дэвиса",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "492e458bb3f0480dd111714a9575963e11573ab6",
-      "fingerprint": "fc09a36f524331b353cbc4b9f030919a8b0eef76",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28380075",
-      "published_utc": "2026-12-03T09:18:10Z",
-      "title_en": "Депутат Ивлев: Макрон и Бернем просчитались, как Наполеон и Гитлер",
-      "lead_en": "Президент Франции и премьер-министр Британии не учитывают устойчивость, безопасность и военную мощь России, подчеркнул генерал-майор запаса",
-      "title_raw": "Депутат Ивлев: Макрон и Бернем просчитались, как Наполеон и Гитлер",
-      "lead_raw": "Президент Франции и премьер-министр Британии не учитывают устойчивость, безопасность и военную мощь России, подчеркнул генерал-майор запаса",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "73f2d4c6c5cf0b70b58c9ef4fe8e1ebba4a4766d",
-      "fingerprint": "9f511636fc537bcc6327725c38e7ff24f388cb4c",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/world/2228741",
-      "published_utc": "2026-12-03T09:17:19Z",
-      "title_en": "Armenian PM expects Russian border guards to hand over duties by January 1, 2029",
-      "lead_en": "Nikol Pashinyan thanked Russia’s border forces for ensuring security on Armenia’s border with Turkey and Iran since Armenia gained independence",
-      "title_raw": "Armenian PM expects Russian border guards to hand over duties by January 1, 2029",
-      "lead_raw": "Nikol Pashinyan thanked Russia’s border forces for ensuring security on Armenia’s border with Turkey and Iran since Armenia gained independence",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "7914a39da423016c26d100eaceb6519acd6b2b41",
-      "fingerprint": "e91fd9078de7b125948cda4bbc64770e29b386c8",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/society/2228743",
-      "published_utc": "2026-12-03T09:17:06Z",
-      "title_en": "Russian diagnostical tests showed high efficiency in Uganda — official",
-      "lead_en": "Uganda coped with the epidemiological situation, Anna Popova added",
-      "title_raw": "Russian diagnostical tests showed high efficiency in Uganda — official",
-      "lead_raw": "Uganda coped with the epidemiological situation, Anna Popova added",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "856a4b1502f892cb4588667f8d4aebed5980a644",
-      "fingerprint": "4e8ab23bded9f5c4b5ed2fa483c3116dd8416444",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/world/2228739",
-      "published_utc": "2026-12-03T09:15:00Z",
-      "title_en": "Withdrawal of Russian base from Gyumri not one of topics of talks with Putin — Armenian PM",
-      "lead_en": "According to Nikol Pashinyan, the two leaders stated their positions on the issue",
-      "title_raw": "Withdrawal of Russian base from Gyumri not one of topics of talks with Putin — Armenian PM",
-      "lead_raw": "According to Nikol Pashinyan, the two leaders stated their positions on the issue",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "9fee1621a7b3a27d2f538dc1e5994574cb15f540",
-      "fingerprint": "05733b3bba71133a38aaff4eff6ff2f0a4dbaeea",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/armiya-i-opk/28380177",
-      "published_utc": "2026-12-03T09:14:00Z",
-      "title_en": "Ход СВО. Сводка Минобороны РФ за 3 декабря",
-      "lead_en": "Вооруженные силы Российской Федерации продолжают проведение специальной военной операции",
-      "title_raw": "Ход СВО. Сводка Минобороны РФ за 3 декабря",
-      "lead_raw": "Вооруженные силы Российской Федерации продолжают проведение специальной военной операции",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 3,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "b8f5f2361e485af7c6158e880cfcd81a7545476d",
-      "fingerprint": "d12b9a803b720f7af417d8490d3ff3351e7d8549",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/obschestvo/28380067",
-      "published_utc": "2026-12-03T09:13:06Z",
-      "title_en": "В России число погибших в ДТП на перекрестках сократилось на 15%",
-      "lead_en": "За 10 месяцев 2026 года в России также снизились основные показатели аварийности, связанные с наездами на пешеходов",
-      "title_raw": "В России число погибших в ДТП на перекрестках сократилось на 15%",
-      "lead_raw": "За 10 месяцев 2026 года в России также снизились основные показатели аварийности, связанные с наездами на пешеходов",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 1
-      },
-      "topics": [],
-      "primary_topic": "local_events"
-    },
-    {
-      "id": "e5e639290d393d098c390874e4d533ad8faa3378",
-      "fingerprint": "d8a50f161d6e4b915807811ece594347d495babd",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/society/2228735",
-      "published_utc": "2026-12-03T09:08:47Z",
-      "title_en": "Russian bailiffs launch compulsory collection of 6 million rubles in fines from Apple",
-      "lead_en": "Apple Distribution International Ltd failed to pay the fines within the prescribed timeframe",
-      "title_raw": "Russian bailiffs launch compulsory collection of 6 million rubles in fines from Apple",
-      "lead_raw": "Apple Distribution International Ltd failed to pay the fines within the prescribed timeframe",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "86a475e92b72b3bdeeb15a8a39a2db46e6b3f441",
-      "fingerprint": "047fc05cd97486adb3c894ee2be1af21436b64f9",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28380047",
-      "published_utc": "2026-12-03T09:06:38Z",
-      "title_en": "Rapporteur: Франция вдвое сократит число выдаваемых россиянам виз в 2027 году",
-      "lead_en": "Испания также планирует уменьшить число виз для граждан РФ путем сокращения окон для записи на подачу документов",
-      "title_raw": "Rapporteur: Франция вдвое сократит число выдаваемых россиянам виз в 2027 году",
-      "lead_raw": "Испания также планирует уменьшить число виз для граждан РФ путем сокращения окон для записи на подачу документов",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "8266f8a3258433b21a95d007fe79847c41a79fb5",
-      "fingerprint": "d967b42cd13bd3d9f5e90056164e5e10bc3cbc1c",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/armiya-i-opk/28380175",
-      "published_utc": "2026-12-03T09:05:00Z",
-      "title_en": "ВС РФ поразили используемые в интересах ВСУ объекты логистики и энергетики",
-      "lead_en": "Российские войска также ударили по пунктам временной дислокации украинских вооруженных формирований и иностранных наемников в 144 районах",
-      "title_raw": "ВС РФ поразили используемые в интересах ВСУ объекты логистики и энергетики",
-      "lead_raw": "Российские войска также ударили по пунктам временной дислокации украинских вооруженных формирований и иностранных наемников в 144 районах",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military",
-        "energy"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "ca388d9982fc4a470fbf759bffc3b6cb0bcbeef1",
-      "fingerprint": "d25abc1c96296d3bbe34d38fa4924a2a5495c4e6",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/03/russian-strike-hits-kyiv-shopping-center-killing-four-and-injuring-seven",
-      "published_utc": "2026-12-03T08:38:25Z",
-      "title_en": "Russian strike hits Kyiv shopping center, killing four and injuring seven",
-      "lead_en": "Russia attacked Kyiv on the morning of December 3, striking a shopping mall near the Heroiv Dnipra metro station in the city’s Obolonskyi district, Kyiv Mayor Vitali Klitschko said.",
-      "title_raw": "Russian strike hits Kyiv shopping center, killing four and injuring seven",
-      "lead_raw": "Russia attacked Kyiv on the morning of December 3, striking a shopping mall near the Heroiv Dnipra metro station in the city’s Obolonskyi district, Kyiv Mayor Vitali Klitschko said.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "539456f97077afca7f08873daafec7c4d61e1aa5",
-      "fingerprint": "c188c4c49ace95c3e88619744a3b21b802ed74f5",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/feature/2026/12/03/padel-s-top-players-are-set-to-compete-as-the-sport-s-richest-tournament-opens-in-yekaterinburg-a-russian-company-under-western-sanctions-is-footing-the-bill",
-      "published_utc": "2026-12-03T08:36:39Z",
-      "title_en": "Padel’s top players are set to compete as the sport’s ‘richest’ tournament opens in Yekaterinburg. A Russian company under Western sanctions is footing the bill.",
-      "lead_en": "Padel is one of the fastest-growing sports in the world. Even if you’ve never played it, you’ve probably heard about the “padel boom.” Courts are popping up in the most unexpected places, such as Moscow’s Tverskoy Boulevard.",
-      "title_raw": "Padel’s top players are set to compete as the sport’s ‘richest’ tournament opens in Yekaterinburg. A Russian company under Western sanctions is footing the bill.",
-      "lead_raw": "Padel is one of the fastest-growing sports in the world. Even if you’ve never played it, you’ve probably heard about the “padel boom.” Courts are popping up in the most unexpected places, such as Moscow’s Tverskoy Boulevard.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "505036ccaf3b4d10e07e359bf5e63028911b35d6",
-      "fingerprint": "6b35c5d946d7adf97b23bd7f12912acba071e0b9",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/defense/2228713",
-      "published_utc": "2026-12-03T08:36:08Z",
-      "title_en": "Russia’s Almaz-Antey Group to showcase Garpiya-A1(E) system at Vietnam Defense Expo",
-      "lead_en": "The system comprises the BLA-D long-range unmanned aerial vehicle, designed according to a \"flying wing\" aerodynamic configuration with a propeller",
-      "title_raw": "Russia’s Almaz-Antey Group to showcase Garpiya-A1(E) system at Vietnam Defense Expo",
-      "lead_raw": "The system comprises the BLA-D long-range unmanned aerial vehicle, designed according to a \"flying wing\" aerodynamic configuration with a propeller",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "f0b3ee40c38cb941d025b145d9c628c1aaf824fb",
-      "fingerprint": "fafb20c5fe75b9eafe0a37c4130818f243a334f6",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/feature/2026/12/03/we-watched-russia-s-new-stalin-miniseries-it-s-even-worse-than-you-feared",
-      "published_utc": "2026-12-03T08:15:51Z",
-      "title_en": "We watched Russia’s new ‘Stalin’ miniseries. It’s even worse than you feared.",
-      "lead_en": "Vladimir Bortko’s six-part miniseries “Stalin” is streaming on Kion. It covers the period from 1945 to 1953, the year the Soviet leader died.",
-      "title_raw": "We watched Russia’s new ‘Stalin’ miniseries. It’s even worse than you feared.",
-      "lead_raw": "Vladimir Bortko’s six-part miniseries “Stalin” is streaming on Kion. It covers the period from 1945 to 1953, the year the Soviet leader died.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "2fcb2a18df373cd4f5cde24cad2a4c904ca2451e",
-      "fingerprint": "ceed36b508ba12f77009b453662b681d5df4b054",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2228699",
-      "published_utc": "2026-12-03T08:05:02Z",
-      "title_en": "Russians send almost 1 million questions for Putin’s Q&A session",
-      "lead_en": "The main means of submitting questions was the Max messenger",
-      "title_raw": "Russians send almost 1 million questions for Putin’s Q&A session",
-      "lead_raw": "The main means of submitting questions was the Max messenger",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "2ff1fd724017b5ea2e71458b4424a0fde2706932",
-      "fingerprint": "2b1df6db642ec3bf3b33808927875619cfdf6d3f",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/society/2228693",
-      "published_utc": "2026-12-03T07:58:07Z",
-      "title_en": "IN BRIEF: Russia’s Channel One correspondent detained in US",
-      "lead_en": "The Russian Embassy said it was working to establish the circumstances of the incident",
-      "title_raw": "IN BRIEF: Russia’s Channel One correspondent detained in US",
-      "lead_raw": "The Russian Embassy said it was working to establish the circumstances of the incident",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "58835a206a0c08c6e0d6f2a50b5985dc76710252",
-      "fingerprint": "16afe42082bfa2a3501171b2254d58e7d4cda024",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/science/2228689",
-      "published_utc": "2026-12-03T07:49:23Z",
-      "title_en": "Third batch of Russia’s Rassvet communications satellites delivered into orbit",
-      "lead_en": "All launched spacecraft have been taken under control",
-      "title_raw": "Third batch of Russia’s Rassvet communications satellites delivered into orbit",
-      "lead_raw": "All launched spacecraft have been taken under control",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "c942c363f41e7c4f0b12f93885be657d7c8cef13",
-      "fingerprint": "0436e01d3b4483db44115a3c6757295fbc6973b4",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/03/moscow-accuses-u-s-of-obstructing-journalism-after-homeland-security-detained-a-reporter-for-russian-state-tv-s-channel-one",
-      "published_utc": "2026-12-03T07:41:43Z",
-      "title_en": "Moscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One",
-      "lead_en": "U.S. Department of Homeland Security officials detained Russian state TV correspondent Mikhail Akinchenko in Washington, the Russian Embassy in the United States said.",
-      "title_raw": "Moscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One",
-      "lead_raw": "U.S. Department of Homeland Security officials detained Russian state TV correspondent Mikhail Akinchenko in Washington, the Russian Embassy in the United States said.",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "military"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "1d62fabaf1a2e11a2b0cc3f39dab42fb9ccf6cca",
-      "fingerprint": "8bb41f3ff2ff25f873da1d6cc8ca27592025c8f1",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2228685",
-      "published_utc": "2026-12-03T07:33:47Z",
-      "title_en": "Russian stocks down as main trading session opens",
-      "lead_en": "As of 10:00 a.m. Moscow time, the indices were down by 1.04% at 2,282.41 and 865.83 points, respectively",
-      "title_raw": "Russian stocks down as main trading session opens",
-      "lead_raw": "As of 10:00 a.m. Moscow time, the indices were down by 1.04% at 2,282.41 and 865.83 points, respectively",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "2c38ddec12472f6412febb98f6c515be820056e9",
-      "fingerprint": "44566f3e05676dc76b884bd1b300bdae7743d084",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2228679",
-      "published_utc": "2026-12-03T07:32:14Z",
-      "title_en": "What we know about response to leaked transcript of Macron-Burnham phone call on Ukraine",
-      "lead_en": "The two leaders also discussed blockading Russia, its maritime access to Europe, and seizing Kaliningrad and Crimea",
-      "title_raw": "What we know about response to leaked transcript of Macron-Burnham phone call on Ukraine",
-      "lead_raw": "The two leaders also discussed blockading Russia, its maritime access to Europe, and seizing Kaliningrad and Crimea",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "4036471c81737e0d62041645a3a03673fd8a7f56",
-      "fingerprint": "1348db6fdbeef670c03707f7b7abe05d2419c576",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
-      "published_utc": "2026-12-03T07:30:48Z",
-      "title_en": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
-      "lead_en": "Ukrainian drones attacked Nizhnekamsk early on December 3, causing “damage in the industrial zone,” Mayor Radmir Belyaev said.",
-      "title_raw": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
-      "lead_raw": "Ukrainian drones attacked Nizhnekamsk early on December 3, causing “damage in the industrial zone,” Mayor Radmir Belyaev said.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "3fd43662fb354f1fadc84788b9789a800787a53a",
-      "fingerprint": "07f0765be954d46bac23df8afb7ddd89f771a7d4",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2228675",
-      "published_utc": "2026-12-03T07:04:34Z",
-      "title_en": "Russian services PMI index down to 49.2 points in November",
-      "lead_en": "The latest data indicated the first contraction in output for four months",
-      "title_raw": "Russian services PMI index down to 49.2 points in November",
-      "lead_raw": "The latest data indicated the first contraction in output for four months",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
     }
   ]
 }

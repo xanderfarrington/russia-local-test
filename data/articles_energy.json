@@ -1,8 +1,121 @@
 {
-  "updated_at_utc": "2026-12-05T06:50:39Z",
+  "updated_at_utc": "2026-12-05T16:11:27Z",
   "topic": "energy",
-  "count": 11,
+  "count": 12,
   "articles": [
+    {
+      "id": "f37642873e54bb0b84d1b20b25ad0f8263155203",
+      "fingerprint": "c502b3c4a475c8a1641b136a5daeede16404307a",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230145",
+      "published_utc": "2026-12-05T15:48:32Z",
+      "title_en": "Shipbuilding competences are Russia’s indisputable advantage — Putin",
+      "lead_en": "The legendary nuclear-powered icebreaker Lenin, the world's first surface vessel with a nuclear power plant, was commissioned before, the head of state stressed",
+      "title_raw": "Shipbuilding competences are Russia’s indisputable advantage — Putin",
+      "lead_raw": "The legendary nuclear-powered icebreaker Lenin, the world's first surface vessel with a nuclear power plant, was commissioned before, the head of state stressed",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "ec318514712f803e5a415bc00241998bf238fa45",
+      "fingerprint": "6126abe979d6650d71ece662f9d20d012f168fe6",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28387775",
+      "published_utc": "2026-12-05T14:42:46Z",
+      "title_en": "Путин: пока все страны говорят об освоении Арктики, Россия это делает",
+      "lead_en": "Президент заявил, что без атомного флота освоение Арктики сегодня невозможно",
+      "title_raw": "Путин: пока все страны говорят об освоении Арктики, Россия это делает",
+      "lead_raw": "Президент заявил, что без атомного флота освоение Арктики сегодня невозможно",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "fe04c043e99153946cad3bdc84c8fceab1876172",
+      "fingerprint": "a3de73899faf91dcd6a3fa9088d24f320d0e8568",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28387693",
+      "published_utc": "2026-12-05T14:11:35Z",
+      "title_en": "Путин: Россия укрепляет статус ведущей арктической державы",
+      "lead_en": "Президент назвал РФ государством, обладающим уникальным атомным ледокольным флотом",
+      "title_raw": "Путин: Россия укрепляет статус ведущей арктической державы",
+      "lead_raw": "Президент назвал РФ государством, обладающим уникальным атомным ледокольным флотом",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "615e2d2fdbc84b96588b9c19463efc816d4d5e80",
+      "fingerprint": "16945270bbb663136bf56fc9604c66920aebf542",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/defense/2230093",
+      "published_utc": "2026-12-05T12:06:45Z",
+      "title_en": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
+      "lead_en": "Also temporary deployment sites of Ukrainian armed formations and foreign mercenaries were struck",
+      "title_raw": "Russia strikes industrial, transport, energy facilities used by Ukraine in past day",
+      "lead_raw": "Also temporary deployment sites of Ukrainian armed formations and foreign mercenaries were struck",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "7354435c6cdad7501222127ecc0209313f4a8f11",
+      "fingerprint": "1fc6aa8b5784752fd10b0d8b29a2a48ab35f6003",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/defense/2230063",
+      "published_utc": "2026-12-05T07:41:46Z",
+      "title_en": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel — top brass",
+      "lead_en": "The strikes hit three power substations: a 110 kV facility in Manchenki, Kharkov Region, and 330 kV substations in Novovolynsk, Volyn Region, and Konotop, Sumy Region",
+      "title_raw": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel — top brass",
+      "lead_raw": "The strikes hit three power substations: a 110 kV facility in Manchenki, Kharkov Region, and 330 kV substations in Novovolynsk, Volyn Region, and Konotop, Sumy Region",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
     {
       "id": "39cea12296fc7947c1c3c701d22861012ec8e121",
       "fingerprint": "a21db8ffe3fc5fabbf00b74f68b65f60cff4f69e",
@@ -154,95 +267,6 @@
         "diplomacy": 0,
         "military": 0,
         "energy": 2,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "67ecaf1e3ce517ffb79e6af9ebe840a46a8ed4e4",
-      "fingerprint": "655fd3a5d81734eea627ec08d625e78c02a83f61",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229165",
-      "published_utc": "2026-12-03T15:00:52Z",
-      "title_en": "Hungary looks for alternatives to Russian gas — minister",
-      "lead_en": "Istvan Kapitany said that Hungary is connected by gas pipelines to all of its neighbors except Slovenia, which creates opportunities to expand the number of fuel sources and transport routes",
-      "title_raw": "Hungary looks for alternatives to Russian gas — minister",
-      "lead_raw": "Istvan Kapitany said that Hungary is connected by gas pipelines to all of its neighbors except Slovenia, which creates opportunities to expand the number of fuel sources and transport routes",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 3,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "9fe84c57b5ef707c02013fe349a1d11cf78f0d98",
-      "fingerprint": "6d998c9218c71a697d5344bc7dd5400e96249a26",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229105",
-      "published_utc": "2026-12-03T14:05:05Z",
-      "title_en": "KazTransOil boosts oil transshipment into CPC system by 20% to 4.267 mln tons in 11M 2026",
-      "lead_en": "The company carried out the transit of Russian oil to Kyrgyzstan for the first time, transporting 60,000 tons along this route over the first 11 months",
-      "title_raw": "KazTransOil boosts oil transshipment into CPC system by 20% to 4.267 mln tons in 11M 2026",
-      "lead_raw": "The company carried out the transit of Russian oil to Kyrgyzstan for the first time, transporting 60,000 tons along this route over the first 11 months",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "8266f8a3258433b21a95d007fe79847c41a79fb5",
-      "fingerprint": "d967b42cd13bd3d9f5e90056164e5e10bc3cbc1c",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/armiya-i-opk/28380175",
-      "published_utc": "2026-12-03T09:05:00Z",
-      "title_en": "ВС РФ поразили используемые в интересах ВСУ объекты логистики и энергетики",
-      "lead_en": "Российские войска также ударили по пунктам временной дислокации украинских вооруженных формирований и иностранных наемников в 144 районах",
-      "title_raw": "ВС РФ поразили используемые в интересах ВСУ объекты логистики и энергетики",
-      "lead_raw": "Российские войска также ударили по пунктам временной дислокации украинских вооруженных формирований и иностранных наемников в 144 районах",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military",
-        "energy"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "4036471c81737e0d62041645a3a03673fd8a7f56",
-      "fingerprint": "1348db6fdbeef670c03707f7b7abe05d2419c576",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
-      "published_utc": "2026-12-03T07:30:48Z",
-      "title_en": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
-      "lead_en": "Ukrainian drones attacked Nizhnekamsk early on December 3, causing “damage in the industrial zone,” Mayor Radmir Belyaev said.",
-      "title_raw": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
-      "lead_raw": "Ukrainian drones attacked Nizhnekamsk early on December 3, causing “damage in the industrial zone,” Mayor Radmir Belyaev said.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
         "economy": 0,
         "local_events": 0
       },
