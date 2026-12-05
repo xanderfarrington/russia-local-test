@@ -1,8 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05T16:11:27Z",
+  "updated_at_utc": "2026-12-05T22:57:16Z",
   "topic": "energy",
   "count": 12,
   "articles": [
+    {
+      "id": "f4cd5a8d1dd9a230e99350e421f05f37bd53bc89",
+      "fingerprint": "eb0534bf7894a29ad384a3996d5b019fd043696c",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2230189",
+      "published_utc": "2026-12-05T19:06:56Z",
+      "title_en": "IAEA Director General thanked Russia, Ukraine for local ceasefire",
+      "lead_en": "The IAEA is working with both sides on arrangements for the delivery of diesel fuel to support the plant’s nuclear safety and security functions, Rafael Grossi stressed",
+      "title_raw": "IAEA Director General thanked Russia, Ukraine for local ceasefire",
+      "lead_raw": "The IAEA is working with both sides on arrangements for the delivery of diesel fuel to support the plant’s nuclear safety and security functions, Rafael Grossi stressed",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 1
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
     {
       "id": "f37642873e54bb0b84d1b20b25ad0f8263155203",
       "fingerprint": "c502b3c4a475c8a1641b136a5daeede16404307a",
@@ -245,28 +268,6 @@
         "diplomacy": 0,
         "military": 0,
         "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "6f24fb0f3c2b35755b86a36894465bea89a7d7c8",
-      "fingerprint": "ae0ce3e8ca6fa10d7dc634033b37e3da11321b84",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2229235",
-      "published_utc": "2026-12-03T17:34:35Z",
-      "title_en": "Authorities intend to ensure stable fuel supplies to Kaliningrad Region",
-      "lead_en": "Russian Deputy Prime Minister Alexander Novak and regional Governor Alexey Besprozvannykh discussed issues related to the region’s fuel supply and the coordination of petroleum product deliveries",
-      "title_raw": "Authorities intend to ensure stable fuel supplies to Kaliningrad Region",
-      "lead_raw": "Russian Deputy Prime Minister Alexander Novak and regional Governor Alexey Besprozvannykh discussed issues related to the region’s fuel supply and the coordination of petroleum product deliveries",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 2,
         "economy": 0,
         "local_events": 0
       },
