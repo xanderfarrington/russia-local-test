@@ -1,8 +1,53 @@
 {
-  "updated_at_utc": "2026-12-08T04:05:24Z",
+  "updated_at_utc": "2026-12-08T16:23:02Z",
   "topic": "local_events",
-  "count": 1,
+  "count": 3,
   "articles": [
+    {
+      "id": "f19f1e2103182dd676438d938a7a2ddb71e32471",
+      "fingerprint": "f4d47f82a8743c46d69d2238e66142d3555777e2",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2231399",
+      "published_utc": "2026-12-08T14:52:11Z",
+      "title_en": "At least 55 Russian civilians, including 3 children, killed in Ukrainian strikes over week",
+      "lead_en": "224 people, including nine minors, were injured",
+      "title_raw": "At least 55 Russian civilians, including 3 children, killed in Ukrainian strikes over week",
+      "lead_raw": "224 people, including nine minors, were injured",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 2
+      },
+      "topics": [
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "c0f98ea8d6bb10d27c5a1b0891dcf7ef21effc2f",
+      "fingerprint": "31ed3dda46d8785aad69986b9fd9b102ed550bd3",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/feature/2026/12/08/an-apartment-building-collapsed-in-russia-killing-at-least-four-people-authorities-took-a-week-to-reveal-the-death-toll-and-rumors-are-swirling-that-a-military-jet-crashed-into-it",
+      "published_utc": "2026-12-08T14:36:27Z",
+      "title_en": "An apartment building collapsed in Russia, killing at least four people. Authorities took a week to reveal the death toll — and rumors are swirling that a military jet crashed into it.",
+      "lead_en": "A three-story building partially collapsed in the village of Nasurovo, in Russia’s Ryazan region, killing four people and leaving one missing, regional authorities said on December 7.",
+      "title_raw": "An apartment building collapsed in Russia, killing at least four people. Authorities took a week to reveal the death toll — and rumors are swirling that a military jet crashed into it.",
+      "lead_raw": "A three-story building partially collapsed in the village of Nasurovo, in Russia’s Ryazan region, killing four people and leaving one missing, regional authorities said on December 7.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 2
+      },
+      "topics": [
+        "military",
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
     {
       "id": "0391f2d1e2b2cb8c97967fbe2b0ea1d6df454e67",
       "fingerprint": "29c608b60beb15d9e12a61edbdca52432fc17114",
