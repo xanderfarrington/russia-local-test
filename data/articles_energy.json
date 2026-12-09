@@ -1,8 +1,31 @@
 {
-  "updated_at_utc": "2026-12-08T16:23:02Z",
+  "updated_at_utc": "2026-12-09T02:21:02Z",
   "topic": "energy",
   "count": 14,
   "articles": [
+    {
+      "id": "3cde3640f8713b52c944de581b2621f507ecb593",
+      "fingerprint": "cbf6689cae8ff0fb00fac49e57ffd5c08ef31415",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/08/ukrainian-drones-hit-a-depot-belonging-to-state-oil-giant-rosneft-in-southern-russia-officials-reported-five-people-injured",
+      "published_utc": "2026-12-08T20:28:37Z",
+      "title_en": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
+      "lead_en": "Five people were injured in a drone attack on the Dinskoy district of Russia’s Krasnodar region, the regional emergency task force said. Debris landed on several residential properties, a business, and a civilian facility, where a fire broke out.",
+      "title_raw": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
+      "lead_raw": "Five people were injured in a drone attack on the Dinskoy district of Russia’s Krasnodar region, the regional emergency task force said. Debris landed on several residential properties, a business, and a civilian facility, where a fire broke out.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 2,
+        "economy": 0,
+        "local_events": 3
+      },
+      "topics": [
+        "energy",
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
     {
       "id": "8590a4443e1256b975c1221976d8dd9c65614107",
       "fingerprint": "429218439ee0654e6e8f6352317346babebfaa3e",
@@ -292,29 +315,6 @@
       },
       "topics": [
         "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "f6530b6288af23a6f9f086ef60c371f25dda0814",
-      "fingerprint": "09dd7abbb5015adbc87dcd371b6f1a70bf6f7dd8",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2230427",
-      "published_utc": "2026-12-06T17:12:33Z",
-      "title_en": "Active restoration of refineries, difficult situation in fuel market: statements by Novak",
-      "lead_en": "Gasoline imports to Russia are being managed based on domestic market needs and the prevailing supply-demand balance, the Deputy Prime Minister said",
-      "title_raw": "Active restoration of refineries, difficult situation in fuel market: statements by Novak",
-      "lead_raw": "Gasoline imports to Russia are being managed based on domestic market needs and the prevailing supply-demand balance, the Deputy Prime Minister said",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 2,
-        "economy": 2,
-        "local_events": 0
-      },
-      "topics": [
-        "energy",
-        "economy"
       ],
       "primary_topic": "energy"
     }
