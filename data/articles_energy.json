@@ -1,8 +1,53 @@
 {
-  "updated_at_utc": "2026-12-09T16:08:41Z",
+  "updated_at_utc": "2026-12-10T06:37:29Z",
   "topic": "energy",
-  "count": 14,
+  "count": 15,
   "articles": [
+    {
+      "id": "3b522a596f7fc8d1a8800c94d3c3d2bf2321f834",
+      "fingerprint": "af1d2308068acaa939ff10bac864deb416f36060",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/defense/2232249",
+      "published_utc": "2026-12-10T06:33:26Z",
+      "title_en": "Russian strikes hit plant in Chernigov Region, locomotive in Zaporozhye",
+      "lead_en": "Russian forces continued overnight drone strikes on industrial and energy facilities and on vessels supporting the Ukrainian armed forces, the Defense Ministry reported",
+      "title_raw": "Russian strikes hit plant in Chernigov Region, locomotive in Zaporozhye",
+      "lead_raw": "Russian forces continued overnight drone strikes on industrial and energy facilities and on vessels supporting the Ukrainian armed forces, the Defense Ministry reported",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "97cc27a44f700f1c000cf40f52c19c20fbae0a81",
+      "fingerprint": "f4cf7f3ecb83cadcb128f4f73da685681ca9bf5a",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28401969",
+      "published_utc": "2026-12-10T05:03:55Z",
+      "title_en": "Матвиенко назвала ХМАО одной из ключевых ресурсных кладовых России",
+      "lead_en": "Регион обладает экономическим потенциалом и возможностями для дальнейшего развития топливно-энергетического комплекса, подчеркнула глава Совфеда",
+      "title_raw": "Матвиенко назвала ХМАО одной из ключевых ресурсных кладовых России",
+      "lead_raw": "Регион обладает экономическим потенциалом и возможностями для дальнейшего развития топливно-энергетического комплекса, подчеркнула глава Совфеда",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 2,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
     {
       "id": "8dcc70c04c3a464a3fae5b9cabfee35d8285ec94",
       "fingerprint": "b09d4bef90cec53ead43cf6355299d59fe0aef51",
@@ -291,28 +336,6 @@
         "diplomacy": 0,
         "military": 0,
         "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "e1bb217d815cab92ee48046cff27ce26d31b80e7",
-      "fingerprint": "c406650ddb8439487eb571b7bb4bc8a614b3c705",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/07/first-gazprom-neft-now-tatneft-another-major-russian-gas-station-chain-starts-rationing-fuel-again",
-      "published_utc": "2026-12-07T19:41:23Z",
-      "title_en": "First Gazprom Neft, now Tatneft: Another major Russian gas station chain starts rationing fuel again",
-      "lead_en": "Tatneft has imposed limits on gasoline sales at its gas stations nationwide, MSK1 reported.",
-      "title_raw": "First Gazprom Neft, now Tatneft: Another major Russian gas station chain starts rationing fuel again",
-      "lead_raw": "Tatneft has imposed limits on gasoline sales at its gas stations nationwide, MSK1 reported.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 3,
         "economy": 0,
         "local_events": 0
       },
