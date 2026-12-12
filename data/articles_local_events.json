@@ -1,8 +1,30 @@
 {
-  "updated_at_utc": "2026-12-12T07:28:34Z",
+  "updated_at_utc": "2026-12-12T23:50:36Z",
   "topic": "local_events",
   "count": 5,
   "articles": [
+    {
+      "id": "26501e4262b5fd8a3a7f374817879b78527a191d",
+      "fingerprint": "2e0edf1908cbd416019d3a9abfe8508b5f89684a",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/emergencies/2234083",
+      "published_utc": "2026-12-12T11:30:23Z",
+      "title_en": "Two killed in gyrocopter crash in Russia’s Far East",
+      "lead_en": "Investigators are considering pilot error and a technical malfunction as possible causes of the crash",
+      "title_raw": "Two killed in gyrocopter crash in Russia’s Far East",
+      "lead_raw": "Investigators are considering pilot error and a technical malfunction as possible causes of the crash",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 2
+      },
+      "topics": [
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
     {
       "id": "c4e280b4f69e0bcb3b15947e75f18ca30043b803",
       "fingerprint": "e84fb495b809c279b56a64fb5849bfbee83a156d",
@@ -88,29 +110,6 @@
         "local_events": 3
       },
       "topics": [
-        "local_events"
-      ],
-      "primary_topic": "local_events"
-    },
-    {
-      "id": "d0059cc03414e1a707a470efe7519d16d04227f0",
-      "fingerprint": "894528e512922e9d8053ed9159eb358c0a2df718",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
-      "published_utc": "2026-12-10T17:20:50Z",
-      "title_en": "Reuters identifies six employees killed in last week’s accidental blast at Russia’s top nuclear weapons lab. Two scientists had been working on experimental systems for the Defense Ministry.",
-      "lead_en": "Six employees were killed in a December 3 explosion at the Russian Federal Nuclear Center (RFNC-VNIIEF, part of the state nuclear corporation Rosatom) in Sarov, in the Nizhny Novgorod region. Reuters reported that two of the victims were scientists who had been working on experimental systems for Russia’s Defense Ministry since 2022.",
-      "title_raw": "Reuters identifies six employees killed in last week’s accidental blast at Russia’s top nuclear weapons lab. Two scientists had been working on experimental systems for the Defense Ministry.",
-      "lead_raw": "Six employees were killed in a December 3 explosion at the Russian Federal Nuclear Center (RFNC-VNIIEF, part of the state nuclear corporation Rosatom) in Sarov, in the Nizhny Novgorod region. Reuters reported that two of the victims were scientists who had been working on experimental systems for Russia’s Defense Ministry since 2022.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 3
-      },
-      "topics": [
-        "military",
         "local_events"
       ],
       "primary_topic": "local_events"
