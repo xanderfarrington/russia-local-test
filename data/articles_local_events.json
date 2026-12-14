@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-14T04:13:13Z",
+  "updated_at_utc": "2026-12-14T22:05:47Z",
   "topic": "local_events",
-  "count": 1,
+  "count": 2,
   "articles": [
     {
-      "id": "26501e4262b5fd8a3a7f374817879b78527a191d",
-      "fingerprint": "2e0edf1908cbd416019d3a9abfe8508b5f89684a",
+      "id": "77d5f5b477fbc71a73417ef1b62a1f77c0f6cfdb",
+      "fingerprint": "e1d60a1ac81a38f4069e3d53bd39a45d461cc7fa",
       "source": "TASS (EN)",
-      "url": "https://tass.com/emergencies/2234083",
-      "published_utc": "2026-12-12T11:30:23Z",
-      "title_en": "Two killed in gyrocopter crash in Russia’s Far East",
-      "lead_en": "Investigators are considering pilot error and a technical malfunction as possible causes of the crash",
-      "title_raw": "Two killed in gyrocopter crash in Russia’s Far East",
-      "lead_raw": "Investigators are considering pilot error and a technical malfunction as possible causes of the crash",
+      "url": "https://tass.com/politics/2235003",
+      "published_utc": "2026-12-14T18:59:29Z",
+      "title_en": "Attack on Taganrog is not Kiev’s only crime — Russian diplomat",
+      "lead_en": "16 people were killed and more than 100 were injured as a result of Ukraine's attack on Taganrog on December 9",
+      "title_raw": "Attack on Taganrog is not Kiev’s only crime — Russian diplomat",
+      "lead_raw": "16 people were killed and more than 100 were injured as a result of Ukraine's attack on Taganrog on December 9",
       "topic_scores": {
         "diplomacy": 0,
         "military": 0,
@@ -21,6 +21,29 @@
         "local_events": 2
       },
       "topics": [
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "ac45de70fb9370d0e5b49ee228e1a32c55ba1f5d",
+      "fingerprint": "a7bd51e4131a9d8ef239880968560195f459020a",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/feature/2026/12/14/meduza-reports-from-belgrade-where-volunteers-are-rushing-to-help-victims-of-the-deadly-factory-explosion-russian-exiles-are-among-those-leading-the-effort",
+      "published_utc": "2026-12-14T15:20:50Z",
+      "title_en": "Meduza reports from Belgrade, where volunteers are rushing to help victims of the deadly factory explosion. Russian exiles are among those leading the effort.",
+      "lead_en": "Overnight from December 11 to 12, several explosions occurred at the Prva Iskra military plant in the Serbian town of Barič, near Belgrade. More than 1,700 people were injured, and 14 deaths have been confirmed.",
+      "title_raw": "Meduza reports from Belgrade, where volunteers are rushing to help victims of the deadly factory explosion. Russian exiles are among those leading the effort.",
+      "lead_raw": "Overnight from December 11 to 12, several explosions occurred at the Prva Iskra military plant in the Serbian town of Barič, near Belgrade. More than 1,700 people were injured, and 14 deaths have been confirmed.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 2
+      },
+      "topics": [
+        "military",
         "local_events"
       ],
       "primary_topic": "local_events"
