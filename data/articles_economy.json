@@ -1,8 +1,119 @@
 {
-  "updated_at_utc": "2026-12-15T16:30:42Z",
+  "updated_at_utc": "2026-12-16T07:54:48Z",
   "topic": "economy",
-  "count": 6,
+  "count": 10,
   "articles": [
+    {
+      "id": "9dcf6b8e6d8145bf604630ee075645db867db40b",
+      "fingerprint": "2012e711fc97e5964c83595ab00ee490ace1c65e",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2235951",
+      "published_utc": "2026-12-16T07:39:19Z",
+      "title_en": "Japan-Russia trade turnover rises by 20.56% to $710 mln in November",
+      "lead_en": "Meanwhile, imports from Russia increased by 30.6% to $511.4 mln, while exports to Russia rose by 0.6% to $199.1 mln",
+      "title_raw": "Japan-Russia trade turnover rises by 20.56% to $710 mln in November",
+      "lead_raw": "Meanwhile, imports from Russia increased by 30.6% to $511.4 mln, while exports to Russia rose by 0.6% to $199.1 mln",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "local_events": 0
+      },
+      "topics": [
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "980b60782a4832ae4e82bf6c28400113fa8687a5",
+      "fingerprint": "452d627466b0922c1f14661eb8153b089484c24c",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28422275",
+      "published_utc": "2026-12-16T06:31:59Z",
+      "title_en": "Решетников: в итоговой декларации G20 учтена позиция РФ",
+      "lead_en": "Министр экономического развития отметил, что Россия выступает против использования торговли продовольствием и удобрениями для политического давления",
+      "title_raw": "Решетников: в итоговой декларации G20 учтена позиция РФ",
+      "lead_raw": "Министр экономического развития отметил, что Россия выступает против использования торговли продовольствием и удобрениями для политического давления",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "local_events": 0
+      },
+      "topics": [
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "aa8a758db394a5de638d5f09cfd3c0c0ce81c12b",
+      "fingerprint": "256c36645529855aac7cf7859c9cfe6c6021315e",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/world/2235877",
+      "published_utc": "2026-12-16T03:13:01Z",
+      "title_en": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
+      "lead_en": "Journalist Georgi Timenov noted that Bulgaria’s accession to the eurozone had worsened the economy, with prices doubling or tripling",
+      "title_raw": "Bulgarian journalist says majority support Russia, blames EU for economic deterioration",
+      "lead_raw": "Journalist Georgi Timenov noted that Bulgaria’s accession to the eurozone had worsened the economy, with prices doubling or tripling",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "local_events": 0
+      },
+      "topics": [
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "fdb226791db3765f875cab6ead9f61091ce6661f",
+      "fingerprint": "68d706359337daa6dc867ad76be046419bdd7ef2",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2235729",
+      "published_utc": "2026-12-15T18:57:15Z",
+      "title_en": "Russia’s year-end budget deficit expected at 2.7%, below forecast — PM Mishustin",
+      "lead_en": "The prime minister noted that the president had previously been informed of a projected deficit of 3.2% of GDP",
+      "title_raw": "Russia’s year-end budget deficit expected at 2.7%, below forecast — PM Mishustin",
+      "lead_raw": "The prime minister noted that the president had previously been informed of a projected deficit of 3.2% of GDP",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "local_events": 0
+      },
+      "topics": [
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "e8d1958209d68e8aeba5f4a05f950ed3e43a6864",
+      "fingerprint": "c623d7a9c0f0b065f03652c1d96d5d76e9fe4a29",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2235683",
+      "published_utc": "2026-12-15T18:40:25Z",
+      "title_en": "Russian stock market closes with decline in benchmark indices",
+      "lead_en": "The yuan exchange rate rose by 0.45 kopecks to 12.388 rubles",
+      "title_raw": "Russian stock market closes with decline in benchmark indices",
+      "lead_raw": "The yuan exchange rate rose by 0.45 kopecks to 12.388 rubles",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 2,
+        "local_events": 0
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
     {
       "id": "682b2323ab62291f9c93baaaafbf957c0175a5e8",
       "fingerprint": "b626d1ca24d98d8fc750fb28de432a6b55ea9fa2",
@@ -102,28 +213,6 @@
       "lead_en": "Russian exports amounted to $57.68 billion, up by 27.39%",
       "title_raw": "Trade turnover between Russia, India gains 25.9% in 9M 2026 to $61.2 bln",
       "lead_raw": "Russian exports amounted to $57.68 billion, up by 27.39%",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "local_events": 0
-      },
-      "topics": [
-        "economy"
-      ],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "3d2305a6a0d1535b5b8e48cb27255988cd908054",
-      "fingerprint": "dc308f7b65e3724516e78babe3f7c69c0b349469",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28413565",
-      "published_utc": "2026-12-14T02:47:22Z",
-      "title_en": "Дмитриев заявил об открытости России для бизнеса и мира",
-      "lead_en": "Спецпредставитель президента РФ по инвестиционно-экономическому сотрудничеству с зарубежными странами отметил, что сейчас глобализация \"считается не очень хорошим словом\"",
-      "title_raw": "Дмитриев заявил об открытости России для бизнеса и мира",
-      "lead_raw": "Спецпредставитель президента РФ по инвестиционно-экономическому сотрудничеству с зарубежными странами отметил, что сейчас глобализация \"считается не очень хорошим словом\"",
       "topic_scores": {
         "diplomacy": 0,
         "military": 0,
