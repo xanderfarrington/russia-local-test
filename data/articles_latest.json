@@ -1,8 +1,794 @@
 {
-  "updated_at_utc": "2026-12-16T18:44:31Z",
+  "updated_at_utc": "2026-12-17T00:47:19Z",
   "keep_hours": 48,
-  "count": 300,
+  "count": 310,
   "articles": [
+    {
+      "id": "b36ab39742db23d83588c37690afdd5950f4a112",
+      "fingerprint": "27231e8ebe8e032e6e4004c07a57271883d33fbd",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425413",
+      "published_utc": "2026-12-17T00:24:03Z",
+      "title_en": "ЕС назвал условия для переговоров с Россией",
+      "lead_en": "Лидеры Евросоюза указали в своем заявлении черноморскую сделку и энергетическое перемирие",
+      "title_raw": "ЕС назвал условия для переговоров с Россией",
+      "lead_raw": "Лидеры Евросоюза указали в своем заявлении черноморскую сделку и энергетическое перемирие",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "energy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "104e1d2a6056e4b3a4884ff927874b61c04c9d90",
+      "fingerprint": "bf2dc175571d0cd0f6d5014666bc0b314fc8903b",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/world/2236561",
+      "published_utc": "2026-12-17T00:12:14Z",
+      "title_en": "EU confirms postponing approval of additional funding program for Kiev to January",
+      "lead_en": "European Council President Antonio Costa said that the 22nd package of the EU anti-Russian sanctions will be adopted by the end of this year and promised to continue to increase pressure on Russia",
+      "title_raw": "EU confirms postponing approval of additional funding program for Kiev to January",
+      "lead_raw": "European Council President Antonio Costa said that the 22nd package of the EU anti-Russian sanctions will be adopted by the end of this year and promised to continue to increase pressure on Russia",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "b818961c72749f122ad29f697e9033fcb7339489",
+      "fingerprint": "9c1f1fea3d0b6019b9b95c013c641d484e8dcfa8",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425385",
+      "published_utc": "2026-12-17T00:04:31Z",
+      "title_en": "Эксперт Моро: американские РСЗО HIMARS утратили эффективность на Украине",
+      "lead_en": "Российские войска адаптировались к вооружению, отметил военный эксперт",
+      "title_raw": "Эксперт Моро: американские РСЗО HIMARS утратили эффективность на Украине",
+      "lead_raw": "Российские войска адаптировались к вооружению, отметил военный эксперт",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 3,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "ca1de223faee01d575bb95b13f7954c3e2b5d0a7",
+      "fingerprint": "948c0ef93636d68167e00f747d69061accbf9e09",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/world/2236559",
+      "published_utc": "2026-12-16T23:51:50Z",
+      "title_en": "US seeks win-win solutions for both Russia, Ukraine — Kushner",
+      "lead_en": "The envoy added that the solutions imply that both sides would gain more than what \"they're giving and compromise\"",
+      "title_raw": "US seeks win-win solutions for both Russia, Ukraine — Kushner",
+      "lead_raw": "The envoy added that the solutions imply that both sides would gain more than what \"they're giving and compromise\"",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "5fe8f0b35ce34056a27bb14b2a582be1bfcc468b",
+      "fingerprint": "a822bb4defea3a303ee6080105639d1a5248dbe4",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28425369",
+      "published_utc": "2026-12-16T23:36:39Z",
+      "title_en": "Небензя выразил соболезнования в связи со взрывом на оборонном заводе в Сербии",
+      "lead_en": "Постпред России при ООН также пожелал выздоровления пострадавшим",
+      "title_raw": "Небензя выразил соболезнования в связи со взрывом на оборонном заводе в Сербии",
+      "lead_raw": "Постпред России при ООН также пожелал выздоровления пострадавшим",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 1
+      },
+      "topics": [],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "42493d228642323b471544c401f432f2b80e3dd9",
+      "fingerprint": "455f413efda6d8ef56e69e359d15754932f5e744",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425357",
+      "published_utc": "2026-12-16T23:26:18Z",
+      "title_en": "Саммит ЕС призвал сократить выдачу виз россиянам, но не ввел запрет",
+      "lead_en": "Решения оставили на усмотрение стран Евросоюза",
+      "title_raw": "Саммит ЕС призвал сократить выдачу виз россиянам, но не ввел запрет",
+      "lead_raw": "Решения оставили на усмотрение стран Евросоюза",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "5094e20de8f51754264bf725d761e032baa12164",
+      "fingerprint": "050d0d0f12c99f29116481cb587691ecfa2117c6",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425345",
+      "published_utc": "2026-12-16T23:13:33Z",
+      "title_en": "ЕС подтвердил перенос согласования программы допфинансирования Киева на январь",
+      "lead_en": "Глава Евросовета Антониу Кошта также пообещал, что Евросоюз примет до конца года 22-й пакет санкций против России, и будет пытаться \"продолжать усиливать давление\" на Москву",
+      "title_raw": "ЕС подтвердил перенос согласования программы допфинансирования Киева на январь",
+      "lead_raw": "Глава Евросовета Антониу Кошта также пообещал, что Евросоюз примет до конца года 22-й пакет санкций против России, и будет пытаться \"продолжать усиливать давление\" на Москву",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "ab80b94acfcdda395610906ed50da4074de83774",
+      "fingerprint": "3387b51389c933574fd35f1d098884a0463b035c",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425325",
+      "published_utc": "2026-12-16T23:02:08Z",
+      "title_en": "Кушнер заявил, что США нашли компромисс для России и Украины",
+      "lead_en": "Вашингтон исходит из того, чтобы создать выигрышную ситуацию для обеих сторон, отметил спецпосланник президента Соединенных Штатов",
+      "title_raw": "Кушнер заявил, что США нашли компромисс для России и Украины",
+      "lead_raw": "Вашингтон исходит из того, чтобы создать выигрышную ситуацию для обеих сторон, отметил спецпосланник президента Соединенных Штатов",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "362e5835664e79c4832bec5294b97a8b0c76137e",
+      "fingerprint": "8a605bba03b9f31cc965d455be302e05ae1474da",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425329",
+      "published_utc": "2026-12-16T23:00:37Z",
+      "title_en": "МИД РФ: Европа не подготовила предложения для переговоров по Украине",
+      "lead_en": "При этом европейцы пытались вклиниться в переговорный процесс, отметил амглавы МИД России Михаил Галузин",
+      "title_raw": "МИД РФ: Европа не подготовила предложения для переговоров по Украине",
+      "lead_raw": "При этом европейцы пытались вклиниться в переговорный процесс, отметил амглавы МИД России Михаил Галузин",
+      "topic_scores": {
+        "diplomacy": 2,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "f186e9008d6d8d1062f9e6f197404ca43042a53a",
+      "fingerprint": "9928cd32d34679b5d132cc4a53a8a6b7c43471d5",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425323",
+      "published_utc": "2026-12-16T22:52:25Z",
+      "title_en": "Россия запросила консультации СБ ООН по инциденту с миссией в Косове",
+      "lead_en": "Постоянный представитель РФ при организации Василий Небензя отметил, что \"положение об объявлении лица персоной нон грата неприменимо по отношению к сотрудникам МООНК\"",
+      "title_raw": "Россия запросила консультации СБ ООН по инциденту с миссией в Косове",
+      "lead_raw": "Постоянный представитель РФ при организации Василий Небензя отметил, что \"положение об объявлении лица персоной нон грата неприменимо по отношению к сотрудникам МООНК\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "817c898088cbc4b09de083b2cb679dad3215476d",
+      "fingerprint": "8ebafa8b1a80403774eb9b5720173d9f7566f1f3",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28425321",
+      "published_utc": "2026-12-16T22:48:03Z",
+      "title_en": "В ГД предложили увеличить пособие по уходу за ребенком до 100-200% от зарплаты",
+      "lead_en": "\"Справедливая Россия\" также выступает за продление периода выплаты до 3 лет, сообщил председатель фракции Сергей Миронов",
+      "title_raw": "В ГД предложили увеличить пособие по уходу за ребенком до 100-200% от зарплаты",
+      "lead_raw": "\"Справедливая Россия\" также выступает за продление периода выплаты до 3 лет, сообщил председатель фракции Сергей Миронов",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "b94e64a495db30838c6ee95bd2132a55381c1ecf",
+      "fingerprint": "f682129e28e4500e66427650d67ca84bc66a2b32",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425313",
+      "published_utc": "2026-12-16T22:35:41Z",
+      "title_en": "Ульянов: взнос Норвегии на работу МАГАТЭ на Украине вызывает вопрос о назначении",
+      "lead_en": "Россия никогда не атаковала подконтрольные Киеву атомные электростанции, отметил постпред РФ при международных организациях в Вене",
+      "title_raw": "Ульянов: взнос Норвегии на работу МАГАТЭ на Украине вызывает вопрос о назначении",
+      "lead_raw": "Россия никогда не атаковала подконтрольные Киеву атомные электростанции, отметил постпред РФ при международных организациях в Вене",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "aa3df8687dd4851cd616d596085faaea7b0da10f",
+      "fingerprint": "095915c0d387b84e2d316c12fcd53783ad15c850",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28425295",
+      "published_utc": "2026-12-16T22:18:57Z",
+      "title_en": "hh.ru: 22% россиян планируют работать или дежурить в новогодние праздники",
+      "lead_en": "При этом 39% респондентов собираются отдыхать без исполнения рабочих обязанностей, говорится в исследовании сервиса",
+      "title_raw": "hh.ru: 22% россиян планируют работать или дежурить в новогодние праздники",
+      "lead_raw": "При этом 39% респондентов собираются отдыхать без исполнения рабочих обязанностей, говорится в исследовании сервиса",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "6833120cab243995513057f967fe67789fd3898f",
+      "fingerprint": "87ab9fd1c3e44e0728bd18a67c6103c1dedb98a7",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28425285",
+      "published_utc": "2026-12-16T22:02:56Z",
+      "title_en": "Эксперт Сорокин назвал лишение гражданства без гарантий опасным прецедентом",
+      "lead_en": "Руководитель Русско-молдавского центра дружбы и сотрудничества подчеркнул, что гражданство не является собственностью президента",
+      "title_raw": "Эксперт Сорокин назвал лишение гражданства без гарантий опасным прецедентом",
+      "lead_raw": "Руководитель Русско-молдавского центра дружбы и сотрудничества подчеркнул, что гражданство не является собственностью президента",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "da643dc6362ed9f8f370925a6ec187d0e5b9aa58",
+      "fingerprint": "28d2783a2265f6225745bab6c3bf13ad542bc4c9",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425277",
+      "published_utc": "2026-12-16T21:50:24Z",
+      "title_en": "Толстой не считает правильным полостью запрещать европейцам въезд в РФ",
+      "lead_en": "Многие жители Европы приезжают в Россию и остаются здесь жить, отметил глава комитета Госдумы по международным делам",
+      "title_raw": "Толстой не считает правильным полостью запрещать европейцам въезд в РФ",
+      "lead_raw": "Многие жители Европы приезжают в Россию и остаются здесь жить, отметил глава комитета Госдумы по международным делам",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "7a3ca771c8564bc93b39a91cf686cc621e1de904",
+      "fingerprint": "3877dc5921af85af66d913ad53c615c4568ed9af",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28425271",
+      "published_utc": "2026-12-16T21:50:21Z",
+      "title_en": "Эксперт Гейдт рассказала, как самостоятельно подготовить ребенка к школе",
+      "lead_en": "Лектор Российского общества \"Знание\" рекомендовала играть всей семьей в настольные игры, давать ребенку исполнять свои домашние обязанности, читать детям и обсуждать с ними содержание сказок",
+      "title_raw": "Эксперт Гейдт рассказала, как самостоятельно подготовить ребенка к школе",
+      "lead_raw": "Лектор Российского общества \"Знание\" рекомендовала играть всей семьей в настольные игры, давать ребенку исполнять свои домашние обязанности, читать детям и обсуждать с ними содержание сказок",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "766fd8ebfafb1134049c3b4008a7b28faf0912bb",
+      "fingerprint": "7dfdcc212c2f888d6fdf7baaa87d440f9058246e",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2236545",
+      "published_utc": "2026-12-16T21:42:16Z",
+      "title_en": "Kremlin spokesman confirms that Moscow has communications channels with Europe",
+      "lead_en": "Dmitry Peskov added that Russia had sent invitations to visit Moscow \"to a number of leading capitals\"",
+      "title_raw": "Kremlin spokesman confirms that Moscow has communications channels with Europe",
+      "lead_raw": "Dmitry Peskov added that Russia had sent invitations to visit Moscow \"to a number of leading capitals\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "9620b4e9bf00d6a59513d353ee180a208204a866",
+      "fingerprint": "5b1dbd466d4b5c63f651cb03ba086b66abfc1d4f",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2236541",
+      "published_utc": "2026-12-16T21:31:17Z",
+      "title_en": "Russia ready to continue talks on Ukraine in trilateral format — senior diplomat",
+      "lead_en": "Mikhail Galuzin said that it was too early to discuss the timing and venue of the next meeting",
+      "title_raw": "Russia ready to continue talks on Ukraine in trilateral format — senior diplomat",
+      "lead_raw": "Mikhail Galuzin said that it was too early to discuss the timing and venue of the next meeting",
+      "topic_scores": {
+        "diplomacy": 2,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "9f0047476b334680b7becc1b20deae9e9451a71a",
+      "fingerprint": "daf17371679a6c4d22f2bdc9f8f3cbcb8ed71c99",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425257",
+      "published_utc": "2026-12-16T21:25:12Z",
+      "title_en": "Песков подтвердил наличие у РФ каналов коммуникации со странами Европы",
+      "lead_en": "По словам пресс-секретаря президента России, представителей нескольких государств приглашали в Москву",
+      "title_raw": "Песков подтвердил наличие у РФ каналов коммуникации со странами Европы",
+      "lead_raw": "По словам пресс-секретаря президента России, представителей нескольких государств приглашали в Москву",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "45d01b7b09e6d2b7f3eb809233b904bdaf2713ae",
+      "fingerprint": "7812fec4bf755752a00adc13f03e25342946084b",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28425247",
+      "published_utc": "2026-12-16T21:21:54Z",
+      "title_en": "Последний смотр перед ЧЕ. Стартует чемпионат России по фигурному катанию",
+      "lead_en": "Даже победа в Челябинске не гарантирует спортсмену участия в чемпионате Европы",
+      "title_raw": "Последний смотр перед ЧЕ. Стартует чемпионат России по фигурному катанию",
+      "lead_raw": "Даже победа в Челябинске не гарантирует спортсмену участия в чемпионате Европы",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "17e7b1e444ad7a186eeea6330e97e5d9ba591df8",
+      "fingerprint": "c29775559ae2d96cb0aff581f3f10f7e53d98d58",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425245",
+      "published_utc": "2026-12-16T21:19:01Z",
+      "title_en": "Россия поддерживает стремление Эфиопии получить выход к морю",
+      "lead_en": "При этом необходимо соблюдать нормы международного права, заявил временный поверенный в делах РФ в Эфиопии Михаил Боровков",
+      "title_raw": "Россия поддерживает стремление Эфиопии получить выход к морю",
+      "lead_raw": "При этом необходимо соблюдать нормы международного права, заявил временный поверенный в делах РФ в Эфиопии Михаил Боровков",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "75d1eb51d36f2464d15417a641c62abffdde22b7",
+      "fingerprint": "4f5d4fa8d552db23e91522de79639b6744e9fedf",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425241",
+      "published_utc": "2026-12-16T21:14:22Z",
+      "title_en": "Премьер Болгарии призвал ЕС сменить позицию по отношению к России",
+      "lead_en": "Румен Радев считает, что стратегия \"мир через силу\" не работает",
+      "title_raw": "Премьер Болгарии призвал ЕС сменить позицию по отношению к России",
+      "lead_raw": "Румен Радев считает, что стратегия \"мир через силу\" не работает",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "e770108f2f7c76b68443b8c4c9094e44d109e576",
+      "fingerprint": "4630cd87212c2fb577c66748b1e172a6bf76d2d3",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28425235",
+      "published_utc": "2026-12-16T21:07:30Z",
+      "title_en": "Российские ватерполистки вышли в финальную часть Кубка мира",
+      "lead_en": "Россиянки заняли второе место в группе после победы гречанок над итальянками",
+      "title_raw": "Российские ватерполистки вышли в финальную часть Кубка мира",
+      "lead_raw": "Россиянки заняли второе место в группе после победы гречанок над итальянками",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "a07432116642d5f28fb65d5735aebd6859bf6926",
+      "fingerprint": "ba1b82c07a8e41a3cb85804981a587886e82c27a",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28425233",
+      "published_utc": "2026-12-16T21:07:03Z",
+      "title_en": "В России разработали беспилотный вертолет, способный работать в Арктике",
+      "lead_en": "Как уточнили в ГК \"Аэромакс\", В-200 \"Дежневский\" создан для срочной доставки грузов и регулярного снабжения труднодоступных объектов",
+      "title_raw": "В России разработали беспилотный вертолет, способный работать в Арктике",
+      "lead_raw": "Как уточнили в ГК \"Аэромакс\", В-200 \"Дежневский\" создан для срочной доставки грузов и регулярного снабжения труднодоступных объектов",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "51a37aec7b49ab9287b31d14bbb8d291b19caf59",
+      "fingerprint": "ad8637d1726d617aa425b7b6f3d7aee2a4f2b241",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425231",
+      "published_utc": "2026-12-16T21:05:47Z",
+      "title_en": "Галузин: РФ готова к переговорам по Украине в трехстороннем формате",
+      "lead_en": "Замглавы МИД России отметил, что пока рано говорить о сроках и месте проведения встречи",
+      "title_raw": "Галузин: РФ готова к переговорам по Украине в трехстороннем формате",
+      "lead_raw": "Замглавы МИД России отметил, что пока рано говорить о сроках и месте проведения встречи",
+      "topic_scores": {
+        "diplomacy": 3,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "89a946bd3acb3cb21a73dddf38815c68915fdb50",
+      "fingerprint": "4632d49431c78f229968e01f14edb16a22ecd7dc",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28425203",
+      "published_utc": "2026-12-16T21:01:44Z",
+      "title_en": "Лавров и глава МИД Шри-Ланки проведут переговоры в Москве",
+      "lead_en": "Стороны планируют обсудить состояние и перспективы российско-ланкийского сотрудничества и сверят часы по актуальным темам международной и региональной повестки дня",
+      "title_raw": "Лавров и глава МИД Шри-Ланки проведут переговоры в Москве",
+      "lead_raw": "Стороны планируют обсудить состояние и перспективы российско-ланкийского сотрудничества и сверят часы по актуальным темам международной и региональной повестки дня",
+      "topic_scores": {
+        "diplomacy": 2,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "264e4857521f89812f7af0ccc2ec7aa8e19782db",
+      "fingerprint": "477e70e12b1c30e9e18c736d21754751f5d56317",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/armiya-i-opk/28422251",
+      "published_utc": "2026-12-16T21:00:00Z",
+      "title_en": "Военная операция на Украине. Онлайн",
+      "lead_en": "Россия вернула с подконтрольной Киеву территории 502 российских военнослужащих, взамен переданы 502 военнопленных ВСУ",
+      "title_raw": "Военная операция на Украине. Онлайн",
+      "lead_raw": "Россия вернула с подконтрольной Киеву территории 502 российских военнослужащих, взамен переданы 502 военнопленных ВСУ",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "4524b6c043a8eada2de618c4b3f7ce68b6928213",
+      "fingerprint": "2d84129ac8234b77c96ddb4df7858e0cb8692eac",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2236533",
+      "published_utc": "2026-12-16T20:55:59Z",
+      "title_en": "Relocation of Ukrainian drone production to Denmark threatens Russia’s security — envoy",
+      "lead_en": "Vladimir Barbin added that Denmark \"intends to become increasingly drawn into the conflict in Ukraine\"",
+      "title_raw": "Relocation of Ukrainian drone production to Denmark threatens Russia’s security — envoy",
+      "lead_raw": "Vladimir Barbin added that Denmark \"intends to become increasingly drawn into the conflict in Ukraine\"",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "df48f2a7de86fffbdba050b545550d17d2bb4b6e",
+      "fingerprint": "4d66accaad4901818337781aedae57f7b1d1b103",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/feature/2026/12/16/russian-rock-legends-ddt-release-new-album-kher-crap-with-songs-by-war-critic-yuri-shevchuk-about-the-war-nuclear-fallout-and-emigration",
+      "published_utc": "2026-12-16T20:37:10Z",
+      "title_en": "Russian rock legends DDT release new album ‘Kher’ (‘Crap’), with songs by war critic Yuri Shevchuk about the war, nuclear fallout, and emigration",
+      "lead_en": "The band DDT has released a new album, “Kher” (“Crap”), featuring 12 songs that Yuri Shevchuk wrote from 2024 through 2026.",
+      "title_raw": "Russian rock legends DDT release new album ‘Kher’ (‘Crap’), with songs by war critic Yuri Shevchuk about the war, nuclear fallout, and emigration",
+      "lead_raw": "The band DDT has released a new album, “Kher” (“Crap”), featuring 12 songs that Yuri Shevchuk wrote from 2024 through 2026.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "8ee2a7a029d996e9b35a04a2e1cb44b9d089df0c",
+      "fingerprint": "8bd4fafa215713e2add2f3a8450792074259fc32",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2236529",
+      "published_utc": "2026-12-16T20:34:39Z",
+      "title_en": "UN General Assembly passes Russian resolution on combating glorification of Nazism",
+      "lead_en": "The document was supported by 123 states",
+      "title_raw": "UN General Assembly passes Russian resolution on combating glorification of Nazism",
+      "lead_raw": "The document was supported by 123 states",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "85749d6e90bfc9864147abb7396b4f57b3f73a58",
+      "fingerprint": "502d1eec5cc2da4d668698fd0072ca8cba18cdae",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/16/latvia-s-leaders-say-they-will-look-into-revoked-residence-permits-for-exiled-russian-journalists",
+      "published_utc": "2026-12-16T20:26:35Z",
+      "title_en": "Latvia’s leaders say they will look into revoked residence permits for exiled Russian journalists",
+      "lead_en": "Latvian President Edgars Rinkēvičs and Prime Minister Andris Kulbergs have commented on reports that several independent Russian journalists were unable to renew their temporary residence permits in the country. Meduza was among the outlets that reported on the situation.",
+      "title_raw": "Latvia’s leaders say they will look into revoked residence permits for exiled Russian journalists",
+      "lead_raw": "Latvian President Edgars Rinkēvičs and Prime Minister Andris Kulbergs have commented on reports that several independent Russian journalists were unable to renew their temporary residence permits in the country. Meduza was among the outlets that reported on the situation.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "3a240a5f7dc144cff92f9ac63ec854bb4851cbaa",
+      "fingerprint": "589f5898cbd655ac0410aab8a646de80e8903ea7",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/16/moscow-court-sentences-two-former-vice-presidents-of-sirena-travel-which-runs-the-booking-system-nearly-every-major-russian-airline-uses-to-three-years-each-over-passenger-data-leak",
+      "published_utc": "2026-12-16T20:01:07Z",
+      "title_en": "Moscow court sentences two former vice presidents of Sirena-Travel, which runs the booking system nearly every major Russian airline uses, to three years each over passenger data leak",
+      "lead_en": "Moscow’s Savyolovsky District Court sentenced Alexander Kalchuk and Igor Roitman, former vice presidents of Sirena-Travel, to three years each in a penal colony, Kommersant reported. The company develops and operates the Leonardo ticket reservation system.",
+      "title_raw": "Moscow court sentences two former vice presidents of Sirena-Travel, which runs the booking system nearly every major Russian airline uses, to three years each over passenger data leak",
+      "lead_raw": "Moscow’s Savyolovsky District Court sentenced Alexander Kalchuk and Igor Roitman, former vice presidents of Sirena-Travel, to three years each in a penal colony, Kommersant reported. The company develops and operates the Leonardo ticket reservation system.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "679c068c3083676ba754565d6458316f789a478a",
+      "fingerprint": "6a94fb1089ecdd86985014084680e4dcc4b02af9",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/feature/2026/12/16/russian-actor-marat-basharov-s-israel-tour-is-canceled-for-technical-reasons-apparently-because-of-a-petition-noting-that-he-beat-his-wives-and-supports-russia-s-invasion-of-ukraine",
+      "published_utc": "2026-12-16T19:38:38Z",
+      "title_en": "Russian actor Marat Basharov’s Israel tour is canceled for ‘technical reasons,’ apparently because of a petition noting that he beat his wives and supports Russia’s invasion of Ukraine",
+      "lead_en": "The ticketing platform Showman.co.il said a tour of Israel featuring Russian actor Marat Basharov, scheduled for April 6-11, 2027, would not take place on those dates, citing “technical reasons.” The platform shared the update on Facebook on December 15, and the news outlet Verst",
+      "title_raw": "Russian actor Marat Basharov’s Israel tour is canceled for ‘technical reasons,’ apparently because of a petition noting that he beat his wives and supports Russia’s invasion of Ukraine",
+      "lead_raw": "The ticketing platform Showman.co.il said a tour of Israel featuring Russian actor Marat Basharov, scheduled for April 6-11, 2027, would not take place on those dates, citing “technical reasons.” The platform shared the update on Facebook on December 15, and the news outlet Verst",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "4bbc20e2d1adee7edde023045a41e61330370b43",
+      "fingerprint": "b9287c5e500c39a6a1cf6a1d7aa8536e8cded6fc",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/16/ivan-utenkov-a-pro-war-blogger-who-runs-a-moscow-flower-shop-chain-and-a-charity-for-russian-troops-is-detained-on-suspicion-of-large-scale-fraud",
+      "published_utc": "2026-12-16T19:12:26Z",
+      "title_en": "Ivan Utenkov, a pro-war blogger who runs a Moscow flower-shop chain and a charity for Russian troops, is detained on suspicion of large-scale fraud",
+      "lead_en": "Authorities detained Ivan Utenkov in Moscow on suspicion of large-scale fraud, TASS and RBC reported, citing sources. Utenkov founded the Vsekh Obnyal charitable foundation and the Tsvetochny Ryad flower shop chain.",
+      "title_raw": "Ivan Utenkov, a pro-war blogger who runs a Moscow flower-shop chain and a charity for Russian troops, is detained on suspicion of large-scale fraud",
+      "lead_raw": "Authorities detained Ivan Utenkov in Moscow on suspicion of large-scale fraud, TASS and RBC reported, citing sources. Utenkov founded the Vsekh Obnyal charitable foundation and the Tsvetochny Ryad flower shop chain.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "91690f039331b0528f4d2f5230953eda0c3f4711",
+      "fingerprint": "638c0d46560ac56c89ee7368ec248c77b2a291a8",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/16/moldovan-president-maia-sandu-grants-citizenship-to-andrey-zvyagintsev-the-anti-war-russian-director-whose-minotaur-won-the-grand-prix-at-cannes",
+      "published_utc": "2026-12-16T18:55:13Z",
+      "title_en": "Moldovan President Maia Sandu grants citizenship to Andrey Zvyagintsev, the anti-war Russian director whose ‘Minotaur’ won the Grand Prix at Cannes",
+      "lead_en": "Russian film director Andrey Zvyagintsev has been granted Moldovan citizenship under a decree signed by the country’s president, Maia Sandu.",
+      "title_raw": "Moldovan President Maia Sandu grants citizenship to Andrey Zvyagintsev, the anti-war Russian director whose ‘Minotaur’ won the Grand Prix at Cannes",
+      "lead_raw": "Russian film director Andrey Zvyagintsev has been granted Moldovan citizenship under a decree signed by the country’s president, Maia Sandu.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "65140a1777f060635d8a76568ebec2ae0526db8b",
+      "fingerprint": "e4c97d37573f26cb8c53126ecc1afb8ea440a7ad",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2236509",
+      "published_utc": "2026-12-16T18:53:29Z",
+      "title_en": "Russian reporter thanks Putin, diplomats for securing his release from US custody",
+      "lead_en": "The journalist returned to Russia aboard Sergey Lavrov’s plane",
+      "title_raw": "Russian reporter thanks Putin, diplomats for securing his release from US custody",
+      "lead_raw": "The journalist returned to Russia aboard Sergey Lavrov’s plane",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "4f591e54d548aa47f57c0417eef36bcfd8090726",
+      "fingerprint": "e0454a098c9cd6cd4463531b86d1860860b3e0cc",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/16/over-a-million-people-have-signed-the-kremlin-friendly-new-people-party-s-call-for-a-domestic-violence-law-in-russia-but-it-s-only-a-manifesto-with-no-legal-standing",
+      "published_utc": "2026-12-16T18:50:39Z",
+      "title_en": "Over a million people have signed the Kremlin-friendly New People party’s call for a domestic violence law in Russia. But it’s only a manifesto with no legal standing.",
+      "lead_en": "More than 1 million people have signed the Manifesto of Russian Women, which was drafted by the New People party and sets out “10 principles of dignity, respect, and strength.” Ksenia Goryacheva, then a member of the State Duma, Russia’s lower house of parliament, unveiled it in",
+      "title_raw": "Over a million people have signed the Kremlin-friendly New People party’s call for a domestic violence law in Russia. But it’s only a manifesto with no legal standing.",
+      "lead_raw": "More than 1 million people have signed the Manifesto of Russian Women, which was drafted by the New People party and sets out “10 principles of dignity, respect, and strength.” Ksenia Goryacheva, then a member of the State Duma, Russia’s lower house of parliament, unveiled it in",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "f0a3a664b6d0f6d41cf0cbfd58176b44da2e72b8",
+      "fingerprint": "a28cc9d6a5036c6732320addf3c8630906ab46f9",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/16/russian-court-jails-reported-co-founder-of-an-online-community-known-for-five-nights-at-freddy-s-songs-pending-trial-over-indecent-chats-with-minors",
+      "published_utc": "2026-12-16T18:46:32Z",
+      "title_en": "Russian court jails reported co-founder of an online community known for Five Nights at Freddy’s songs, pending trial over ‘indecent’ chats with minors",
+      "lead_en": "A court in the Moscow region has ordered a 35-year-old man held in pretrial detention on charges of committing indecent acts against two minors under Article 135, Part 2 of Russia’s Criminal Code, the regional branch of the Investigative Committee said.",
+      "title_raw": "Russian court jails reported co-founder of an online community known for Five Nights at Freddy’s songs, pending trial over ‘indecent’ chats with minors",
+      "lead_raw": "A court in the Moscow region has ordered a 35-year-old man held in pretrial detention on charges of committing indecent acts against two minors under Article 135, Part 2 of Russia’s Criminal Code, the regional branch of the Investigative Committee said.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
     {
       "id": "963f65d485c3805b395a9fb76e4330a9143c44b0",
       "fingerprint": "7c7eccc3ab5105e4a71f94dcec117a2145f559a1",
@@ -5705,596 +6491,6 @@
       },
       "topics": [],
       "primary_topic": null
-    },
-    {
-      "id": "b2a1d4dfb965cf66d4ec241fb7752b367be46fc4",
-      "fingerprint": "9b52b8f912b9831bbcde05dea71c0f6f0d49b2b4",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/15/he-doesn-t-listen-he-talks-german-chancellor-friedrich-merz-says-russian-president-vladimir-putin-logged-off-right-after-addressing-the-g20-by-video",
-      "published_utc": "2026-12-14T23:38:13Z",
-      "title_en": "‘He doesn’t listen, he talks.’ German Chancellor Friedrich Merz says Russian President Vladimir Putin logged off right after addressing the G20 by video.",
-      "lead_en": "German Chancellor Friedrich Merz criticized Russian President Vladimir Putin’s speech at the Group of 20 summit in remarks quoted by the German newspaper Die Welt.",
-      "title_raw": "‘He doesn’t listen, he talks.’ German Chancellor Friedrich Merz says Russian President Vladimir Putin logged off right after addressing the G20 by video.",
-      "lead_raw": "German Chancellor Friedrich Merz criticized Russian President Vladimir Putin’s speech at the Group of 20 summit in remarks quoted by the German newspaper Die Welt.",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "d5304e92dffc9a16958d3b3d045869e9aaeb8fe9",
-      "fingerprint": "2a8a402f62e9db6516cdbb35a84f9b810802a7aa",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/kultura/28416897",
-      "published_utc": "2026-12-14T21:38:01Z",
-      "title_en": "Музей архитектуры имени Щусева представит порядка 14 выставок в 2027 году",
-      "lead_en": "Они пройдут в Москве и других регионах России",
-      "title_raw": "Музей архитектуры имени Щусева представит порядка 14 выставок в 2027 году",
-      "lead_raw": "Они пройдут в Москве и других регионах России",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "594b68b857d21bd622c1d3c57836dae30377aa8f",
-      "fingerprint": "5ec0db9cfdbabb3a5542df9832401ab2cfb164da",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28416889",
-      "published_utc": "2026-12-14T21:33:53Z",
-      "title_en": "\"Клинический случай\". Захарова прокомментировала критику Мерцем Путина",
-      "lead_en": "Официальный представитель МИД РФ назвала реакцию канцлера ФРГ на выступление российского лидера по видеосвязи очередной \"сенсацией\"",
-      "title_raw": "\"Клинический случай\". Захарова прокомментировала критику Мерцем Путина",
-      "lead_raw": "Официальный представитель МИД РФ назвала реакцию канцлера ФРГ на выступление российского лидера по видеосвязи очередной \"сенсацией\"",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "f10ad13ff1db2123a7280cd543615e058590fe5c",
-      "fingerprint": "58a2351d02d2ae60e2cb0ac3582e92414f53cc77",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28416877",
-      "published_utc": "2026-12-14T21:18:54Z",
-      "title_en": "Сенатор Кастюкевич заявил, что Трампу выгоден мир между Россией и Украиной",
-      "lead_en": "По этой причине в переговорах и гуманитарных миссиях участвуют члены семьи американского президента, отметил сенатор от Херсонской области",
-      "title_raw": "Сенатор Кастюкевич заявил, что Трампу выгоден мир между Россией и Украиной",
-      "lead_raw": "По этой причине в переговорах и гуманитарных миссиях участвуют члены семьи американского президента, отметил сенатор от Херсонской области",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "c4bba76818a1f5606af3bf901057170a90fb365e",
-      "fingerprint": "d5cb72d1d5e09650df75bf93caa85d5219f63c05",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2235027",
-      "published_utc": "2026-12-14T21:16:00Z",
-      "title_en": "Russia to keep memory of slain journalists alive at international forums — diplomat",
-      "lead_en": "On December 15, Russia commemorates media workers who died in the line of duty",
-      "title_raw": "Russia to keep memory of slain journalists alive at international forums — diplomat",
-      "lead_raw": "On December 15, Russia commemorates media workers who died in the line of duty",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "c941d6d256b3c70c6b6ca4b5d746438c56b72046",
-      "fingerprint": "edd11efe5dc43c26a15f7b92b79a630fefbf05da",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2235025",
-      "published_utc": "2026-12-14T21:02:01Z",
-      "title_en": "Work with Europe, Kiev’s legitimacy confirmation, Miami signal: Putin’s comment",
-      "lead_en": "Russian President Vladimir Putin noted that the authorities in Kiev need to confirm their legitimacy, without which a peace treaty is impossible",
-      "title_raw": "Work with Europe, Kiev’s legitimacy confirmation, Miami signal: Putin’s comment",
-      "lead_raw": "Russian President Vladimir Putin noted that the authorities in Kiev need to confirm their legitimacy, without which a peace treaty is impossible",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "ad2b1526d809161d0c1a1320c551d37e2f6a1120",
-      "fingerprint": "6b7a4c90bbe1e81edf1bef25c4e27ec33f1c6fa4",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28416849",
-      "published_utc": "2026-12-14T21:00:54Z",
-      "title_en": "Захарова заявила об охоте Киева на корреспондентов РФ на деньги Западной Европы",
-      "lead_en": "Украина стремится \"заглушить\" голоса тех, кто доносит правду до мира, отметила официальный представитель МИД России",
-      "title_raw": "Захарова заявила об охоте Киева на корреспондентов РФ на деньги Западной Европы",
-      "lead_raw": "Украина стремится \"заглушить\" голоса тех, кто доносит правду до мира, отметила официальный представитель МИД России",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "faf04532624c817532afd6dc7caced794aa12e8a",
-      "fingerprint": "7c4b960713b161ac72ae26648c52e08546822ca3",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/armiya-i-opk/28413807",
-      "published_utc": "2026-12-14T21:00:00Z",
-      "title_en": "Военная операция на Украине. Онлайн",
-      "lead_en": "Киевский режим все активнее вымещает свою злобу на мирном населении России на фоне ухудшения положения Вооруженных сил Украины на фронте, заявил постоянный представитель РФ при ООН Василий Небензя",
-      "title_raw": "Военная операция на Украине. Онлайн",
-      "lead_raw": "Киевский режим все активнее вымещает свою злобу на мирном населении России на фоне ухудшения положения Вооруженных сил Украины на фронте, заявил постоянный представитель РФ при ООН Василий Небензя",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "a90c74cb93755df168766a8f0b81108b37a36ad5",
-      "fingerprint": "68f561bc57d8271eb3068fd741d4092dbc6359e1",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/sport/28416833",
-      "published_utc": "2026-12-14T20:55:31Z",
-      "title_en": "Российские ватерполистки обыграли команду Греции в первом матче Кубка мира",
-      "lead_en": "Российская команда выступает на Кубке мира под флагом страны",
-      "title_raw": "Российские ватерполистки обыграли команду Греции в первом матче Кубка мира",
-      "lead_raw": "Российская команда выступает на Кубке мира под флагом страны",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "e17207054f637e811c9348c000ba92fa54f87e8e",
-      "fingerprint": "4ff1abf2c37afe129a63981429b081817a3e16db",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28416805",
-      "published_utc": "2026-12-14T20:37:58Z",
-      "title_en": "Захарова: искавшим Лаврова на фото G20 нужны \"таблетки от русофобии\"",
-      "lead_en": "Официальный представитель МИД России отметила, что вместе с главой ведомства на фотографии отсутствуют первый вице-премьер Испании Карлос Куэрпо, наследный принц Абу-Даби шейх Халед бен Мухаммед бен Заид Аль Нахайян, министр иностранных дел Саудовской Аравии Фейсал ибн Фархан Аль",
-      "title_raw": "Захарова: искавшим Лаврова на фото G20 нужны \"таблетки от русофобии\"",
-      "lead_raw": "Официальный представитель МИД России отметила, что вместе с главой ведомства на фотографии отсутствуют первый вице-премьер Испании Карлос Куэрпо, наследный принц Абу-Даби шейх Халед бен Мухаммед бен Заид Аль Нахайян, министр иностранных дел Саудовской Аравии Фейсал ибн Фархан Аль",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "60373b981dbfd3e61b210ef7349d0def5c440df7",
-      "fingerprint": "34c4e2fc10977bcf545bef17aa56463e5599b792",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28416799",
-      "published_utc": "2026-12-14T20:29:06Z",
-      "title_en": "Захарова отреагировала на исполнение эстонскими хоккеистами \"Седой ночи\"",
-      "lead_en": "Брюссельские \"отменялки и запрещалки\" не убьют на свете дружбу, любовь и радость, заявила официальный представитель МИД России",
-      "title_raw": "Захарова отреагировала на исполнение эстонскими хоккеистами \"Седой ночи\"",
-      "lead_raw": "Брюссельские \"отменялки и запрещалки\" не убьют на свете дружбу, любовь и радость, заявила официальный представитель МИД России",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "f788cecd0766cb8b116863147e00895efe25292c",
-      "fingerprint": "d323492f3b45bff9fe08efe72be21598cce1ab20",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28416773",
-      "published_utc": "2026-12-14T20:07:16Z",
-      "title_en": "Посол РФ: Дания продолжает политику дискриминации людей по нацпризнаку",
-      "lead_en": "Владимир Барбин прокомментировал заявления главы МИД королевства Ларса Лекке Расмуссена о необходимости ужесточения правил выдачи виз россиянам",
-      "title_raw": "Посол РФ: Дания продолжает политику дискриминации людей по нацпризнаку",
-      "lead_raw": "Владимир Барбин прокомментировал заявления главы МИД королевства Ларса Лекке Расмуссена о необходимости ужесточения правил выдачи виз россиянам",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "3c44d3be477304b90fe59dcb87af115047b47af9",
-      "fingerprint": "34086e19b07e73a96d79cb4075ac9e270f37c9ab",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/sport/28416751",
-      "published_utc": "2026-12-14T19:54:32Z",
-      "title_en": "Эстонские хоккеисты отметили победу в дивизионе МЧМ песней Юрия Шатунова",
-      "lead_en": "Они исполнили на русском языке песню \"Седая ночь\"",
-      "title_raw": "Эстонские хоккеисты отметили победу в дивизионе МЧМ песней Юрия Шатунова",
-      "lead_raw": "Они исполнили на русском языке песню \"Седая ночь\"",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "d31293a9e059e70d3c6564c9d6db09d2a180202f",
-      "fingerprint": "2404f3df4aab77f042299b13439e766f48979367",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28416733",
-      "published_utc": "2026-12-14T19:50:21Z",
-      "title_en": "Политик Мема назвал глупой идею Финляндии ограничить въезд спортсменам РФ в ЕС",
-      "lead_en": "Страна получала €1 млрд в год от туризма из России, напомнил член финской национально-консервативной партии \"Альянс свободы\"",
-      "title_raw": "Политик Мема назвал глупой идею Финляндии ограничить въезд спортсменам РФ в ЕС",
-      "lead_raw": "Страна получала €1 млрд в год от туризма из России, напомнил член финской национально-консервативной партии \"Альянс свободы\"",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "12f1910b3fadd259ea340f9ac8e6aa07fc181a96",
-      "fingerprint": "f82c688c15130fa41e91686556a3742e0cfe04d3",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/14/days-after-putin-balked-at-jailing-people-for-posting-footage-of-ukrainian-drone-strikes-russian-lawmakers-reportedly-put-off-a-bill-that-would-do-just-that-with-prison-terms-of-up-to-five-years",
-      "published_utc": "2026-12-14T19:47:43Z",
-      "title_en": "Days after Putin balked at jailing people for posting footage of Ukrainian drone strikes, Russian lawmakers reportedly put off a bill that would do just that, with prison terms of up to five years",
-      "lead_en": "The State Duma Council, which sets the agenda for Russia’s lower house of parliament, has postponed taking up a bill that would make sharing information about the aftermath of Ukrainian strikes punishable by up to five years in prison, RBC and Interfax reported, citing sources.",
-      "title_raw": "Days after Putin balked at jailing people for posting footage of Ukrainian drone strikes, Russian lawmakers reportedly put off a bill that would do just that, with prison terms of up to five years",
-      "lead_raw": "The State Duma Council, which sets the agenda for Russia’s lower house of parliament, has postponed taking up a bill that would make sharing information about the aftermath of Ukrainian strikes punishable by up to five years in prison, RBC and Interfax reported, citing sources.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "ddd2ff1024b1cae45245ab0097dccd4ad9d8018b",
-      "fingerprint": "f9532dcd1f525b071016210e6a7e0cbbbcbe0f87",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28416727",
-      "published_utc": "2026-12-14T19:42:06Z",
-      "title_en": "Миронов: Путин представил на G20 дорожную карту по решению конфликта на Украине",
-      "lead_en": "По мнению председателя партии \"Справедливая Россия\", президент РФ недвусмысленно дал понять всему миру, что Владимир Зеленский и его подручные являются главным препятствием на пути к миру",
-      "title_raw": "Миронов: Путин представил на G20 дорожную карту по решению конфликта на Украине",
-      "lead_raw": "По мнению председателя партии \"Справедливая Россия\", президент РФ недвусмысленно дал понять всему миру, что Владимир Зеленский и его подручные являются главным препятствием на пути к миру",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "e3e9df91ff1cb96bc0526cd306d45874d8d835ab",
-      "fingerprint": "bb39c17439fefd149e2d29ea5ec816946bf5aef7",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2235007",
-      "published_utc": "2026-12-14T19:31:38Z",
-      "title_en": "G20 participants see Russia’s positive approach to building partnerships — envoy",
-      "lead_en": "It is also very important that Russian President Vladimir Putin highlighted the growth of Asian economies and fast-growing BRICS economies, as well as Russia's advantages in electric power generation, Kirill Dmitriev said",
-      "title_raw": "G20 participants see Russia’s positive approach to building partnerships — envoy",
-      "lead_raw": "It is also very important that Russian President Vladimir Putin highlighted the growth of Asian economies and fast-growing BRICS economies, as well as Russia's advantages in electric power generation, Kirill Dmitriev said",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "f2f9e62d5b9942fa3a9ee5915151ae8a4ab578ee",
-      "fingerprint": "f28a2552701346665664ea5de677701526716566",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/kultura/28415861",
-      "published_utc": "2026-12-14T19:21:17Z",
-      "title_en": "Первый в России показ фильма о Басте представил артист в своем родном городе",
-      "lead_en": "Премьера для широкого зрителя состоится 24 декабря",
-      "title_raw": "Первый в России показ фильма о Басте представил артист в своем родном городе",
-      "lead_raw": "Премьера для широкого зрителя состоится 24 декабря",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "01b0e9d4e92436cd573830d37e1fc4d89ea00099",
-      "fingerprint": "43e0bfa226072b00b2331e256c939eaa58f83a3e",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28416705",
-      "published_utc": "2026-12-14T19:17:16Z",
-      "title_en": "Ливийско-российский комитет парламентской дружбы начнет работу на следующей неделе",
-      "lead_en": "Председатель Палаты представителей страны Ас-Салихин Абдель Наби провел встречу с председателем Госдумы Вячеславом Володиным",
-      "title_raw": "Ливийско-российский комитет парламентской дружбы начнет работу на следующей неделе",
-      "lead_raw": "Председатель Палаты представителей страны Ас-Салихин Абдель Наби провел встречу с председателем Госдумы Вячеславом Володиным",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "71f19d0d931321bf0090a4d815153fc94ec4b0ff",
-      "fingerprint": "a1348a115854a0b4f5b0f0252511a8fab7b9ba80",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/14/montenegro-has-refused-to-hand-former-moscow-market-owner-telman-ismailov-over-to-russia-now-local-police-are-searching-his-villas",
-      "published_utc": "2026-12-14T19:07:06Z",
-      "title_en": "Montenegro has refused to hand former Moscow market owner Telman Ismailov over to Russia. Now local police are searching his villas.",
-      "lead_en": "Montenegrin police have searched villas belonging to Telman Ismailov, the former owner of Moscow’s Cherkizovsky Market, the Montenegrin outlets Vijesti and RTCG reported.",
-      "title_raw": "Montenegro has refused to hand former Moscow market owner Telman Ismailov over to Russia. Now local police are searching his villas.",
-      "lead_raw": "Montenegrin police have searched villas belonging to Telman Ismailov, the former owner of Moscow’s Cherkizovsky Market, the Montenegrin outlets Vijesti and RTCG reported.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "38e14efb52b8671a44b7e2d44d88bbd3eb291bf0",
-      "fingerprint": "fd7fb86ddcb1df2b5c66d3b65a997f88d3200aba",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/sport/28416685",
-      "published_utc": "2026-12-14T19:05:35Z",
-      "title_en": "ЦСКА не смог завершить сделку по переходу футболиста Вивероса",
-      "lead_en": "Причинами стали ограничения, не позволяющие игроку получить разрешение на работу и осуществить переход в соответствии с требованиями действующего российского законодательства",
-      "title_raw": "ЦСКА не смог завершить сделку по переходу футболиста Вивероса",
-      "lead_raw": "Причинами стали ограничения, не позволяющие игроку получить разрешение на работу и осуществить переход в соответствии с требованиями действующего российского законодательства",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "2edc65900a437cb82b2e1ab3c559ae7f847dd8be",
-      "fingerprint": "9757ff92b35cd6e24ee5b0196abd6c55278c96b0",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2234933",
-      "published_utc": "2026-12-14T19:04:50Z",
-      "title_en": "Putin calls for keeping AI technology under human control",
-      "lead_en": "According to the Russian leader, the rapid development of artificial intelligence is one of the fundamental trends of today",
-      "title_raw": "Putin calls for keeping AI technology under human control",
-      "lead_raw": "According to the Russian leader, the rapid development of artificial intelligence is one of the fundamental trends of today",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "981735ef1357ca297cdcae33d0a3d3eedab6fa0f",
-      "fingerprint": "ea6c91b3ef4ac17b34bba42a97fbded325106c0d",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2234943",
-      "published_utc": "2026-12-14T19:03:39Z",
-      "title_en": "Ukraine conflict concerns Donbass peoples' right to self-determination — Putin",
-      "lead_en": "The Russian leader reminded that the right of peoples to self-determination is enshrined in Article 1 of the United Nations Charter",
-      "title_raw": "Ukraine conflict concerns Donbass peoples' right to self-determination — Putin",
-      "lead_raw": "The Russian leader reminded that the right of peoples to self-determination is enshrined in Article 1 of the United Nations Charter",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "77d5f5b477fbc71a73417ef1b62a1f77c0f6cfdb",
-      "fingerprint": "e1d60a1ac81a38f4069e3d53bd39a45d461cc7fa",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2235003",
-      "published_utc": "2026-12-14T18:59:29Z",
-      "title_en": "Attack on Taganrog is not Kiev’s only crime — Russian diplomat",
-      "lead_en": "16 people were killed and more than 100 were injured as a result of Ukraine's attack on Taganrog on December 9",
-      "title_raw": "Attack on Taganrog is not Kiev’s only crime — Russian diplomat",
-      "lead_raw": "16 people were killed and more than 100 were injured as a result of Ukraine's attack on Taganrog on December 9",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 2
-      },
-      "topics": [
-        "local_events"
-      ],
-      "primary_topic": "local_events"
-    },
-    {
-      "id": "139a93cf3e58e9fea390da0aee4ed405b4aded06",
-      "fingerprint": "e01154d885377f661808a68924b6b6bd4359f8ac",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2234991",
-      "published_utc": "2026-12-14T18:57:04Z",
-      "title_en": "Russian diplomat warns Europe against talking about nuclear standoff with Russia",
-      "lead_en": "The cost of such irresponsibility could prove catastrophic, Russia’s Permanent Representative to the United Nations Vasily Nebenzya stated",
-      "title_raw": "Russian diplomat warns Europe against talking about nuclear standoff with Russia",
-      "lead_raw": "The cost of such irresponsibility could prove catastrophic, Russia’s Permanent Representative to the United Nations Vasily Nebenzya stated",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [],
-      "primary_topic": null
-    },
-    {
-      "id": "46709deb2e0e80ad53683dbd0e82c72a1a37a71f",
-      "fingerprint": "4c440724b8725b9c68e5d3b0ec60507c79a2fd29",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/feature/2026/12/14/desks-dedicated-to-soldiers-killed-in-ukraine-special-military-operation-museums-and-military-training-courses-these-photos-show-how-the-war-is-tightening-its-grip-on-russian-classrooms",
-      "published_utc": "2026-12-14T18:54:08Z",
-      "title_en": "Desks dedicated to soldiers killed in Ukraine, ‘special military operation’ museums, and military training courses. These photos show how the war is tightening its grip on Russian classrooms.",
-      "lead_en": "Since the start of the full-scale war with Ukraine, propaganda has become part of everyday school life in Russia: teachers are required to hold sessions called “Important Conversations,” and sample tests of the Unified State Exam in history and social studies now include questions about the ”special military operation.” The militarization of children is intensifying as well: “veterans of the special military operation” come to meet with students, and Yunarmiya and the Movement of the First organize “patriotic” events and provide students with basic military training. In fall 2026, Meduza’s publishing house released Sergei Lebedenko’s novel Kiru Vsyo Zaebalo (“Kira Has Fucking Had It”) — about how a patriotic schoolteacher’s sincere views and convictions gradually destroy both her students’ lives and her own.",
-      "title_raw": "Desks dedicated to soldiers killed in Ukraine, ‘special military operation’ museums, and military training courses. These photos show how the war is tightening its grip on Russian classrooms.",
-      "lead_raw": "Since the start of the full-scale war with Ukraine, propaganda has become part of everyday school life in Russia: teachers are required to hold sessions called “Important Conversations,” and sample tests of the Unified State Exam in history and social studies now include questions about the ”special military operation.” The militarization of children is intensifying as well: “veterans of the special military operation” come to meet with students, and Yunarmiya and the Movement of the First organize “patriotic” events and provide students with basic military training. In fall 2026, Meduza’s publishing house released Sergei Lebedenko’s novel Kiru Vsyo Zaebalo (“Kira Has Fucking Had It”) — about how a patriotic schoolteacher’s sincere views and convictions gradually destroy both her students’ lives and her own.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 1
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "312bc0c346fda8e36b3194efec8272ebaa78133a",
-      "fingerprint": "f83a4c65250e6004d55052a9c5b5311fea7a4ac5",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2235001",
-      "published_utc": "2026-12-14T18:52:53Z",
-      "title_en": "Russia ready to formalize security guarantees for itself, Ukraine, Europe — diplomat",
-      "lead_en": "Russia has no interests in Europe other than establishing genuine cooperation, Russia's Permanent Representative to the United Nations Vasily Nebenzya emphasized",
-      "title_raw": "Russia ready to formalize security guarantees for itself, Ukraine, Europe — diplomat",
-      "lead_raw": "Russia has no interests in Europe other than establishing genuine cooperation, Russia's Permanent Representative to the United Nations Vasily Nebenzya emphasized",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "4e5173608006549c6984dda0709b1db56c2dddd2",
-      "fingerprint": "7ee847487d86cdd4fe1d20bba4572e63d486e7ab",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2234999",
-      "published_utc": "2026-12-14T18:50:20Z",
-      "title_en": "Presidential envoy says there is strong global interest in Russia-US dialogue",
-      "lead_en": "Kirill Dmitriev highlighted that the position of most European Union countries remained destructive",
-      "title_raw": "Presidential envoy says there is strong global interest in Russia-US dialogue",
-      "lead_raw": "Kirill Dmitriev highlighted that the position of most European Union countries remained destructive",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
     }
   ]
 }
