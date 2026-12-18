@@ -1,7 +1,938 @@
 {
-  "updated_at_utc": "2026-12-18T16:43:03Z",
-  "count": 52154,
+  "updated_at_utc": "2026-12-18T20:58:56Z",
+  "count": 52199,
   "articles": [
+    {
+      "id": "2a89876875629bb0f303abf8b16918b969d19364",
+      "fingerprint": "4870b00ac933346df9e766694ac49ff1a2721c16",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/world/2238181",
+      "published_utc": "2026-12-18T20:47:16Z",
+      "title_en": "EC's visa recommendations for Russia to be applied at EU countries’ discretion",
+      "lead_en": "The European Commission's recommendations are not binding on the consular authorities of EU countries, a diplomatic source in Brussels said",
+      "title_raw": "EC's visa recommendations for Russia to be applied at EU countries’ discretion",
+      "lead_raw": "The European Commission's recommendations are not binding on the consular authorities of EU countries, a diplomatic source in Brussels said",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "28c3edeeee6d9197e6a9773cb2109e6919c4dd7e",
+      "fingerprint": "d7db70a0e2f74d48d3b3636d6b44a2dbc1274321",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/science/2238179",
+      "published_utc": "2026-12-18T20:39:00Z",
+      "title_en": "Despite challenges, Russia focusing on its own satellite development — Medvedev",
+      "lead_en": "According to Dmitry Medvedev, Russia will accelerate the pace of launching satellites into orbit next year",
+      "title_raw": "Despite challenges, Russia focusing on its own satellite development — Medvedev",
+      "lead_raw": "According to Dmitry Medvedev, Russia will accelerate the pace of launching satellites into orbit next year",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "a64b6cda290d793bf67e0913c574aeafef27000d",
+      "fingerprint": "33b1cf13a8762eb124b3880da2b3a49d6d15eb0c",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238175",
+      "published_utc": "2026-12-18T20:18:00Z",
+      "title_en": "European elites continue to dream about Russia’s collapse — Medvedev",
+      "lead_en": "In this regard, Dmitry Medvedev once again pointed to the published transcript of a conversation between French President Emmanuel Macron and UK Prime Minister Andy Burnham",
+      "title_raw": "European elites continue to dream about Russia’s collapse — Medvedev",
+      "lead_raw": "In this regard, Dmitry Medvedev once again pointed to the published transcript of a conversation between French President Emmanuel Macron and UK Prime Minister Andy Burnham",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 1
+      },
+      "topics": [],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "3196bb368fcf60345e9eab2952cee521bf317a5a",
+      "fingerprint": "bebc79ca9e746e31a073c7bb980b48a86bbbee36",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28434173",
+      "published_utc": "2026-12-18T20:17:02Z",
+      "title_en": "AkzoNobel ушла с российского рынка",
+      "lead_en": "Сделка была реализована путем прямой двусторонней продажи после прекращения временного управления и получения всех необходимых регуляторных одобрений",
+      "title_raw": "AkzoNobel ушла с российского рынка",
+      "lead_raw": "Сделка была реализована путем прямой двусторонней продажи после прекращения временного управления и получения всех необходимых регуляторных одобрений",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "e6b2b3266beff0925febe80a27fbbab4864d99c3",
+      "fingerprint": "c23681b931c135b3887fb45a11293796c2259900",
+      "source": "RT",
+      "url": "https://rt-english.com/news/650325-rt-top-stories-g20-merz-nuclear",
+      "published_utc": "2026-12-18T20:05:50Z",
+      "title_en": "Division at the G20, God vs. the devil in the Middle East, Russia’s sobering message: Stories that shaped the week",
+      "lead_en": "RT’s top stories this week included the European meltdown at the G20 summit, and Russia’s ‘Sarmat’ ballistic missile deployment Read Full Article at RT.com",
+      "title_raw": "Division at the G20, God vs. the devil in the Middle East, Russia’s sobering message: Stories that shaped the week",
+      "lead_raw": "RT’s top stories this week included the European meltdown at the G20 summit, and Russia’s ‘Sarmat’ ballistic missile deployment Read Full Article at RT.com",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "55cf726b2631ebd1c45cb89cbb6daa025db18bcb",
+      "fingerprint": "819a231bdd75e55423dd8467808d35b2e26d065b",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/proisshestviya/28434159",
+      "published_utc": "2026-12-18T20:03:48Z",
+      "title_en": "В РФ из Румынии экстрадировали принуждавшего людей возвращать долги россиянина",
+      "lead_en": "Он в составе организованной группы принуждал граждан к возврату долгов, нападая на них и их близких, повреждая имущество, а также угрожая расправами, сообщила официальный представитель МВД России Ирина Волк",
+      "title_raw": "В РФ из Румынии экстрадировали принуждавшего людей возвращать долги россиянина",
+      "lead_raw": "Он в составе организованной группы принуждал граждан к возврату долгов, нападая на них и их близких, повреждая имущество, а также угрожая расправами, сообщила официальный представитель МВД России Ирина Волк",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "dd240dc5924e3fc0c62ad559bc6633ecd64ced9a",
+      "fingerprint": "2f70d9dcb75c94dda38b65de67b539a8492741ae",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/science/2238173",
+      "published_utc": "2026-12-18T20:02:48Z",
+      "title_en": "Russia may create a satellite constellation similar to Starlink in the future — Medvedev",
+      "lead_en": "Dmitry Medvedev also noted that Russia has already launched about 50 satellites into orbit",
+      "title_raw": "Russia may create a satellite constellation similar to Starlink in the future — Medvedev",
+      "lead_raw": "Dmitry Medvedev also noted that Russia has already launched about 50 satellites into orbit",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "d21fcf9dd0e19a05b5c5b5d4923c9add3e1edf18",
+      "fingerprint": "f7ba2d9d873ba271ce522589faeceb9301fde5d7",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2238169",
+      "published_utc": "2026-12-18T20:02:29Z",
+      "title_en": "All countries need to agree on AI just as they did with New START — Medvedev",
+      "lead_en": "The infiltration of AI into defense systems is a problem that any country could face, Russian Security Council Deputy Chairman Dmitry Medvedev said",
+      "title_raw": "All countries need to agree on AI just as they did with New START — Medvedev",
+      "lead_raw": "The infiltration of AI into defense systems is a problem that any country could face, Russian Security Council Deputy Chairman Dmitry Medvedev said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "e09e13d406738aff1775261862c54b0e2c9050c5",
+      "fingerprint": "6a1aca3ac882a4c6b34c5088b38e1526d740c4b5",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/18/european-commission-requires-russians-applying-for-schengen-visas-to-certify-they-haven-t-taken-part-in-russia-s-war-against-ukraine",
+      "published_utc": "2026-12-18T19:53:13Z",
+      "title_en": "European Commission requires Russians applying for Schengen visas to certify they haven’t taken part in Russia’s war against Ukraine",
+      "lead_en": "The European Commission has updated the list of documents that Russian citizens must submit when applying for a short-stay Schengen visa.",
+      "title_raw": "European Commission requires Russians applying for Schengen visas to certify they haven’t taken part in Russia’s war against Ukraine",
+      "lead_raw": "The European Commission has updated the list of documents that Russian citizens must submit when applying for a short-stay Schengen visa.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "d62f9bf7fd7c65fe5bc40c1f408498384eb329d9",
+      "fingerprint": "a06d31b57357100bbeb57cf0b5c5be69c47bd24f",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238167",
+      "published_utc": "2026-12-18T19:44:56Z",
+      "title_en": "Russian, US, Chinese leaders broach nuclear issue at trilateral talks — Medvedev",
+      "lead_en": "Issues related to limiting the development and use of nuclear weapons are a pressing topic, Dmitry Medvedev said",
+      "title_raw": "Russian, US, Chinese leaders broach nuclear issue at trilateral talks — Medvedev",
+      "lead_raw": "Issues related to limiting the development and use of nuclear weapons are a pressing topic, Dmitry Medvedev said",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "08c13ac589feee3ae9bd2737a5d53063c6e29710",
+      "fingerprint": "d7ea1021248bf65b7ddbb592fabdab0a3a784289",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/kultura/28433655",
+      "published_utc": "2026-12-18T19:38:35Z",
+      "title_en": "В нижегородском музее открылась выставка об экспедициях в Арктику и Антарктику",
+      "lead_en": "На выставке представили экспозицию материалов ведущих российских художников, архитекторов, философов и ученых",
+      "title_raw": "В нижегородском музее открылась выставка об экспедициях в Арктику и Антарктику",
+      "lead_raw": "На выставке представили экспозицию материалов ведущих российских художников, архитекторов, философов и ученых",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "111dab0eb196b66fd6150d91282a1c67b1a3ffc6",
+      "fingerprint": "d6a531494d7b8317dca13b528f29902e15bffc4c",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238161",
+      "published_utc": "2026-12-18T19:00:15Z",
+      "title_en": "Russia already launched about 50 satellites into low Earth orbit — Medvedev",
+      "lead_en": "The Russian Security Council Deputy Chairman specified that as part of the launch, the satellites entered low Earth orbit where the constellation would be formed",
+      "title_raw": "Russia already launched about 50 satellites into low Earth orbit — Medvedev",
+      "lead_raw": "The Russian Security Council Deputy Chairman specified that as part of the launch, the satellites entered low Earth orbit where the constellation would be formed",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "96f9e0a94dbf45e79228bdf1627c824344e2f3dc",
+      "fingerprint": "16295b3c487405acd95a06bf11cab7ceecaa843e",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238159",
+      "published_utc": "2026-12-18T18:47:27Z",
+      "title_en": "Those seeking Russia's strategic defeat will not achieve their goal — Medvedev",
+      "lead_en": "The Russian politician recalled the scandalous transcript of a phone conversation between French President Emmanuel Macron and UK Prime Minister Andy Burnham",
+      "title_raw": "Those seeking Russia's strategic defeat will not achieve their goal — Medvedev",
+      "lead_raw": "The Russian politician recalled the scandalous transcript of a phone conversation between French President Emmanuel Macron and UK Prime Minister Andy Burnham",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "9083cbe9012aaba6d6b61f5f712c2594e0587012",
+      "fingerprint": "713e58ebadc6c265edeb36dd7f93d5b21b8c5c71",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238151",
+      "published_utc": "2026-12-18T18:44:11Z",
+      "title_en": "Historically, Europe threatened Russia — Medvedev",
+      "lead_en": "In turn, Russia has never threatened Europe, the politician recalled",
+      "title_raw": "Historically, Europe threatened Russia — Medvedev",
+      "lead_raw": "In turn, Russia has never threatened Europe, the politician recalled",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "54d636ae5ff4bf06b380459c5214c1de531c0b7a",
+      "fingerprint": "b33b89e61d71b180c4d9e2bf93040eaea6dec415",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434091",
+      "published_utc": "2026-12-18T18:43:14Z",
+      "title_en": "Гуменник рассказал, чем ему помогает опыт олимпийского сезона",
+      "lead_en": "Фигурист на чемпионате России в Челябинске занял четвертое место",
+      "title_raw": "Гуменник рассказал, чем ему помогает опыт олимпийского сезона",
+      "lead_raw": "Фигурист на чемпионате России в Челябинске занял четвертое место",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "b0e112d5e1dc680f47e39b6283cf53be61c38647",
+      "fingerprint": "c1e5d3a231a47381d2f99005e139ef72a9d3e58e",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434075",
+      "published_utc": "2026-12-18T18:37:50Z",
+      "title_en": "Лазарев заявил, что не испытывал давления на дебютном чемпионате России",
+      "lead_en": "Фигурист стал победителем турнира, который проходит в Челябинске",
+      "title_raw": "Лазарев заявил, что не испытывал давления на дебютном чемпионате России",
+      "lead_raw": "Фигурист стал победителем турнира, который проходит в Челябинске",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "1b1b27eb01384325f710021ba6eede310c75e78f",
+      "fingerprint": "a6819e117775a1f51741df19da01d45942004c5f",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2238147",
+      "published_utc": "2026-12-18T18:37:42Z",
+      "title_en": "Euroclear filed cassation appeal with Russian Supreme Court",
+      "lead_en": "The appeal from the Belgian depository was received by the Supreme Court on December 18",
+      "title_raw": "Euroclear filed cassation appeal with Russian Supreme Court",
+      "lead_raw": "The appeal from the Belgian depository was received by the Supreme Court on December 18",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "a9f0f29dad96dbd6fff503a5a88e1ef50eb7ba57",
+      "fingerprint": "9f60680123700656709e36aab4f42b957d9ba0d3",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238141",
+      "published_utc": "2026-12-18T18:34:46Z",
+      "title_en": "IN BRIEF: General Staff on West’s aid to Kiev, Russian weapons’ superiority",
+      "lead_en": "Army General Valery Gerasimov emphasized that Russian weapons systems performed better than arms Ukraine got from the West",
+      "title_raw": "IN BRIEF: General Staff on West’s aid to Kiev, Russian weapons’ superiority",
+      "lead_raw": "Army General Valery Gerasimov emphasized that Russian weapons systems performed better than arms Ukraine got from the West",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "390c6f77015675854688ffc1888b4afa76769499",
+      "fingerprint": "f3a7c7fb1780c60948d88485fc0c527e187efd46",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434059",
+      "published_utc": "2026-12-18T18:29:34Z",
+      "title_en": "У фигуриста Дикиджи по приезде на чемпионат России вновь поднялась температура",
+      "lead_en": "Спортсмен стал бронзовым призером турнира",
+      "title_raw": "У фигуриста Дикиджи по приезде на чемпионат России вновь поднялась температура",
+      "lead_raw": "Спортсмен стал бронзовым призером турнира",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "311b993b292833c2bb145b7b04d5f030106aeb99",
+      "fingerprint": "d7fb8575d2a911bce904d23169bfc84b12566c7f",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238139",
+      "published_utc": "2026-12-18T18:28:58Z",
+      "title_en": "Those who enjoy discussing Russia’s defeat should think about AI-posed threats — Medvedev",
+      "lead_en": "According to the politician, such threats are more real than the so-called \"Russian threat\"",
+      "title_raw": "Those who enjoy discussing Russia’s defeat should think about AI-posed threats — Medvedev",
+      "lead_raw": "According to the politician, such threats are more real than the so-called \"Russian threat\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "573cbd031b3cc1c60d4a0c2af1ce178c7776df31",
+      "fingerprint": "1c128990f6fa93b8e84a666a664864ea1f4d11ce",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434049",
+      "published_utc": "2026-12-18T18:23:52Z",
+      "title_en": "Лазарев признался, что пока не понимает, что стал чемпионом России",
+      "lead_en": "Турнир проходит в Челябинске",
+      "title_raw": "Лазарев признался, что пока не понимает, что стал чемпионом России",
+      "lead_raw": "Турнир проходит в Челябинске",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "e309cf6ecb7742e0d815d7ebf7abb47ee6fa4991",
+      "fingerprint": "9858564389a80ab158a8b1187cd645c4284a04e3",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28434027",
+      "published_utc": "2026-12-18T18:22:22Z",
+      "title_en": "Выставка Эрмитажа к 50-летию завода \"Атоммаш\" открылась в ростовском Волгодонске",
+      "lead_en": "на открытии гостям представили экспозицию \"С брегов воинственного Дона\", посвященную истории казачества и страницам его службы во времена Российской империи",
+      "title_raw": "Выставка Эрмитажа к 50-летию завода \"Атоммаш\" открылась в ростовском Волгодонске",
+      "lead_raw": "на открытии гостям представили экспозицию \"С брегов воинственного Дона\", посвященную истории казачества и страницам его службы во времена Российской империи",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "0e6273db6509f126598afa78af5d77dde77b2259",
+      "fingerprint": "f65ebba5c7a5870d3220de8666046549a855658e",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434043",
+      "published_utc": "2026-12-18T18:21:05Z",
+      "title_en": "Мишин заявил, что гордится выступлением Семененко на чемпионате России",
+      "lead_en": "Фигурист занял второе место",
+      "title_raw": "Мишин заявил, что гордится выступлением Семененко на чемпионате России",
+      "lead_raw": "Фигурист занял второе место",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "1a7f2de3518d2d50ca1400fbdc07704576859530",
+      "fingerprint": "02754b150d8eb256a94d4abefbd16842e45456df",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434047",
+      "published_utc": "2026-12-18T18:20:32Z",
+      "title_en": "Дикиджи в произвольной программе на чемпионате России потерял браслет",
+      "lead_en": "Фигурист стал бронзовым призером турнира в Челябинске",
+      "title_raw": "Дикиджи в произвольной программе на чемпионате России потерял браслет",
+      "lead_raw": "Фигурист стал бронзовым призером турнира в Челябинске",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "0a29b0236f37f4d5738923e3230be6fa0a4db169",
+      "fingerprint": "e1974f85d1e1597deb4423c2ad04824b9671aa5e",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434031",
+      "published_utc": "2026-12-18T18:12:14Z",
+      "title_en": "Тренер Татауров отметил стальные нервы фигуриста Лазарева",
+      "lead_en": "Спортсмен стал победителем чемпионата России",
+      "title_raw": "Тренер Татауров отметил стальные нервы фигуриста Лазарева",
+      "lead_raw": "Спортсмен стал победителем чемпионата России",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "7d04548a09d2ffb4dcad43cd52015610d17c3ab2",
+      "fingerprint": "c3cc811f90de533d1be050c4da6519b71c29da4e",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434025",
+      "published_utc": "2026-12-18T18:10:21Z",
+      "title_en": "Семененко заявил, что недоволен результатом чемпионата России",
+      "lead_en": "Фигурист на турнире в Челябинске занял второе место",
+      "title_raw": "Семененко заявил, что недоволен результатом чемпионата России",
+      "lead_raw": "Фигурист на турнире в Челябинске занял второе место",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "6dee00565c25307678c2ee0abaa8bb4d39c90033",
+      "fingerprint": "aa972abb45c20de94b88d42b88f64ffb82d2cca2",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28434017",
+      "published_utc": "2026-12-18T18:10:18Z",
+      "title_en": "Посольство РФ заявило, что Швейцария не информировала о задержании двух россиян",
+      "lead_en": "Российское посольство направило запрос швейцарской стороне для установления всех обстоятельств произошедшего",
+      "title_raw": "Посольство РФ заявило, что Швейцария не информировала о задержании двух россиян",
+      "lead_raw": "Российское посольство направило запрос швейцарской стороне для установления всех обстоятельств произошедшего",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "b1f42b23208949b517419272e24a7f14bde7cddd",
+      "fingerprint": "0fb4d8666aa17ac85cccf21c1db3b7976d1f3d76",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434015",
+      "published_utc": "2026-12-18T18:06:34Z",
+      "title_en": "Тренер Дикиджи считает, что изучение четверного акселя помешало тройному",
+      "lead_en": "Фигурист занял на чемпионате России третье место",
+      "title_raw": "Тренер Дикиджи считает, что изучение четверного акселя помешало тройному",
+      "lead_raw": "Фигурист занял на чемпионате России третье место",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "afb7ae12ea61444b2b763d4b9143b95b8048bf42",
+      "fingerprint": "9be493025a4600f58ae06fffc9b3156444a8f337",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+      "published_utc": "2026-12-18T18:05:43Z",
+      "title_en": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+      "lead_en": "NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
+      "title_raw": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+      "lead_raw": "NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "ad7cb56db35067137fd9ca5db8d9b1746985ed14",
+      "fingerprint": "344cf78b132e66595d14dd3c65969a222295412e",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434007",
+      "published_utc": "2026-12-18T18:02:49Z",
+      "title_en": "Семененко после чемпионата России хочет уйти от давления и сумасшедшей концентрации",
+      "lead_en": "Фигурист занял на турнире в Челябинске второе место",
+      "title_raw": "Семененко после чемпионата России хочет уйти от давления и сумасшедшей концентрации",
+      "lead_raw": "Фигурист занял на турнире в Челябинске второе место",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "f5c582bf751701ee0abe9a36b56578a6adda12d7",
+      "fingerprint": "cb513df6ae20567434b48357015e5c1fba697d2f",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28434001",
+      "published_utc": "2026-12-18T17:59:14Z",
+      "title_en": "Угожаев заявил, что выполнил главную цель на чемпионате России",
+      "lead_en": "Фигурист занял пятое место",
+      "title_raw": "Угожаев заявил, что выполнил главную цель на чемпионате России",
+      "lead_raw": "Фигурист занял пятое место",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "acb72c858e0346feba74805d63939638c8b134d2",
+      "fingerprint": "32f95f8b0ae5fe3e1da5b3e3ce3e23a2c31f7fc2",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28433991",
+      "published_utc": "2026-12-18T17:56:29Z",
+      "title_en": "Посольство РФ в Париже призвало россиян проявлять бдительность во время протестов",
+      "lead_en": "В диппредставительстве напомнили, что, по оценкам французских властей, массовые акции могут сопровождаться нарушениями общественного порядка",
+      "title_raw": "Посольство РФ в Париже призвало россиян проявлять бдительность во время протестов",
+      "lead_raw": "В диппредставительстве напомнили, что, по оценкам французских властей, массовые акции могут сопровождаться нарушениями общественного порядка",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "5c1c34a1eb7e42643d9265c5843fd0adb542eba1",
+      "fingerprint": "4e98e49939e3e9d25f286f57bf24ac6cf7ef9550",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28433985",
+      "published_utc": "2026-12-18T17:54:47Z",
+      "title_en": "У Лутфуллина был отек Квинке перед короткой программой на чемпионате России",
+      "lead_en": "Фигурист на турнире в Челябинске занял седьмое место",
+      "title_raw": "У Лутфуллина был отек Квинке перед короткой программой на чемпионате России",
+      "lead_raw": "Фигурист на турнире в Челябинске занял седьмое место",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "677ff4fddcfb45af0b2d5ebc11dfd4eb4940fceb",
+      "fingerprint": "75269bd6456974ed14f550b83da12e9b80ef6143",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2238131",
+      "published_utc": "2026-12-18T17:47:38Z",
+      "title_en": "Bank of Russia notes gradual easing of tensions related to energy supplies",
+      "lead_en": "These conditions are leading to a price correction, which the regulator factored into its October forecast",
+      "title_raw": "Bank of Russia notes gradual easing of tensions related to energy supplies",
+      "lead_raw": "These conditions are leading to a price correction, which the regulator factored into its October forecast",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "de0d62229d4a4308ebce0dba67a2f7f07c9e3597",
+      "fingerprint": "89d59c43aca225c1cd703b03681b4adf6109bbf7",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/18/putin-gives-the-bolshoi-a-moscow-university-s-historic-building-as-an-anniversary-gift",
+      "published_utc": "2026-12-18T17:46:34Z",
+      "title_en": "Putin gives the Bolshoi a Moscow university’s historic building as an anniversary ‘gift’",
+      "lead_en": "Russian President Vladimir Putin said the Bolshoi Theater “needs new stages, and it will get them,” speaking at a gala marking the theater’s 250th anniversary.",
+      "title_raw": "Putin gives the Bolshoi a Moscow university’s historic building as an anniversary ‘gift’",
+      "lead_raw": "Russian President Vladimir Putin said the Bolshoi Theater “needs new stages, and it will get them,” speaking at a gala marking the theater’s 250th anniversary.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "02b7d9f8ce17d85ebcd4138f92ceb566997379ce",
+      "fingerprint": "fe0893a7d620b60afe0ee97dd8c4afc906dd4275",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28433973",
+      "published_utc": "2026-12-18T17:46:25Z",
+      "title_en": "Лазарев выиграл чемпионат России по фигурному катанию",
+      "lead_en": "Второе место занял Евгений Семененко, третье - Владислав Дикиджи",
+      "title_raw": "Лазарев выиграл чемпионат России по фигурному катанию",
+      "lead_raw": "Второе место занял Евгений Семененко, третье - Владислав Дикиджи",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "026c354f96d3e2b65b9e112f26c014c02ac6c4cf",
+      "fingerprint": "8587cccc5d5074a047a6ae1954daec00d9209817",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28433951",
+      "published_utc": "2026-12-18T17:37:59Z",
+      "title_en": "Медведев объяснил невежество Каллас в вопросах истории РФ учебой в эстонской школе",
+      "lead_en": "Россия ни разу ни на кого не нападала, отметил зампред СБ",
+      "title_raw": "Медведев объяснил невежество Каллас в вопросах истории РФ учебой в эстонской школе",
+      "lead_raw": "Россия ни разу ни на кого не нападала, отметил зампред СБ",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "cbcb92a6035abf668afe58eb330a9b230b7106e6",
+      "fingerprint": "0f31975b7316af6ce2bed1dc7d4525f047d8d6bf",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2238133",
+      "published_utc": "2026-12-18T17:36:54Z",
+      "title_en": "Bank of Russia gold reserves down 0.1 mln ounces in November",
+      "lead_en": "The monetary gold value stood at $259.058 bln as of December 1, 2026",
+      "title_raw": "Bank of Russia gold reserves down 0.1 mln ounces in November",
+      "lead_raw": "The monetary gold value stood at $259.058 bln as of December 1, 2026",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "0c3520ab35d1bfff6c765a12b22f2150894f370c",
+      "fingerprint": "85e5b4e33555383b6b94d4c329ecebecef4d5761",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/18/tretyakov-gallery-gives-13th-century-dmitrov-cross-to-russian-orthodox-church-for-49-years-as-critics-warn-the-relic-may-not-survive-outside-the-museum",
+      "published_utc": "2026-12-18T17:36:22Z",
+      "title_en": "Tretyakov Gallery gives 13th-century Dmitrov Cross to Russian Orthodox Church for 49 years as critics warn the relic may not survive outside the museum",
+      "lead_en": "The Tretyakov Gallery has lent the Dmitrov Cross to the Russian Orthodox Church for 49 years at no charge. The cross is now being moved to the Dormition Cathedral in Dmitrov, “its historic home,” Abbess Ksenia Chernega, who heads the Moscow Patriarchate’s legal department, told the state news agency TASS.",
+      "title_raw": "Tretyakov Gallery gives 13th-century Dmitrov Cross to Russian Orthodox Church for 49 years as critics warn the relic may not survive outside the museum",
+      "lead_raw": "The Tretyakov Gallery has lent the Dmitrov Cross to the Russian Orthodox Church for 49 years at no charge. The cross is now being moved to the Dormition Cathedral in Dmitrov, “its historic home,” Abbess Ksenia Chernega, who heads the Moscow Patriarchate’s legal department, told the state news agency TASS.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "4281b87c9320647a33fe1f75937e19fa081d3203",
+      "fingerprint": "dcc1bb142acb4e64b17640123f42ed628c24715f",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/18/two-senior-officials-from-russia-s-new-people-party-have-left-the-country-and-fear-prosecution-over-their-ties-to-jailed-political-scientist-alexander-kynev-novaya-gazeta-europe-reports",
+      "published_utc": "2026-12-18T17:31:35Z",
+      "title_en": "Two senior officials from Russia’s New People party have left the country and fear prosecution over their ties to jailed political scientist Alexander Kynev, Novaya Gazeta Europe reports",
+      "lead_en": "Some in the New People party fear they could face criminal prosecution over ties to political scientist Alexander Kynev, who was arrested in late September, Novaya Gazeta Europe reported.",
+      "title_raw": "Two senior officials from Russia’s New People party have left the country and fear prosecution over their ties to jailed political scientist Alexander Kynev, Novaya Gazeta Europe reports",
+      "lead_raw": "Some in the New People party fear they could face criminal prosecution over ties to political scientist Alexander Kynev, who was arrested in late September, Novaya Gazeta Europe reported.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "59e1b29da86f5db0cdb97ef08ae324e27eddb009",
+      "fingerprint": "638e241fa33c180712be6a8e8189ae2e8fe64fa2",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238129",
+      "published_utc": "2026-12-18T17:29:26Z",
+      "title_en": "Putin hails Bolshoi Theater as global cultural icon on 250th anniversary",
+      "lead_en": "The Bolshoi Theater is one of Russia’s most vivid and enduring symbols, the president stressed",
+      "title_raw": "Putin hails Bolshoi Theater as global cultural icon on 250th anniversary",
+      "lead_raw": "The Bolshoi Theater is one of Russia’s most vivid and enduring symbols, the president stressed",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "f9ca09cca67abfb1d3c32114d384ccf897d3dc3b",
+      "fingerprint": "1d46edb9afe10d73b75622278c47037e9ddd3e6c",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238127",
+      "published_utc": "2026-12-18T17:26:48Z",
+      "title_en": "Russia-Thailand trade turnover expected to exceed $2 bln this year — ambassador",
+      "lead_en": "Yevgeny Tomikhin identified cross-border payments as one of the main obstacles hindering faster development of economic cooperation",
+      "title_raw": "Russia-Thailand trade turnover expected to exceed $2 bln this year — ambassador",
+      "lead_raw": "Yevgeny Tomikhin identified cross-border payments as one of the main obstacles hindering faster development of economic cooperation",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "4c9027de581762de34a354de8857d86601791596",
+      "fingerprint": "76878fa5d0b3a435de3e11f9d0beb0232493265d",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238123",
+      "published_utc": "2026-12-18T17:21:22Z",
+      "title_en": "IN BRIEF: President highlights new laws to bring economy out of shadows",
+      "lead_en": "According to the head of state, next steps to make Russia's economy stronger and more successful should be determined in the coming year",
+      "title_raw": "IN BRIEF: President highlights new laws to bring economy out of shadows",
+      "lead_raw": "According to the head of state, next steps to make Russia's economy stronger and more successful should be determined in the coming year",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "ac4c4c2e0d93530bcef1b7e92e54968e7c6cf01e",
+      "fingerprint": "381e9a14f8b8b015643b11bf825cebd59b3f11e2",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2238121",
+      "published_utc": "2026-12-18T17:18:07Z",
+      "title_en": "Russian stock market closes with decline in benchmark indices",
+      "lead_en": "The ruble-denominated MOEX index and the dollar-denominated RTS Index decreased by 1.03% and 1.22%, respectively",
+      "title_raw": "Russian stock market closes with decline in benchmark indices",
+      "lead_raw": "The ruble-denominated MOEX index and the dollar-denominated RTS Index decreased by 1.03% and 1.22%, respectively",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "local_events": 0
+      },
+      "topics": [
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "c11267dbd2d0d5662143b92350da859a59a74747",
+      "fingerprint": "e5eed9cac8c47aa0c445cbbbc4389f24ad95157d",
+      "source": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/18/russian-womens-team-tossed-from-water-polo-world-cup-event-after-eu-sanctions-a812571",
+      "published_utc": "2026-12-18T16:50:16Z",
+      "title_en": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
+      "lead_en": "The 2027 Finals, for which Russia have qualified, are set to be held in February in Greece.",
+      "title_raw": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
+      "lead_raw": "The 2027 Finals, for which Russia have qualified, are set to be held in February in Greece.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": "economy"
+    },
     {
       "id": "b9a0d04cc020b7e2fa2a81d48905d2560916835c",
       "fingerprint": "7247134bf55bde594d865751aa53368431cd2cb3",
