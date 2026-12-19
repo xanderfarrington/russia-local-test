@@ -1,8 +1,30 @@
 {
-  "updated_at_utc": "2026-12-19T00:18:43Z",
+  "updated_at_utc": "2026-12-19T05:59:01Z",
   "topic": "energy",
-  "count": 23,
+  "count": 22,
   "articles": [
+    {
+      "id": "d79b00da349126911200ed131b4be5bce4800e3d",
+      "fingerprint": "ac58061323d5d3fcf61c167964b255a1abbb7102",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/proisshestviya/28434429",
+      "published_utc": "2026-12-19T02:10:34Z",
+      "title_en": "Pattaya News: в Таиланде в ДТП с фурой пострадали трое россиян",
+      "lead_en": "Перевозивший баллоны с газом и сжатым воздухом грузовик врезался в заднюю часть микроавтобуса",
+      "title_raw": "Pattaya News: в Таиланде в ДТП с фурой пострадали трое россиян",
+      "lead_raw": "Перевозивший баллоны с газом и сжатым воздухом грузовик врезался в заднюю часть микроавтобуса",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
     {
       "id": "677ff4fddcfb45af0b2d5ebc11dfd4eb4940fceb",
       "fingerprint": "75269bd6456974ed14f550b83da12e9b80ef6143",
@@ -469,52 +491,6 @@
         "energy"
       ],
       "primary_topic": "energy"
-    },
-    {
-      "id": "20b6f1832142a5453bc2f6e39965c65833a4b9b4",
-      "fingerprint": "44fc95eb73d389a106c4cfacbb6e0f974b4b465e",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/world/2236567",
-      "published_utc": "2026-12-17T01:14:56Z",
-      "title_en": "EU names Black Sea deal, energy ceasefire as conditions for negotiations with Russia",
-      "lead_en": "Russia should also continue to implement humanitarian relief and confidence-building measures, the statement says",
-      "title_raw": "EU names Black Sea deal, energy ceasefire as conditions for negotiations with Russia",
-      "lead_raw": "Russia should also continue to implement humanitarian relief and confidence-building measures, the statement says",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 1
-      },
-      "topics": [
-        "diplomacy",
-        "energy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "b36ab39742db23d83588c37690afdd5950f4a112",
-      "fingerprint": "27231e8ebe8e032e6e4004c07a57271883d33fbd",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28425413",
-      "published_utc": "2026-12-17T00:24:03Z",
-      "title_en": "ЕС назвал условия для переговоров с Россией",
-      "lead_en": "Лидеры Евросоюза указали в своем заявлении черноморскую сделку и энергетическое перемирие",
-      "title_raw": "ЕС назвал условия для переговоров с Россией",
-      "lead_raw": "Лидеры Евросоюза указали в своем заявлении черноморскую сделку и энергетическое перемирие",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "energy"
-      ],
-      "primary_topic": "diplomacy"
     }
   ]
 }
