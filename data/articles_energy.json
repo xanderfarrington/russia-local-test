@@ -1,8 +1,32 @@
 {
-  "updated_at_utc": "2026-12-19T16:44:46Z",
+  "updated_at_utc": "2026-12-19T20:06:28Z",
   "topic": "energy",
-  "count": 20,
+  "count": 17,
   "articles": [
+    {
+      "id": "5f8cf1837a059f03a6cf9b3b6edcc2328946dc0a",
+      "fingerprint": "72d38db0aca3c2602a11d597174ad9f5638749a2",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28435735",
+      "published_utc": "2026-12-19T19:13:30Z",
+      "title_en": "Пентагон назвал контакты с Россией зрелой дипломатией",
+      "lead_en": "Заместитель американского военного министра по политическим делам Элбридж Колби прокомментировал редакционную колонку газеты The Wall Street Journal, в которой членов команды президента США Дональда Трампа критиковали за встречу с главой МИД РФ Сергеем Лавровым на полях саммита G",
+      "title_raw": "Пентагон назвал контакты с Россией зрелой дипломатией",
+      "lead_raw": "Заместитель американского военного министра по политическим делам Элбридж Колби прокомментировал редакционную колонку газеты The Wall Street Journal, в которой членов команды президента США Дональда Трампа критиковали за встречу с главой МИД РФ Сергеем Лавровым на полях саммита G",
+      "topic_scores": {
+        "diplomacy": 4,
+        "military": 1,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "energy"
+      ],
+      "primary_topic": "diplomacy"
+    },
     {
       "id": "ea5f73620fb132046f0ded130309f1f6bbec217f",
       "fingerprint": "6685dee8dbc63c0516b320e68b1024d025adfcb0",
@@ -352,95 +376,6 @@
         "diplomacy": 0,
         "military": 0,
         "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "7d64965a3466cdd90df3cf6e9a04c71a01cb4be0",
-      "fingerprint": "aef902d76def2964cb4b636ede6f4d771e2f76d5",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2237407",
-      "published_utc": "2026-12-17T18:56:03Z",
-      "title_en": "Russia, Ethiopia discuss expanding nuclear energy cooperation",
-      "lead_en": "During the talks, the parties reviewed progress in implementing previously agreed projects, focusing particularly on training specialists for Ethiopia’s nuclear industry",
-      "title_raw": "Russia, Ethiopia discuss expanding nuclear energy cooperation",
-      "lead_raw": "During the talks, the parties reviewed progress in implementing previously agreed projects, focusing particularly on training specialists for Ethiopia’s nuclear industry",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 1,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "energy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "7fe0fbdf57d88d798fa081959f10511289c4b00a",
-      "fingerprint": "430920092685edd893ccbc870b34ebb1fb8c6aed",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2237399",
-      "published_utc": "2026-12-17T18:42:19Z",
-      "title_en": "Bank of Russia lowers dollar rate to 83.29 rubles for December 18",
-      "lead_en": "The official yuan exchange rate was lowered by 2.43 kopecks to 12.3969 rubles",
-      "title_raw": "Bank of Russia lowers dollar rate to 83.29 rubles for December 18",
-      "lead_raw": "The official yuan exchange rate was lowered by 2.43 kopecks to 12.3969 rubles",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "96132d5c8efca536f5d61c0a4c97014f79f10406",
-      "fingerprint": "583c2f881b16ec63db072996fbd9ae572e6a2e04",
-      "source": "RT",
-      "url": "https://rt-english.com/news/650288-eu-rolls-out-new-sanctions-against-russia",
-      "published_utc": "2026-12-17T18:20:57Z",
-      "title_en": "EU rolls out 22nd sanctions package against Russia",
-      "lead_en": "The EU has adopted its 22nd package of sanctions against Russia, targeting the country’s financial networks, energy sector, and athletes Read Full Article at RT.com",
-      "title_raw": "EU rolls out 22nd sanctions package against Russia",
-      "lead_raw": "The EU has adopted its 22nd package of sanctions against Russia, targeting the country’s financial networks, energy sector, and athletes Read Full Article at RT.com",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 1,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
-    },
-    {
-      "id": "6114f1e65d5170e8f78c771f4de434f5cf01ac80",
-      "fingerprint": "1459f1cdfa85100db0c6996106e526b4341f03fb",
-      "source": "Meduza (EN)",
-      "url": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania",
-      "published_utc": "2026-12-17T16:54:33Z",
-      "title_en": "Poland’s largest energy company hit by major cyberattack ‘from the east,’ forcing closure of all its gas stations in Lithuania",
-      "lead_en": "Polish energy group Orlen said it was hit by a “serious cyberattack.” A company representative told Reuters the attack was “likely from the east.” According to Business Insider Polska and Rzeczpospolita, Russian hackers were behind the attack.",
-      "title_raw": "Poland’s largest energy company hit by major cyberattack ‘from the east,’ forcing closure of all its gas stations in Lithuania",
-      "lead_raw": "Polish energy group Orlen said it was hit by a “serious cyberattack.” A company representative told Reuters the attack was “likely from the east.” According to Business Insider Polska and Rzeczpospolita, Russian hackers were behind the attack.",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 2,
         "economy": 0,
         "local_events": 0
       },
