@@ -1,8 +1,30 @@
 {
-  "updated_at_utc": "2026-12-21T04:45:29Z",
+  "updated_at_utc": "2026-12-21T12:45:11Z",
   "topic": "economy",
   "count": 5,
   "articles": [
+    {
+      "id": "2c43ff84a952b76faa292e7c14693e7ed28a86d5",
+      "fingerprint": "964645904bf236c669ed7b4d4466a592ba2858f5",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2238763",
+      "published_utc": "2026-12-21T10:57:08Z",
+      "title_en": "Fragmentation of European legislative bodies to intensify in 2027 — Russian intelligence",
+      "lead_en": "SVR Director Sergey Naryshkin Naryshkin said the European economy was grappling with mounting problems stemming from what he described as large-scale economic aggression against Russia in the form of \"sanctions\"",
+      "title_raw": "Fragmentation of European legislative bodies to intensify in 2027 — Russian intelligence",
+      "lead_raw": "SVR Director Sergey Naryshkin Naryshkin said the European economy was grappling with mounting problems stemming from what he described as large-scale economic aggression against Russia in the form of \"sanctions\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "local_events": 0
+      },
+      "topics": [
+        "economy"
+      ],
+      "primary_topic": "economy"
+    },
     {
       "id": "8a0ea306a3fd907e0615064d2fb7f995fca3eae2",
       "fingerprint": "0f60e8a2d0a876575d08685b6f3ce3933bad6b6b",
@@ -90,30 +112,6 @@
         "economy"
       ],
       "primary_topic": "economy"
-    },
-    {
-      "id": "c48fb23c42119b9a6ec8e34f7c3104f33883dd2a",
-      "fingerprint": "6f70ae31ef03691df29d07d85a440700d1735d01",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2238257",
-      "published_utc": "2026-12-19T07:27:10Z",
-      "title_en": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
-      "lead_en": "Energy remans a key component of Russia-China trade and economic relations, Russian Ambassador to China Igor Morgulov stressed",
-      "title_raw": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
-      "lead_raw": "Energy remans a key component of Russia-China trade and economic relations, Russian Ambassador to China Igor Morgulov stressed",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 2,
-        "economy": 2,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "energy",
-        "economy"
-      ],
-      "primary_topic": "diplomacy"
     }
   ]
 }
