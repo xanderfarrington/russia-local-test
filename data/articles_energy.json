@@ -1,8 +1,54 @@
 {
-  "updated_at_utc": "2026-12-22T18:57:13Z",
+  "updated_at_utc": "2026-12-22T23:45:49Z",
   "topic": "energy",
-  "count": 32,
+  "count": 33,
   "articles": [
+    {
+      "id": "e475e6d11c93dc505b82aa81457d4464fdae4056",
+      "fingerprint": "cba42c8070784aba90e667b28d837d7755a3bf32",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/armiya-i-opk/28441101",
+      "published_utc": "2026-12-22T21:00:01Z",
+      "title_en": "Военная операция на Украине. Онлайн",
+      "lead_en": "ВСУ, реализуя преступную стратегию энергоцида, за минувшую неделю ударили по объектам энергетики в семи российских субъектах, сообщил посол по особым поручениям МИД России Родион Мирошник",
+      "title_raw": "Военная операция на Украине. Онлайн",
+      "lead_raw": "ВСУ, реализуя преступную стратегию энергоцида, за минувшую неделю ударили по объектам энергетики в семи российских субъектах, сообщил посол по особым поручениям МИД России Родион Мирошник",
+      "topic_scores": {
+        "diplomacy": 2,
+        "military": 2,
+        "energy": 1,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "energy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "848994c25a5817aaab8cff88d3fe887c1aa9dfcb",
+      "fingerprint": "ea2b4693bb7c317ae78d6226cb6e634deabca8c7",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2239645",
+      "published_utc": "2026-12-22T19:00:17Z",
+      "title_en": "Gazprom expects record EBITDA of $48.39 bln in 2026",
+      "lead_en": "According to Viktor Zubkov, this was facilitated by increased gas supplies to Russian consumers, higher export volumes as well as global energy market conditions",
+      "title_raw": "Gazprom expects record EBITDA of $48.39 bln in 2026",
+      "lead_raw": "According to Viktor Zubkov, this was facilitated by increased gas supplies to Russian consumers, higher export volumes as well as global energy market conditions",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 3,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
     {
       "id": "b59beb47661266c7611bedbcb2cb0d3e7003f51b",
       "fingerprint": "65be84f306c84f72fc04f17cc6176877bcc2a21c",
@@ -698,28 +744,6 @@
         "energy"
       ],
       "primary_topic": "diplomacy"
-    },
-    {
-      "id": "1bcf420a14ae41eee5030f214d5602f68c65653c",
-      "fingerprint": "4c848fedd032fb7a19028965c9bfef0054ce387d",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/nauka/28437115",
-      "published_utc": "2026-12-20T21:58:30Z",
-      "title_en": "В России разработали устройство для повышения безопасности при добыче нефти",
-      "lead_en": "Специальные смартбоксы устанавливают рядом с камерами прямо на скважине, они на месте обрабатывают видеопоток с помощью семи специализированных нейросетей и распознают наличие каски и спецодежды, голосовым оповещателем предупреждают о нарушении техники безопасности, а также ведут",
-      "title_raw": "В России разработали устройство для повышения безопасности при добыче нефти",
-      "lead_raw": "Специальные смартбоксы устанавливают рядом с камерами прямо на скважине, они на месте обрабатывают видеопоток с помощью семи специализированных нейросетей и распознают наличие каски и спецодежды, голосовым оповещателем предупреждают о нарушении техники безопасности, а также ведут",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
     }
   ]
 }
