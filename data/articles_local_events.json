@@ -1,8 +1,53 @@
 {
-  "updated_at_utc": "2026-12-23T05:24:06Z",
+  "updated_at_utc": "2026-12-23T13:22:25Z",
   "topic": "local_events",
-  "count": 3,
+  "count": 5,
   "articles": [
+    {
+      "id": "20dce76cb3b4d0899bf45c31f4e07fb51faff2fd",
+      "fingerprint": "69142facc6bdacadc5fd0f28a3b56e4908084cba",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2239825",
+      "published_utc": "2026-12-23T09:45:39Z",
+      "title_en": "What we know about Ukrainian drone attacks on Russian regions, 852 UAVs downed, two killed",
+      "lead_en": "A Ukrainian drone attack injured a doctor and an ambulance driver in the Tokmaksky Municipal District of the Zaporozhye Region",
+      "title_raw": "What we know about Ukrainian drone attacks on Russian regions, 852 UAVs downed, two killed",
+      "lead_raw": "A Ukrainian drone attack injured a doctor and an ambulance driver in the Tokmaksky Municipal District of the Zaporozhye Region",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 2
+      },
+      "topics": [
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "2d2eafd9eb8d89d1bd1cb7ffb21a8d37c755bc9c",
+      "fingerprint": "9477725120113de73299d73cb49c48f5f5410838",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/23/russian-missile-strike-kills-two-in-kyiv-a-day-before-christmas-ceasefire-leaving-parts-of-the-city-without-power-heating-and-water",
+      "published_utc": "2026-12-23T08:15:25Z",
+      "title_en": "Russian missile strike kills two in Kyiv a day before Christmas ceasefire, leaving parts of the city without power, heating, and water",
+      "lead_en": "A Russian missile attack on Kyiv killed two people and injured another 18 overnight on December 23, the State Emergency Service of Ukraine said.",
+      "title_raw": "Russian missile strike kills two in Kyiv a day before Christmas ceasefire, leaving parts of the city without power, heating, and water",
+      "lead_raw": "A Russian missile attack on Kyiv killed two people and injured another 18 overnight on December 23, the State Emergency Service of Ukraine said.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 4
+      },
+      "topics": [
+        "military",
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
     {
       "id": "57c1740ca6ad4fa053c14d87d8aef16cacaea978",
       "fingerprint": "18645f63dded1f143c8c5c01abea6d7bc8adb2bf",
