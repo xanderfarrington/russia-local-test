@@ -1,7 +1,985 @@
 {
-  "updated_at_utc": "2026-12-24T15:31:23Z",
-  "count": 53006,
+  "updated_at_utc": "2026-12-24T21:09:25Z",
+  "count": 53054,
   "articles": [
+    {
+      "id": "b2efd0fe8f66faa3ff9be3d811485031f9860160",
+      "fingerprint": "55dc3b5ece75831e3b71f85a75f15686bea8f5c1",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28452133",
+      "published_utc": "2026-12-24T21:04:05Z",
+      "title_en": "Пульмонолог Зинченко сообщила, для кого особенно опасен грипп",
+      "lead_en": "Вирус представляет наибольшие риски для людей с астмой и ХОБЛ, отметила руководитель НИЛ изучения хронических заболеваний легких Санкт-Петербургского научно-исследовательского института фтизиопульмонологии Минздрава России",
+      "title_raw": "Пульмонолог Зинченко сообщила, для кого особенно опасен грипп",
+      "lead_raw": "Вирус представляет наибольшие риски для людей с астмой и ХОБЛ, отметила руководитель НИЛ изучения хронических заболеваний легких Санкт-Петербургского научно-исследовательского института фтизиопульмонологии Минздрава России",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "fee31e004387da9bbc2d241d8d6db183e8548ce3",
+      "fingerprint": "b0504c90c851f45948964380451a2054b60368f4",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28452119",
+      "published_utc": "2026-12-24T21:01:56Z",
+      "title_en": "Доля нелегального оборота обуви в России сократилась почти втрое за пять лет",
+      "lead_en": "",
+      "title_raw": "Доля нелегального оборота обуви в России сократилась почти втрое за пять лет",
+      "lead_raw": "",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "9dd6eef3d07095973520edb9449ea546270bb8da",
+      "fingerprint": "e9e898e0fdbfc7067adf1e52e889ffebf0bbc53f",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28452115",
+      "published_utc": "2026-12-24T21:01:09Z",
+      "title_en": "Роспотребнадзор: россияне покупают каждую вторую пару обуви через интернет",
+      "lead_en": "",
+      "title_raw": "Роспотребнадзор: россияне покупают каждую вторую пару обуви через интернет",
+      "lead_raw": "",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "2447ea11b95fdab630321ad8364a269092af4994",
+      "fingerprint": "37a7aae7ab510fa47c036e15e998df6a87bb6678",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240919",
+      "published_utc": "2026-12-24T20:56:26Z",
+      "title_en": "If territorial issues in Ukraine are to be resolved, referendum needed — Putin",
+      "lead_en": "The Russian president added that for the referendum to be a full-fledged one, the Constitutional Court of Ukraine needs to take part in it",
+      "title_raw": "If territorial issues in Ukraine are to be resolved, referendum needed — Putin",
+      "lead_raw": "The Russian president added that for the referendum to be a full-fledged one, the Constitutional Court of Ukraine needs to take part in it",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "362e1b755d03c4b3c670dd5de39d91d627c9083a",
+      "fingerprint": "55b7c07caa241cc321ebc9c79dfb7a7b15d95644",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28452095",
+      "published_utc": "2026-12-24T20:39:58Z",
+      "title_en": "В \"Балтике\" подвели итоги первой части сезона",
+      "lead_en": "Калининградская команда после 17 туров занимает седьмое место в турнирной таблице чемпионата России",
+      "title_raw": "В \"Балтике\" подвели итоги первой части сезона",
+      "lead_raw": "Калининградская команда после 17 туров занимает седьмое место в турнирной таблице чемпионата России",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "d96069b68c0a42cd80ed5adf346c4d1e6bdf2677",
+      "fingerprint": "4ac9a478be499ccdb0f4616404a6e29444640932",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28452089",
+      "published_utc": "2026-12-24T20:35:08Z",
+      "title_en": "В ЦАМТО заявили, что Украина нужна Западу для дестабилизации России",
+      "lead_en": "Кураторы Киева не ждут от него решения невыполнимой задачи, говорится в статье экспертов Центра анализа мировой торговли оружием",
+      "title_raw": "В ЦАМТО заявили, что Украина нужна Западу для дестабилизации России",
+      "lead_raw": "Кураторы Киева не ждут от него решения невыполнимой задачи, говорится в статье экспертов Центра анализа мировой торговли оружием",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "6df7c2ef3fe1850b9eacf105717659c813c5102b",
+      "fingerprint": "e4e024cbc7e8bd6863b3f9f5a7c3f8aa3faa2182",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240907",
+      "published_utc": "2026-12-24T20:07:11Z",
+      "title_en": "IN BRIEF: Foreign Ministry on Ukrainian attacks, ‘painful boomerang,’ ‘military Schengen’",
+      "lead_en": "Russia \"seeks to use all available opportunities to create conditions conducive to finding a negotiated solution\" to the Ukrainian conflict, Spokeswoman Maria Zakharova said",
+      "title_raw": "IN BRIEF: Foreign Ministry on Ukrainian attacks, ‘painful boomerang,’ ‘military Schengen’",
+      "lead_raw": "Russia \"seeks to use all available opportunities to create conditions conducive to finding a negotiated solution\" to the Ukrainian conflict, Spokeswoman Maria Zakharova said",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "3054a172f34210664c7cd8297ca15fd54c8df4d7",
+      "fingerprint": "6ae25d6cd8c9beeae78d3787c1029436dec83a07",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/feature/2026/12/24/meduza-reports-on-how-serbia-s-student-movement-inspired-russian-speaking-emigrants-to-hold-a-leaderless-assembly-of-their-own-in-belgrade",
+      "published_utc": "2026-12-24T19:59:14Z",
+      "title_en": "Meduza reports on how Serbia’s student movement inspired Russian-speaking emigrants to hold a leaderless assembly of their own in Belgrade",
+      "lead_en": "Regular Zbors helped the Student List defeat Aleksandar Vučić this fall. In Serbia, a Zbor is an assembly where people practice direct democracy: Anyone can come and speak, and local authorities are then required to consider the participants’ demands.",
+      "title_raw": "Meduza reports on how Serbia’s student movement inspired Russian-speaking emigrants to hold a leaderless assembly of their own in Belgrade",
+      "lead_raw": "Regular Zbors helped the Student List defeat Aleksandar Vučić this fall. In Serbia, a Zbor is an assembly where people practice direct democracy: Anyone can come and speak, and local authorities are then required to consider the participants’ demands.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "93c73e02f53161a5be0733bd2ea3ce2dc80033e9",
+      "fingerprint": "c3c577a88f5a5f2e22f83ce4be6e6138ea04926b",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/russia-s-digital-minister-named-his-favorite-blogger-nine-days-later-the-blogger-released-a-video-mocking-the-country-s-internet-restrictions",
+      "published_utc": "2026-12-24T19:45:23Z",
+      "title_en": "Russia’s digital minister named his favorite blogger. Nine days later, the blogger released a video mocking the country’s internet restrictions.",
+      "lead_en": "Yerlan Murzalin, a blogger and IT specialist with 185,000 Instagram followers, has released a satirical video criticizing new restrictions on internet use in Russia.",
+      "title_raw": "Russia’s digital minister named his favorite blogger. Nine days later, the blogger released a video mocking the country’s internet restrictions.",
+      "lead_raw": "Yerlan Murzalin, a blogger and IT specialist with 185,000 Instagram followers, has released a satirical video criticizing new restrictions on internet use in Russia.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "5f734f1f977fae9b698af81bb98a20a90d3399f3",
+      "fingerprint": "26ade92d85e78afb982b8d2f7b5bc1eaabd6fc8d",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/feature/2026/12/24/oscar-winning-director-nikita-mikhalkov-told-putin-it-s-hypocritical-to-cut-scenes-of-drinking-and-smoking-from-movies-putin-said-it-s-a-medical-fact-that-the-cuts-curb-drinking",
+      "published_utc": "2026-12-24T19:36:39Z",
+      "title_en": "Oscar-winning director Nikita Mikhalkov told Putin it’s hypocritical to cut scenes of drinking and smoking from movies. Putin said it’s a ‘medical fact’ that the cuts curb drinking.",
+      "lead_en": "At a State Council meeting on preserving Russia’s historical and cultural heritage, film director Nikita Mikhalkov spoke out against cutting scenes of drinking and smoking from movies. He also criticized the removal of passages of Alexander Pushkin’s poetry from school textbooks.",
+      "title_raw": "Oscar-winning director Nikita Mikhalkov told Putin it’s hypocritical to cut scenes of drinking and smoking from movies. Putin said it’s a ‘medical fact’ that the cuts curb drinking.",
+      "lead_raw": "At a State Council meeting on preserving Russia’s historical and cultural heritage, film director Nikita Mikhalkov spoke out against cutting scenes of drinking and smoking from movies. He also criticized the removal of passages of Alexander Pushkin’s poetry from school textbooks.",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "e01c2930b37e89c4a9968c73e1742111acee17e6",
+      "fingerprint": "5007d2583e55dee30a90d400de304e26d7d8e087",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/feature/2026/12/24/if-russia-and-ukraine-can-stop-fighting-for-three-holidays-why-not-for-good-a-viral-war-outage-schedule-mocks-their-on-again-off-again-truces",
+      "published_utc": "2026-12-24T19:34:56Z",
+      "title_en": "If Russia and Ukraine can stop fighting for three holidays, why not for good? A viral ‘war outage schedule’ mocks their on-again, off-again truces.",
+      "lead_en": "Ahead of New Year’s, Russia and Ukraine agreed to a series of brief ceasefires. The first took effect at midnight Moscow time on December 24 (11 p.m.",
+      "title_raw": "If Russia and Ukraine can stop fighting for three holidays, why not for good? A viral ‘war outage schedule’ mocks their on-again, off-again truces.",
+      "lead_raw": "Ahead of New Year’s, Russia and Ukraine agreed to a series of brief ceasefires. The first took effect at midnight Moscow time on December 24 (11 p.m.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 2
+      },
+      "topics": [
+        "local_events"
+      ],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "393645bbc13faf30f570574b893f2f465f629d0f",
+      "fingerprint": "3eda8d1b90797e651d237492f7148a27a68ea0b7",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/russia-s-state-duma-votes-to-let-putin-restrict-communications-by-decree",
+      "published_utc": "2026-12-24T19:24:23Z",
+      "title_en": "Russia’s State Duma votes to let Putin restrict communications by decree",
+      "lead_en": "Russia’s State Duma approved amendments on both second and third readings, giving the president the power to set special rules for IT and communications.",
+      "title_raw": "Russia’s State Duma votes to let Putin restrict communications by decree",
+      "lead_raw": "Russia’s State Duma approved amendments on both second and third readings, giving the president the power to set special rules for IT and communications.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "46bc339aaf2f85006ecdf8a360d0eb2e9354c295",
+      "fingerprint": "161c663c46c859d530414c9e526eb1a9ec112671",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/clergy-and-trade-unions-both-want-a-bolshevik-s-name-off-a-city-near-moscow-local-officials-say",
+      "published_utc": "2026-12-24T19:20:11Z",
+      "title_en": "Clergy and trade unions both want a Bolshevik’s name off a city near Moscow, local officials say",
+      "lead_en": "The Moscow Regional Duma has backed a proposal to restore Noginsk’s former name, Bogorodsk, the Russian state news agency TASS reported. Forty-one of the legislature’s 47 deputies voted in favor.",
+      "title_raw": "Clergy and trade unions both want a Bolshevik’s name off a city near Moscow, local officials say",
+      "lead_raw": "The Moscow Regional Duma has backed a proposal to restore Noginsk’s former name, Bogorodsk, the Russian state news agency TASS reported. Forty-one of the legislature’s 47 deputies voted in favor.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "86c75e6bab19d41a163b5fd34a9c1f79341dfeda",
+      "fingerprint": "5c91742003aab0cf18ce826178da980a9650157d",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240901",
+      "published_utc": "2026-12-24T19:19:56Z",
+      "title_en": "Deals on Ukrainian conflict settlement must be workable — Putin",
+      "lead_en": "If they're not, anyone who might want to renew the conflict will be able to easily do so, Russian President Vladimir Putin said",
+      "title_raw": "Deals on Ukrainian conflict settlement must be workable — Putin",
+      "lead_raw": "If they're not, anyone who might want to renew the conflict will be able to easily do so, Russian President Vladimir Putin said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "d3d9d4b983fdd7a199d790673aa2d3537f5d7d76",
+      "fingerprint": "37c9b565148bef1ff4a69a4c8ca09d39d46139a6",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/sport/28451929",
+      "published_utc": "2026-12-24T19:17:33Z",
+      "title_en": "Александр Медведев призвал РФС перейти в Азию",
+      "lead_en": "С февраля 2022 года российские команды отстранены от международных соревнований",
+      "title_raw": "Александр Медведев призвал РФС перейти в Азию",
+      "lead_raw": "С февраля 2022 года российские команды отстранены от международных соревнований",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "ecfce1c13f50c415a8ff862d466e4184572d6a93",
+      "fingerprint": "199dd1cc632dc4129a5f502c010fca251f37b545",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/china-s-jet-engine-curbs-backfire-on-ukraine-financial-times-reports",
+      "published_utc": "2026-12-24T19:13:08Z",
+      "title_en": "China’s jet engine curbs backfire on Ukraine, Financial Times reports",
+      "lead_en": "China’s tighter controls on jet engine exports have hit Ukraine harder than Russia, the Financial Times reported, citing two senior figures at Ukrainian defense manufacturers and several Ukrainian officials.",
+      "title_raw": "China’s jet engine curbs backfire on Ukraine, Financial Times reports",
+      "lead_raw": "China’s tighter controls on jet engine exports have hit Ukraine harder than Russia, the Financial Times reported, citing two senior figures at Ukrainian defense manufacturers and several Ukrainian officials.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 1
+      },
+      "topics": [],
+      "primary_topic": "economy"
+    },
+    {
+      "id": "6bb6a5d98eef8a1416b47ea5b52a0c8313fea701",
+      "fingerprint": "c30e4e6b7a319f40e81e0696ce97b2850ca729c8",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
+      "published_utc": "2026-12-24T19:09:14Z",
+      "title_en": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
+      "lead_en": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
+      "title_raw": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
+      "lead_raw": "Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 1
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "3d021b09ac222cb1e007ccb0a98782b2bd489565",
+      "fingerprint": "d032a01028c7cb3a54d98b01c9026704e3c64b9d",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/hostage-standoff-in-russia-s-samara-region-ends-with-the-capture-of-a-veteran-of-the-war-in-ukraine-who-held-three-children-and-a-woman-for-nearly-three-days",
+      "published_utc": "2026-12-24T19:07:22Z",
+      "title_en": "Ukraine war veteran detained in Russia’s Samara region after holding three children hostage for nearly three days",
+      "lead_en": "Officers detained Vladimir Burgardt, 40, in the village of Utyovka in Russia’s Samara region after he held three children and a woman he’d recently been living with hostage, Gov. Vyacheslav Fedorishchev said.",
+      "title_raw": "Ukraine war veteran detained in Russia’s Samara region after holding three children hostage for nearly three days",
+      "lead_raw": "Officers detained Vladimir Burgardt, 40, in the village of Utyovka in Russia’s Samara region after he held three children and a woman he’d recently been living with hostage, Gov. Vyacheslav Fedorishchev said.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "a63c5900c431fe5a2e3152f44161124d217838b0",
+      "fingerprint": "9851f4757e91949a81230b03ffd1b14a7184e440",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/putin-gave-business-leaders-no-timeline-for-ending-the-war-in-ukraine-but-said-russia-s-victory-is-certain-the-newsletter-faridaily-reports",
+      "published_utc": "2026-12-24T19:00:22Z",
+      "title_en": "Putin gave business leaders no timeline for ending the war in Ukraine but said Russia’s victory is certain, the newsletter Faridaily reports",
+      "lead_en": "The war came up at Vladimir Putin’s Kremlin meeting with top business leaders, but it was not the main topic, two people who attended told the news outlet Faridaily.",
+      "title_raw": "Putin gave business leaders no timeline for ending the war in Ukraine but said Russia’s victory is certain, the newsletter Faridaily reports",
+      "lead_raw": "The war came up at Vladimir Putin’s Kremlin meeting with top business leaders, but it was not the main topic, two people who attended told the news outlet Faridaily.",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "be3ca22360ec9823aa673a7b4f2fa7b0ea481b10",
+      "fingerprint": "701551d6e7230cca112c356985f3b8cf0a13ec1f",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one",
+      "published_utc": "2026-12-24T18:55:01Z",
+      "title_en": "Putin says Christmas ceasefire with Ukraine is ‘generally’ holding and denies receiving proposal to combine three short holiday truces into one",
+      "lead_en": "Russian President Vladimir Putin said the Christmas truce with Ukraine is “generally being observed.” He made the remark on the evening of December 24 in an interview with Pavel Zarubin, a propagandist and correspondent for the state broadcaster VGTRK.",
+      "title_raw": "Putin says Christmas ceasefire with Ukraine is ‘generally’ holding and denies receiving proposal to combine three short holiday truces into one",
+      "lead_raw": "Russian President Vladimir Putin said the Christmas truce with Ukraine is “generally being observed.” He made the remark on the evening of December 24 in an interview with Pavel Zarubin, a propagandist and correspondent for the state broadcaster VGTRK.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 1
+      },
+      "topics": [],
+      "primary_topic": "local_events"
+    },
+    {
+      "id": "c590d40301c53792ed5c7c89ccf50e98cf3a0e1d",
+      "fingerprint": "43505a9ffeb2881a91a401f7dd183298c4840d21",
+      "source": "Meduza (EN)",
+      "url": "https://meduza.io/en/news/2026/12/24/advisers-to-russia-s-federal-security-service-want-the-state-to-regulate-video-games-and-to-back-the-creation-of-patriotic-ones",
+      "published_utc": "2026-12-24T18:47:06Z",
+      "title_en": "Advisers to Russia’s Federal Security Service want the state to regulate video games and to back the creation of ‘patriotic’ ones",
+      "lead_en": "The video game industry is “no longer just about entertainment” and now has “a systemic impact on national security,” according to the Public Council of Russia’s Federal Security Service, known as the FSB.",
+      "title_raw": "Advisers to Russia’s Federal Security Service want the state to regulate video games and to back the creation of ‘patriotic’ ones",
+      "lead_raw": "The video game industry is “no longer just about entertainment” and now has “a systemic impact on national security,” according to the Public Council of Russia’s Federal Security Service, known as the FSB.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "military"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "f9d2af2750bcc8ccee56f57481877499e6af60c0",
+      "fingerprint": "7ce8954a5b5bdead03787ac2a58fa13158a0e0e5",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28451977",
+      "published_utc": "2026-12-24T18:37:34Z",
+      "title_en": "В России перестанут показывать \"Губку Боба\" и \"Кунг-фу Панду\" с 2027 года",
+      "lead_en": "Это связано с окончанием прав на трансляцию в РФ, сообщил телеканал 2х2",
+      "title_raw": "В России перестанут показывать \"Губку Боба\" и \"Кунг-фу Панду\" с 2027 года",
+      "lead_raw": "Это связано с окончанием прав на трансляцию в РФ, сообщил телеканал 2х2",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "83bbb2b91e97e422c38c381790130fee09623920",
+      "fingerprint": "ba6a0c954cfbef7ec60af0b7115f466c7c44e469",
+      "source": "RT",
+      "url": "https://rt-english.com/news/650540-west-dictates-green-future",
+      "published_utc": "2026-12-24T18:24:28Z",
+      "title_en": "Who said the West gets to dictate the world’s green future?",
+      "lead_en": "Russia advocates a pragmatic energy transition that balances emissions reduction with economic development, energy security, and sovereignty Read Full Article at RT.com",
+      "title_raw": "Who said the West gets to dictate the world’s green future?",
+      "lead_raw": "Russia advocates a pragmatic energy transition that balances emissions reduction with economic development, energy security, and sovereignty Read Full Article at RT.com",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 1,
+        "energy": 1,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
+    {
+      "id": "28f40795fcd8144d5ebe3901dbe5f5907550e765",
+      "fingerprint": "b9fdce5d33bbb17778b1e6df38d4c3e054f91680",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28451953",
+      "published_utc": "2026-12-24T18:22:01Z",
+      "title_en": "ТАСС: украинцы ведут подпольную войну с ТЦК",
+      "lead_en": "Жители страны поджигают автомобили работников военкоматов, а также сообщают в чаты об их местонахождении, рассказали в российских силовых структурах",
+      "title_raw": "ТАСС: украинцы ведут подпольную войну с ТЦК",
+      "lead_raw": "Жители страны поджигают автомобили работников военкоматов, а также сообщают в чаты об их местонахождении, рассказали в российских силовых структурах",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "4e5182d642391283109b354a15921ba6073cb63a",
+      "fingerprint": "69a87c5cb260b078371298535b9154e02f636d87",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240885",
+      "published_utc": "2026-12-24T18:10:51Z",
+      "title_en": "Putin, in response to Merz’s criticism, reminds everyone about political culture",
+      "lead_en": "The president expressed hope that Russia can build relations with everyone",
+      "title_raw": "Putin, in response to Merz’s criticism, reminds everyone about political culture",
+      "lead_raw": "The president expressed hope that Russia can build relations with everyone",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "79aae31702cca8dd4463c69964d256098793f5c5",
+      "fingerprint": "90d612070242431596f5ffccfaadc62161a5ebfb",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28451937",
+      "published_utc": "2026-12-24T18:09:31Z",
+      "title_en": "Героя России Михаила Миненкова избрали главой Белгородского округа",
+      "lead_en": "Его кандидатуру единогласно поддержали депутаты окружного совета",
+      "title_raw": "Героя России Михаила Миненкова избрали главой Белгородского округа",
+      "lead_raw": "Его кандидатуру единогласно поддержали депутаты окружного совета",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "64cc2bdfe0543058965da9af1b4b42584e9bd742",
+      "fingerprint": "8300fe9fd4a21470a728b137243a1f7d51db58e3",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240875",
+      "published_utc": "2026-12-24T18:02:21Z",
+      "title_en": "Russia approaches Kiev regime’s 'temporary capital' of Donbass — Putin",
+      "lead_en": "The Russian leader noted that the Russian army faces very serious tasks in liberating the 8% of the DPR territory that remains under enemy control",
+      "title_raw": "Russia approaches Kiev regime’s 'temporary capital' of Donbass — Putin",
+      "lead_raw": "The Russian leader noted that the Russian army faces very serious tasks in liberating the 8% of the DPR territory that remains under enemy control",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "bc8079b3f8f0ad41b1a8a25f036c537200da7097",
+      "fingerprint": "89e11cd3e4dcc659b0992afd0b3e8b31fb552ffb",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240873",
+      "published_utc": "2026-12-24T17:58:06Z",
+      "title_en": "Putin calls Kiev’s assessments of US administration inappropriate",
+      "lead_en": "The Russian leader emphasized that following the US midterm elections proponents of the globalist agenda and critics of the current US administration have become more active",
+      "title_raw": "Putin calls Kiev’s assessments of US administration inappropriate",
+      "lead_raw": "The Russian leader emphasized that following the US midterm elections proponents of the globalist agenda and critics of the current US administration have become more active",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "e3cf105636a14d8177f68bb276e1a38bf6ee0fb1",
+      "fingerprint": "e86b8a5e62611ded37596a85dc6367215400435c",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240869",
+      "published_utc": "2026-12-24T17:54:17Z",
+      "title_en": "Donbass, Novorossiya had right to invoke UN Charter when reuniting with Russia — Putin",
+      "lead_en": "The Russian president referred to Article 1 of the UN Charter",
+      "title_raw": "Donbass, Novorossiya had right to invoke UN Charter when reuniting with Russia — Putin",
+      "lead_raw": "The Russian president referred to Article 1 of the UN Charter",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "d85d656cd71d79b96c929bf2d82c56f4d6a5e8a4",
+      "fingerprint": "f773e4f445cd9e0c7e95170a034fe23ebe243ccd",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28451923",
+      "published_utc": "2026-12-24T17:53:09Z",
+      "title_en": "Епископ Дубинин поздравил российских католиков с Рождеством Христовым",
+      "lead_en": "Он процитировал слова Папы Римского Льва XIV о том, что Христос победил ненависть и вражду милосердной Божьей любовью",
+      "title_raw": "Епископ Дубинин поздравил российских католиков с Рождеством Христовым",
+      "lead_raw": "Он процитировал слова Папы Римского Льва XIV о том, что Христос победил ненависть и вражду милосердной Божьей любовью",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "12e36cb1a8d239bec5a03babbde023902ea64632",
+      "fingerprint": "022bb1ab345057143487c62b6baeafd27520bccb",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240851",
+      "published_utc": "2026-12-24T17:38:58Z",
+      "title_en": "Russia never interfered in US elections, there was meddling by Europe, Ukraine — Putin",
+      "lead_en": "The whole story is well known, both in the US and throughout the world, the Russian president said",
+      "title_raw": "Russia never interfered in US elections, there was meddling by Europe, Ukraine — Putin",
+      "lead_raw": "The whole story is well known, both in the US and throughout the world, the Russian president said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "c0b1b489cad376ecf1caa769bfb911a26c410e7d",
+      "fingerprint": "82ca99672f2bcbd2db2be9d8e88db6196f1247a9",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240841",
+      "published_utc": "2026-12-24T17:30:19Z",
+      "title_en": "UN can function without secretary-general for little while — Russian Foreign Ministry",
+      "lead_en": "In the short term, the absence of a full-fledged head of the secretariat should not have a devastating or dramatic impact on the effectiveness and operational efficiency of the UN, the statement reads",
+      "title_raw": "UN can function without secretary-general for little while — Russian Foreign Ministry",
+      "lead_raw": "In the short term, the absence of a full-fledged head of the secretariat should not have a devastating or dramatic impact on the effectiveness and operational efficiency of the UN, the statement reads",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "232ba867a187dd44d2ffd5adea40a83cd86e21f1",
+      "fingerprint": "531f031cd487fbdb9b12d9346c22d10b441134fb",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240839",
+      "published_utc": "2026-12-24T17:27:32Z",
+      "title_en": "Russian Foreign Ministry says hopes for regular dialogue with Georgia in 2027",
+      "lead_en": "According to Russian Foreign Ministry Spokeswoman Maria Zakharova, the dialogue was previously developing quite actively and brought tangible benefits to both sides",
+      "title_raw": "Russian Foreign Ministry says hopes for regular dialogue with Georgia in 2027",
+      "lead_raw": "According to Russian Foreign Ministry Spokeswoman Maria Zakharova, the dialogue was previously developing quite actively and brought tangible benefits to both sides",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "d4b1aa478a7312fadfc61b6ab4bf8ae4a3c4b74f",
+      "fingerprint": "2d8121f33caa73fe52f0397a636577bb91cb3e01",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28451901",
+      "published_utc": "2026-12-24T17:24:17Z",
+      "title_en": "В Донбассе и Новороссии продолжат ремонт при поддержке властей и регионов-шефов",
+      "lead_en": "Масштабная работа, которая проводится в Запорожской области, направлена на результат, отметил губернатор Евгений Балицкий",
+      "title_raw": "В Донбассе и Новороссии продолжат ремонт при поддержке властей и регионов-шефов",
+      "lead_raw": "Масштабная работа, которая проводится в Запорожской области, направлена на результат, отметил губернатор Евгений Балицкий",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "45646d35b684dab9173aec4cc0f637bb99fd1a3e",
+      "fingerprint": "66c8096d8819406ed1e93902dff1aa636e0f4aa0",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240833",
+      "published_utc": "2026-12-24T17:24:09Z",
+      "title_en": "Putin calls reburial of Hitler’s accomplices in Ukraine sign of neo-Nazism",
+      "lead_en": "The head of state emphasized that Russia will never forget the thousands of victims among the Russian population who died at the hands of Hitler’s henchmen",
+      "title_raw": "Putin calls reburial of Hitler’s accomplices in Ukraine sign of neo-Nazism",
+      "lead_raw": "The head of state emphasized that Russia will never forget the thousands of victims among the Russian population who died at the hands of Hitler’s henchmen",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "37352a1049cf9f9d89238460678ea5fd31dbe7b1",
+      "fingerprint": "8676b1afeefa016bbc294c7c479bdb87c63579f1",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/obschestvo/28451899",
+      "published_utc": "2026-12-24T17:18:32Z",
+      "title_en": "Балицкий: в Акимовке открыт кадровый центр \"Работа России\"",
+      "lead_en": "Он станет площадкой для подбора квалифицированных сотрудников, отметил глава Запорожской области",
+      "title_raw": "Балицкий: в Акимовке открыт кадровый центр \"Работа России\"",
+      "lead_raw": "Он станет площадкой для подбора квалифицированных сотрудников, отметил глава Запорожской области",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "a593a3a9ae0e85812a61f377505476dd7b89c013",
+      "fingerprint": "7047f89dd95320ac0cd1fd854bd977c92dfb34b3",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240827",
+      "published_utc": "2026-12-24T17:14:22Z",
+      "title_en": "Putin responds to Merz’s accusations on his 'disconnecting' from G20 summit",
+      "lead_en": "The Russian president emphasized that he acts in a disciplined manner at all events of this kind",
+      "title_raw": "Putin responds to Merz’s accusations on his 'disconnecting' from G20 summit",
+      "lead_raw": "The Russian president emphasized that he acts in a disciplined manner at all events of this kind",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "53ac77cb469ca03b722c2ef151022b2b4ee28996",
+      "fingerprint": "3b7295cc8e448353afbc93b865dce8e061346277",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2240823",
+      "published_utc": "2026-12-24T17:09:34Z",
+      "title_en": "Gazprom to deliver record high 390 bln cubic meters of gas to Russian consumers in 2026",
+      "lead_en": "The demand for gas in Russia is very high, Gazprom CEO Alexey Miller said",
+      "title_raw": "Gazprom to deliver record high 390 bln cubic meters of gas to Russian consumers in 2026",
+      "lead_raw": "The demand for gas in Russia is very high, Gazprom CEO Alexey Miller said",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 2,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "70ea9cac79b7007f4c5009792100086500f88087",
+      "fingerprint": "81b5d2c61bf5d6653b1c2edcd4a3fb23332e8621",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2240819",
+      "published_utc": "2026-12-24T17:08:31Z",
+      "title_en": "Gazprom to launch Belogorsk-Khabarovsk gas pipeline in early 2027 — CEO",
+      "lead_en": "Alexey Miller noted that with its launch, a unified gas production, transmission, and processing system will be formed in Russia's east",
+      "title_raw": "Gazprom to launch Belogorsk-Khabarovsk gas pipeline in early 2027 — CEO",
+      "lead_raw": "Alexey Miller noted that with its launch, a unified gas production, transmission, and processing system will be formed in Russia's east",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 3,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "0d274ef9f24005a605950f5320d8e445adfc0471",
+      "fingerprint": "804dda7dc2231697ce5e6d3eb2a147a7d69fee77",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/politika/28451877",
+      "published_utc": "2026-12-24T17:02:14Z",
+      "title_en": "Путин: ДНР и ЛНР перестали быть Украиной после признания Россией суверенитета",
+      "lead_en": "Они стали территорией тех, кто там проживает, отметил президент",
+      "title_raw": "Путин: ДНР и ЛНР перестали быть Украиной после признания Россией суверенитета",
+      "lead_raw": "Они стали территорией тех, кто там проживает, отметил президент",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "c3bdae392a35ee9db4ea9fca99379f7cd24a0d5f",
+      "fingerprint": "47bb2539fc4fbc58a98ae270dc6cbb1e8a39405d",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240807",
+      "published_utc": "2026-12-24T16:48:27Z",
+      "title_en": "Any territorial settlement in Ukraine would require referendum — Putin",
+      "lead_en": "The Russian leader explained that the referendum’s validity would depend on the involvement of Ukraine’s Constitutional Court, which issues the requisite legal opinions",
+      "title_raw": "Any territorial settlement in Ukraine would require referendum — Putin",
+      "lead_raw": "The Russian leader explained that the referendum’s validity would depend on the involvement of Ukraine’s Constitutional Court, which issues the requisite legal opinions",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "a03bd7850b9b27d8396016c12ef8eb276a1a8447",
+      "fingerprint": "692a16b6c35be83f9e1acffdf8e8c5f853f5828f",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2240803",
+      "published_utc": "2026-12-24T16:29:22Z",
+      "title_en": "All elements of port system to be protected — Russian first deputy PM",
+      "lead_en": "Denis Manturov said that special attention should be paid to the coordinated actions of all agencies",
+      "title_raw": "All elements of port system to be protected — Russian first deputy PM",
+      "lead_raw": "Denis Manturov said that special attention should be paid to the coordinated actions of all agencies",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
+    {
+      "id": "22a36f1494e758cde1a33a8e2443327f04fc64fa",
+      "fingerprint": "9e2cdbebd36d38bb6f22b2debef8d635485e0581",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240781",
+      "published_utc": "2026-12-24T16:20:01Z",
+      "title_en": "No Ukrainian territory in Donbass, Novorossiya — Putin",
+      "lead_en": "The Russian president specified why he had referred to Article 1 of the UN Charter during his speech at the G20 summit",
+      "title_raw": "No Ukrainian territory in Donbass, Novorossiya — Putin",
+      "lead_raw": "The Russian president specified why he had referred to Article 1 of the UN Charter during his speech at the G20 summit",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "76bdf0722162899131903bad3a71f97e272320b5",
+      "fingerprint": "0ccdaa6e791e1bd68419e8b98b8fcc2271e5694c",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240769",
+      "published_utc": "2026-12-24T16:18:16Z",
+      "title_en": "Legitimacy of authorities in Kiev crucial for viability of peace agreement — Putin",
+      "lead_en": "If the authorities lack legitimacy, then future leaders of Ukraine could call into question the validity of the documents, the Russian president went on to say",
+      "title_raw": "Legitimacy of authorities in Kiev crucial for viability of peace agreement — Putin",
+      "lead_raw": "If the authorities lack legitimacy, then future leaders of Ukraine could call into question the validity of the documents, the Russian president went on to say",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "6ee18abfc56aa55a99fbb7f256c228b856e57078",
+      "fingerprint": "fc652ee45d9b34486d4da90a08eca6cdc7b672c1",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240753",
+      "published_utc": "2026-12-24T16:12:21Z",
+      "title_en": "Peace agreement must be acceptable for Russia and Ukraine — Putin",
+      "lead_en": "The documents must be sound in every respect, including from a legal standpoint, the Russian president added",
+      "title_raw": "Peace agreement must be acceptable for Russia and Ukraine — Putin",
+      "lead_raw": "The documents must be sound in every respect, including from a legal standpoint, the Russian president added",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "597df0c8993393dd401d67b53b16f7e00b9aad20",
+      "fingerprint": "52315199ec82fb03e2ff461729e67de840adf4e6",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240705",
+      "published_utc": "2026-12-24T15:51:08Z",
+      "title_en": "Russia responds to Japan’s sanctions by imposing entry ban on 16 individuals — MFA",
+      "lead_en": "The list includes 15 Japanese citizens, as well as a UK citizen",
+      "title_raw": "Russia responds to Japan’s sanctions by imposing entry ban on 16 individuals — MFA",
+      "lead_raw": "The list includes 15 Japanese citizens, as well as a UK citizen",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "cd30a210c37a3ded6560c5ced571a3fd23b70fbe",
+      "fingerprint": "632326ea445c160e27f987d341130b3ab1186657",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2240701",
+      "published_utc": "2026-12-24T15:32:36Z",
+      "title_en": "Russia to respond if Lithuania interferes with transit to Kaliningrad Region — diplomat",
+      "lead_en": "Maria Zakharova noted that while Lithuania currently lacks the legal authority to completely ban transit to Russia’s western region, the country is seeking to make life in the region as difficult as possible under flimsy pretexts",
+      "title_raw": "Russia to respond if Lithuania interferes with transit to Kaliningrad Region — diplomat",
+      "lead_raw": "Maria Zakharova noted that while Lithuania currently lacks the legal authority to completely ban transit to Russia’s western region, the country is seeking to make life in the region as difficult as possible under flimsy pretexts",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [],
+      "primary_topic": null
+    },
     {
       "id": "f0039f86ec0433ef76f029135324aa2a4044a02a",
       "fingerprint": "8ce8ba9cfd4ee308f7c38b8607f393041c6a2b6d",
@@ -1455,6 +2433,26 @@
         "local_events"
       ],
       "primary_topic": "local_events"
+    },
+    {
+      "id": "447de45ec365f9770ef3968cac732ca6b1287854",
+      "fingerprint": "0fdc0db2d7d9e7fba5b31b529cf7ffc71f7e8d33",
+      "source": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+      "published_utc": "2026-12-24T08:38:11Z",
+      "title_en": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+      "lead_en": "Though Ukrainian and Russian cities have been spared air strikes, both sides have accused the other of violating the ceasefire on the battlefield.",
+      "title_raw": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+      "lead_raw": "Though Ukrainian and Russian cities have been spared air strikes, both sides have accused the other of violating the ceasefire on the battlefield.",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 1,
+        "local_events": 1
+      },
+      "topics": [],
+      "primary_topic": "economy"
     },
     {
       "id": "e577165881f7dc4308586c1d0d19c5100445bc2d",
