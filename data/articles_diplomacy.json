@@ -1,8 +1,53 @@
 {
-  "updated_at_utc": "2026-12-27T14:18:29Z",
+  "updated_at_utc": "2026-12-27T19:29:28Z",
   "topic": "diplomacy",
-  "count": 36,
+  "count": 25,
   "articles": [
+    {
+      "id": "24203306ecdcf15041d983b4f759513450899b98",
+      "fingerprint": "c2bac7daee08f3ab8e3d934abf5787f19cd326d8",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/kultura/28457903",
+      "published_utc": "2026-12-27T17:11:07Z",
+      "title_en": "В Душанбе открыли выставку, посвященную 150-летию Союза театральных деятелей РФ",
+      "lead_en": "Экспозиция знакомит, в частности, с основными этапами полуторавековой истории объединения, отметило посольство России в Таджикистане",
+      "title_raw": "В Душанбе открыли выставку, посвященную 150-летию Союза театральных деятелей РФ",
+      "lead_raw": "Экспозиция знакомит, в частности, с основными этапами полуторавековой истории объединения, отметило посольство России в Таджикистане",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "primary_topic": "diplomacy"
+    },
+    {
+      "id": "75664e2b7444d007b5991f2ea05c47eec76be941",
+      "fingerprint": "718db3b93b1a37d34bd496d9624d6f2a12fd64b2",
+      "source": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623",
+      "published_utc": "2026-12-27T15:46:49Z",
+      "title_en": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+      "lead_en": "Fico's last known visit to Moscow was in May this year when he discussed Slovakia's imports of Russian energy with Putin and also attended Moscow’s annual Victory Day celebrations.",
+      "title_raw": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+      "lead_raw": "Fico's last known visit to Moscow was in May this year when he discussed Slovakia's imports of Russian energy with Putin and also attended Moscow’s annual Victory Day celebrations.",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 1,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "energy"
+      ],
+      "primary_topic": "diplomacy"
+    },
     {
       "id": "053ad0a4b212967aa2e921d4c84826431a9cffad",
       "fingerprint": "28ed4710460cac03b878cfb320b6bff2dfea7234",
@@ -505,295 +550,6 @@
         "military": 0,
         "energy": 0,
         "economy": 1,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "06537121d854d1956e80642d287fccdcb0b3b2a2",
-      "fingerprint": "92eeebd85d26ace50ae8f05c38886f200d4e8625",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2241385",
-      "published_utc": "2026-12-25T18:35:15Z",
-      "title_en": "Russia says West behind every Ukrainian politician since end of 20th century",
-      "lead_en": "Russian Foreign Ministry Spokeswoman Maria Zakharova said that these are not the only countries that \"hold Ukrainian pseudo-politicians so tightly by a certain body part",
-      "title_raw": "Russia says West behind every Ukrainian politician since end of 20th century",
-      "lead_raw": "Russian Foreign Ministry Spokeswoman Maria Zakharova said that these are not the only countries that \"hold Ukrainian pseudo-politicians so tightly by a certain body part",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "7624f1db3c3a14d5d88e04bf586dc7a45404cead",
-      "fingerprint": "eb6fc97ecf5da4481686abb5cbd987de52556c28",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28455209",
-      "published_utc": "2026-12-25T18:19:49Z",
-      "title_en": "Россия одобрила проект соглашения о военном сотрудничестве с Малайзией",
-      "lead_en": "Проект документа представило Минобороны РФ",
-      "title_raw": "Россия одобрила проект соглашения о военном сотрудничестве с Малайзией",
-      "lead_raw": "Проект документа представило Минобороны РФ",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "military"
-      ],
-      "primary_topic": "military"
-    },
-    {
-      "id": "ac742f3280ea1f46af0f8d8ae5dacb78c655536e",
-      "fingerprint": "a357f9d2157eb4e0b5e68bddc9284cf54b737ed0",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2241377",
-      "published_utc": "2026-12-25T18:06:54Z",
-      "title_en": "Pressure on Kaliningrad poses existential threat to Russia — envoy",
-      "lead_en": "Dmitry Polyansky stressed that Kaliningrad depends on maritime routes across the Baltic for supplies",
-      "title_raw": "Pressure on Kaliningrad poses existential threat to Russia — envoy",
-      "lead_raw": "Dmitry Polyansky stressed that Kaliningrad depends on maritime routes across the Baltic for supplies",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "14157a3e0260c26d3540cb5e5ad44c836496781d",
-      "fingerprint": "35a104b358481c447c1136dda00b694bfe8d1026",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2241363",
-      "published_utc": "2026-12-25T17:41:10Z",
-      "title_en": "Ukraine turns into ‘terrorist cell’ in heart of Europe — Russian Foreign Ministry",
-      "lead_en": "Russian Foreign Ministry Spokeswoman Maria Zakharova called on the people \"not to harbor illusions about any kind of independence\" for Kiev",
-      "title_raw": "Ukraine turns into ‘terrorist cell’ in heart of Europe — Russian Foreign Ministry",
-      "lead_raw": "Russian Foreign Ministry Spokeswoman Maria Zakharova called on the people \"not to harbor illusions about any kind of independence\" for Kiev",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "62a645062c59f75cb6dbb30199b56fcdd61b59c3",
-      "fingerprint": "5afbdb0fa4101b57ca5d4164beb7a0ee54a45a60",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2241361",
-      "published_utc": "2026-12-25T17:37:26Z",
-      "title_en": "EAEU’s free trade market with other countries may reach 2.2 bln people",
-      "lead_en": "According to Russian Deputy Prime Minister Alexey Overchuk, the free trade agreements signed to date \"make it possible to speak of a market encompassing more than 700 mln people\"",
-      "title_raw": "EAEU’s free trade market with other countries may reach 2.2 bln people",
-      "lead_raw": "According to Russian Deputy Prime Minister Alexey Overchuk, the free trade agreements signed to date \"make it possible to speak of a market encompassing more than 700 mln people\"",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "economy"
-      ],
-      "primary_topic": "economy"
-    },
-    {
-      "id": "6e79343edc63434fe6d376b99ffe1fff546971f5",
-      "fingerprint": "aaa755ff817d18faa92151faf588f61d3b03852e",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2241355",
-      "published_utc": "2026-12-25T17:15:49Z",
-      "title_en": "Russia, US 'nowhere near' resuming New START talks — senior diplomat",
-      "lead_en": "Sergey Ryabkov said that he does not see this process taking shape",
-      "title_raw": "Russia, US 'nowhere near' resuming New START talks — senior diplomat",
-      "lead_raw": "Sergey Ryabkov said that he does not see this process taking shape",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "4102504695e19a4dcd31223e200c3b1bc6730a11",
-      "fingerprint": "ba864e37f4c49c2f1fe7e1d9f0d832c1a10ec1a0",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28455107",
-      "published_utc": "2026-12-25T17:10:47Z",
-      "title_en": "Захарова: Запад стоит за каждым украинским политиком с конца XX века",
-      "lead_en": "Официальный представитель МИД России отметила, что Германия, США и Великобритания не единственные страны, которые \"так плотно держат за соответствующие места украинских горе-политиков\"",
-      "title_raw": "Захарова: Запад стоит за каждым украинским политиком с конца XX века",
-      "lead_raw": "Официальный представитель МИД России отметила, что Германия, США и Великобритания не единственные страны, которые \"так плотно держат за соответствующие места украинских горе-политиков\"",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "2e56808eddf34054c97aea2cd0e05a60b56775cf",
-      "fingerprint": "a1869967b16d7b4cc7f2a15491ca1404434c9559",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28455037",
-      "published_utc": "2026-12-25T16:29:40Z",
-      "title_en": "Рябков заявил, что РФ и США далеки от запуска переговоров по СНВ",
-      "lead_en": "Приблизительных контуров этого процесса нет, сообщил замглавы МИД России",
-      "title_raw": "Рябков заявил, что РФ и США далеки от запуска переговоров по СНВ",
-      "lead_raw": "Приблизительных контуров этого процесса нет, сообщил замглавы МИД России",
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "f0fa0b9ad26e1b69dffcb42af6be42a9ff55f86b",
-      "fingerprint": "8f3eaa7fef0569d14438a5f152eeda82511a08c9",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2241319",
-      "published_utc": "2026-12-25T15:45:33Z",
-      "title_en": "Russia sees no breakthrough in talks with US — Lavrov",
-      "lead_en": "The Russian foreign minister still noted the US assistance in prisoner exchanges with the Ukrainians",
-      "title_raw": "Russia sees no breakthrough in talks with US — Lavrov",
-      "lead_raw": "The Russian foreign minister still noted the US assistance in prisoner exchanges with the Ukrainians",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "b9bf815d08c56d34b332f92d7a0c9ba925d73049",
-      "fingerprint": "1cae4591ab63b227e28b0501cc7e2c1907e5127c",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/economy/2241297",
-      "published_utc": "2026-12-25T15:14:43Z",
-      "title_en": "EAEU-India FTA talks progressing at good pace — Russian Deputy Prime Minister",
-      "lead_en": "Russia is quite satisfied with the pace the negotiators are maintaining, Alexey Overchuk said",
-      "title_raw": "EAEU-India FTA talks progressing at good pace — Russian Deputy Prime Minister",
-      "lead_raw": "Russia is quite satisfied with the pace the negotiators are maintaining, Alexey Overchuk said",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "71ca414de63006e5c6762bbc9c85035465f0fd42",
-      "fingerprint": "c3bbc6046ced21bc598b0fa23bb2571986fd3dd3",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/politika/28454921",
-      "published_utc": "2026-12-25T15:12:49Z",
-      "title_en": "Лавров не видит впечатляющих изменений в диалоге с США",
-      "lead_en": "При этом глава МИД РФ отметил содействие Вашингтона российско-украинским обменам военнопленными",
-      "title_raw": "Лавров не видит впечатляющих изменений в диалоге с США",
-      "lead_raw": "При этом глава МИД РФ отметил содействие Вашингтона российско-украинским обменам военнопленными",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 1,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy",
-        "military"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "7ae06b1b71073342bcfae5f3cb5f4a588912c9bc",
-      "fingerprint": "14f913b20d18aa85696ba692df494931aed7450a",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/world/2241273",
-      "published_utc": "2026-12-25T14:34:33Z",
-      "title_en": "LAS expects Russia to play more active role on diplomatic stage",
-      "lead_en": "According to Nabil Fahmy, for Arab countries, Russia’s ability to view global events in the context of their historical background and strategic perspective is of particular value",
-      "title_raw": "LAS expects Russia to play more active role on diplomatic stage",
-      "lead_raw": "According to Nabil Fahmy, for Arab countries, Russia’s ability to view global events in the context of their historical background and strategic perspective is of particular value",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "primary_topic": "diplomacy"
-    },
-    {
-      "id": "88e5c65e841ac002c9b1fe0f34b2ee209243694f",
-      "fingerprint": "1969549d6f9bc401ffea961ba8c4960075e5a8f2",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2241269",
-      "published_utc": "2026-12-25T14:31:21Z",
-      "title_en": "IN BRIEF: Putin's key statements at meeting with government members",
-      "lead_en": "The president noted that while the outgoing year was filled with challenges, Russia successfully overcame them all",
-      "title_raw": "IN BRIEF: Putin's key statements at meeting with government members",
-      "lead_raw": "The president noted that while the outgoing year was filled with challenges, Russia successfully overcame them all",
-      "topic_scores": {
-        "diplomacy": 1,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
         "local_events": 0
       },
       "topics": [
