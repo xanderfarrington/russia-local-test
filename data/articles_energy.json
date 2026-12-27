@@ -1,8 +1,31 @@
 {
-  "updated_at_utc": "2026-12-27T00:26:06Z",
+  "updated_at_utc": "2026-12-27T06:55:39Z",
   "topic": "energy",
   "count": 7,
   "articles": [
+    {
+      "id": "29a0cb9bd36b2a56b7d0efa69b47b4dab6e76804",
+      "fingerprint": "df47a3812bbe048a748a212f7bc031ea2981a4ec",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/politics/2241601",
+      "published_utc": "2026-12-27T06:06:02Z",
+      "title_en": "Austrians paying price for government’s energy short-sightedness — Russian ambassador",
+      "lead_en": "Starting in January 2027, they will face another round of price hikes: gas rates will increase by an average of 7% nationwide, Andrey Grozov said",
+      "title_raw": "Austrians paying price for government’s energy short-sightedness — Russian ambassador",
+      "lead_raw": "Starting in January 2027, they will face another round of price hikes: gas rates will increase by an average of 7% nationwide, Andrey Grozov said",
+      "topic_scores": {
+        "diplomacy": 1,
+        "military": 0,
+        "energy": 2,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "diplomacy",
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
     {
       "id": "7e66ef4562b0138af2aac5aeb44ed34127d613eb",
       "fingerprint": "91c23c05ed3f79de334b385e63bf227f8c5b5644",
@@ -136,29 +159,6 @@
         "energy"
       ],
       "primary_topic": "energy"
-    },
-    {
-      "id": "a452b840caed19ae8ef7e7fdab498dfd070fb56a",
-      "fingerprint": "184d37a13579e98be4de6e458272223a5bd2cd56",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/society/2240985",
-      "published_utc": "2026-12-25T06:26:47Z",
-      "title_en": "FSB reports foiled plot to kill senior Russian serviceman in Moscow",
-      "lead_en": "Two agents of the Ukrainian security service, both Russian citizens, have been detained",
-      "title_raw": "FSB reports foiled plot to kill senior Russian serviceman in Moscow",
-      "lead_raw": "Two agents of the Ukrainian security service, both Russian citizens, have been detained",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military",
-        "energy"
-      ],
-      "primary_topic": "military"
     }
   ]
 }
