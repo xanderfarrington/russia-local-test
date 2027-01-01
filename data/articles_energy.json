@@ -1,8 +1,53 @@
 {
-  "updated_at_utc": "2027-01-01T03:36:36Z",
+  "updated_at_utc": "2027-01-01T12:20:18Z",
   "topic": "energy",
-  "count": 16,
+  "count": 17,
   "articles": [
+    {
+      "id": "832d7578113ea3783b9a6b5d023a81ea98ae14cd",
+      "fingerprint": "84154055cde2f7c66b680770f4050399a3d47841",
+      "source": "TASS (EN)",
+      "url": "https://tass.com/economy/2244091",
+      "published_utc": "2027-01-01T11:38:06Z",
+      "title_en": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
+      "lead_en": "It is 18.06 billion cubic meters",
+      "title_raw": "Russia maintains record-high gas exports to Europe via TurkStream in 2026",
+      "lead_raw": "It is 18.06 billion cubic meters",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 1,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
+    {
+      "id": "23210c0df2fc596753b9a1daf31897fe244e6ca7",
+      "fingerprint": "a1ac5cacd514d6afca7daf185a37f79588d94d0f",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/armiya-i-opk/28470859",
+      "published_utc": "2027-01-01T09:21:43Z",
+      "title_en": "ВС РФ с 26 по 30 декабря нанесли девять групповых ударов по Украине",
+      "lead_en": "Российские войска поразили в том числе предприятия военной промышленности, места производства и хранения БПЛА, объекты энергетической, транспортной и портовой инфраструктуры, сообщили в Минобороны",
+      "title_raw": "ВС РФ с 26 по 30 декабря нанесли девять групповых ударов по Украине",
+      "lead_raw": "Российские войска поразили в том числе предприятия военной промышленности, места производства и хранения БПЛА, объекты энергетической, транспортной и портовой инфраструктуры, сообщили в Минобороны",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 3,
+        "energy": 1,
+        "economy": 1,
+        "local_events": 0
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "primary_topic": "military"
+    },
     {
       "id": "b2429d11536905b5311fd0f977e6ee8a6acc186e",
       "fingerprint": "5b59ea94233c4ae149fadb7de60e3ab772726f2d",
@@ -339,29 +384,6 @@
         "energy"
       ],
       "primary_topic": "energy"
-    },
-    {
-      "id": "a189f0b854b09cf7067dd99315843fc80c1c433a",
-      "fingerprint": "4070e18fdf6f58a95d462d42f625d49dd3568336",
-      "source": "TASS (EN)",
-      "url": "https://tass.com/politics/2243215",
-      "published_utc": "2026-12-30T07:44:19Z",
-      "title_en": "Russia targets military-industrial, energy sites in Ukrainian regions in overnight strike",
-      "lead_en": "",
-      "title_raw": "Russia targets military-industrial, energy sites in Ukrainian regions in overnight strike",
-      "lead_raw": "",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 1,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "military",
-        "energy"
-      ],
-      "primary_topic": "military"
     }
   ]
 }
