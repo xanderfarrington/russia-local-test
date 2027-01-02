@@ -1,8 +1,30 @@
 {
-  "updated_at_utc": "2027-01-01T20:43:14Z",
+  "updated_at_utc": "2027-01-02T01:51:25Z",
   "topic": "energy",
   "count": 16,
   "articles": [
+    {
+      "id": "47f9ffb07f7ea8b69329991ec30fdf240c9834d9",
+      "fingerprint": "b11ec1c5b17ecd786e2ac5848f4ca5dc358b2ad0",
+      "source": "TASS (RU)",
+      "url": "https://tass.ru/ekonomika/28471315",
+      "published_utc": "2027-01-01T22:10:51Z",
+      "title_en": "В России определили лидеров ЭКГ-рейтинга за декабрь",
+      "lead_en": "Ими стали \"Газпром трансгаз Сургут\", \"Полюс\" и \"Газпром добыча Ямбург\"",
+      "title_raw": "В России определили лидеров ЭКГ-рейтинга за декабрь",
+      "lead_raw": "Ими стали \"Газпром трансгаз Сургут\", \"Полюс\" и \"Газпром добыча Ямбург\"",
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 2,
+        "economy": 0,
+        "local_events": 0
+      },
+      "topics": [
+        "energy"
+      ],
+      "primary_topic": "energy"
+    },
     {
       "id": "2fb2b2e1c00b74d238fcdacfed70a17be309da75",
       "fingerprint": "9d7f61fad75988061bc5ffa8be4e905fa5e390a2",
@@ -340,28 +362,6 @@
         "energy"
       ],
       "primary_topic": "diplomacy"
-    },
-    {
-      "id": "75c594512cfafcce4301d5c52410f5cc4733cbe8",
-      "fingerprint": "62be1fa82df7ecf8786513db862b3022419141f2",
-      "source": "TASS (RU)",
-      "url": "https://tass.ru/obschestvo/28468973",
-      "published_utc": "2026-12-30T23:05:30Z",
-      "title_en": "Эксперт Сидранская рассказала, какую готовую еду чаще выбирают после Нового года",
-      "lead_en": "Россияне в первые дни января отдают предпочтение супам, горячим блюдам и выпечке, сообщила коммерческий директор сети магазинов \"Жизньмарт\"",
-      "title_raw": "Эксперт Сидранская рассказала, какую готовую еду чаще выбирают после Нового года",
-      "lead_raw": "Россияне в первые дни января отдают предпочтение супам, горячим блюдам и выпечке, сообщила коммерческий директор сети магазинов \"Жизньмарт\"",
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 1,
-        "economy": 0,
-        "local_events": 0
-      },
-      "topics": [
-        "energy"
-      ],
-      "primary_topic": "energy"
     }
   ]
 }
